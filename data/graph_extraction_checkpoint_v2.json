@@ -1,0 +1,2056 @@
+{
+  "fingerprint": "2a4a18dfb803b423f7ae091454760b1b380d7d94d337512b001d49244e3714c6",
+  "records": {
+    "TN-0001": {
+      "result": {
+        "facts": [
+          {
+            "scheme_name": "Seed Multiplication Scheme of Paddy",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Assistant Agricultural officer at the Village Level",
+            "evidence": [
+              {
+                "chunk_id": "TN-0001",
+                "start_line": 18,
+                "end_line": 18
+              }
+            ]
+          },
+          {
+            "scheme_name": "Seed Multiplication Scheme of Paddy",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level",
+            "evidence": [
+              {
+                "chunk_id": "TN-0001",
+                "start_line": 19,
+                "end_line": 19
+              }
+            ]
+          },
+          {
+            "scheme_name": "Seed Multiplication Scheme of Paddy",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Assistant Director of Agriculture at the Block Level",
+            "evidence": [
+              {
+                "chunk_id": "TN-0001",
+                "start_line": 20,
+                "end_line": 20
+              }
+            ]
+          },
+          {
+            "scheme_name": "Seed Multiplication Scheme of Paddy",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Joint Director of Agriculture at the District Level",
+            "evidence": [
+              {
+                "chunk_id": "TN-0001",
+                "start_line": 21,
+                "end_line": 21
+              }
+            ]
+          },
+          {
+            "scheme_name": "Cereals Development Programme - Paddy",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Assistant Agricultural officer at the Village Level",
+            "evidence": [
+              {
+                "chunk_id": "TN-0002",
+                "start_line": 24,
+                "end_line": 24
+              }
+            ]
+          },
+          {
+            "scheme_name": "Cereals Development Programme - Paddy",
+            "component_name": null,
+            "relationship": "REQUIRES_ELIGIBILITY",
+            "object_name": "All farmers are eligible to avail the subsidy under this scheme. Preference will be given to Small/Marginal women farmers and 30% flow will be assured to SC/ST",
+            "evidence": [
+              {
+                "chunk_id": "TN-0002",
+                "start_line": 24,
+                "end_line": 24
+              }
+            ]
+          },
+          {
+            "scheme_name": "Cereals Development Programme - Paddy",
+            "component_name": null,
+            "relationship": "HAS_COMPONENT",
+            "object_name": "Quality seed Distribution through seed village concept",
+            "evidence": [
+              {
+                "chunk_id": "TN-0002",
+                "start_line": 24,
+                "end_line": 24
+              }
+            ]
+          },
+          {
+            "scheme_name": "Cereals Development Programme - Paddy",
+            "component_name": null,
+            "relationship": "HAS_FUNDING",
+            "object_name": "A subsidy of Rs.5 per kg of paddy seeds will be allowed in the sale price at the time of purchase at the Agricultural Extension Centers or 50% cost whichever is less",
+            "evidence": [
+              {
+                "chunk_id": "TN-0002",
+                "start_line": 24,
+                "end_line": 24
+              }
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "input_tokens": 2028,
+        "output_tokens": 518
+      }
+    },
+    "TN-0002": {
+      "result": {
+        "facts": [
+          {
+            "scheme_name": "Cereals Development Programme - Paddy",
+            "component_name": "Quality seed Distribution through seed village concept",
+            "relationship": "HAS_COMPONENT",
+            "object_name": "Quality seed Distribution through seed village concept",
+            "evidence": [
+              {
+                "chunk_id": "TN-0002",
+                "start_line": 24,
+                "end_line": 24
+              }
+            ]
+          },
+          {
+            "scheme_name": "Cereals Development Programme - Paddy",
+            "component_name": "Quality seed Distribution through seed village concept",
+            "relationship": "REQUIRES_ELIGIBILITY",
+            "object_name": "All farmers are eligible to avail the subsidy under this scheme. Preference will be given to Small/Marginal women farmers and 30% flow will be assured to SC/ST",
+            "evidence": [
+              {
+                "chunk_id": "TN-0002",
+                "start_line": 24,
+                "end_line": 24
+              }
+            ]
+          },
+          {
+            "scheme_name": "Cereals Development Programme - Paddy",
+            "component_name": "Quality seed Distribution through seed village concept",
+            "relationship": "HAS_FUNDING",
+            "object_name": "A subsidy of Rs.5 per kg of paddy seeds will be allowed in the sale price at the time of purchase at the Agricultural Extension Centers or 50% cost whichever is less",
+            "evidence": [
+              {
+                "chunk_id": "TN-0002",
+                "start_line": 24,
+                "end_line": 24
+              }
+            ]
+          },
+          {
+            "scheme_name": "Cereals Development Programme - Paddy",
+            "component_name": "Quality seed Distribution through seed village concept",
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Assistant Agricultural officer at the Village Level",
+            "evidence": [
+              {
+                "chunk_id": "TN-0002",
+                "start_line": 24,
+                "end_line": 24
+              }
+            ]
+          },
+          {
+            "scheme_name": "Cereals Development Programme - Paddy",
+            "component_name": "Demonstrations on System of Rice Intensification",
+            "relationship": "HAS_COMPONENT",
+            "object_name": "Demonstrations on System of Rice Intensification",
+            "evidence": [
+              {
+                "chunk_id": "TN-0002",
+                "start_line": 25,
+                "end_line": 25
+              }
+            ]
+          },
+          {
+            "scheme_name": "Cereals Development Programme - Paddy",
+            "component_name": "Demonstrations on System of Rice Intensification",
+            "relationship": "REQUIRES_ELIGIBILITY",
+            "object_name": "This Scheme is in operation in all the districts of the state except Chennai, The Nilgiris and NFSM rice implementing districts of Nagapattinam, Tiruvarur, Sivagangai, Ramanathapuram and Pudukkottai.",
+            "evidence": [
+              {
+                "chunk_id": "TN-0002",
+                "start_line": 25,
+                "end_line": 25
+              }
+            ]
+          },
+          {
+            "scheme_name": "Cereals Development Programme - Paddy",
+            "component_name": "Demonstrations on System of Rice Intensification",
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level",
+            "evidence": [
+              {
+                "chunk_id": "TN-0002",
+                "start_line": 25,
+                "end_line": 25
+              }
+            ]
+          },
+          {
+            "scheme_name": "Cereals Development Programme - Paddy",
+            "component_name": "Integrated Pest Management Demonstration cum Training",
+            "relationship": "HAS_COMPONENT",
+            "object_name": "Integrated Pest Management Demonstration cum Training",
+            "evidence": [
+              {
+                "chunk_id": "TN-0002",
+                "start_line": 26,
+                "end_line": 26
+              }
+            ]
+          },
+          {
+            "scheme_name": "Cereals Development Programme - Paddy",
+            "component_name": "Integrated Pest Management Demonstration cum Training",
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "The Assistant Director of Agriculture at the Block Level. The Joint Director of Agriculture at the District Level",
+            "evidence": [
+              {
+                "chunk_id": "TN-0002",
+                "start_line": 26,
+                "end_line": 26
+              }
+            ]
+          },
+          {
+            "scheme_name": "Cereals Development Programme - Paddy",
+            "component_name": "Demonstrations Paddy SRI",
+            "relationship": "HAS_COMPONENT",
+            "object_name": "Demonstrations Paddy SRI",
+            "evidence": [
+              {
+                "chunk_id": "TN-0002",
+                "start_line": 28,
+                "end_line": 28
+              }
+            ]
+          },
+          {
+            "scheme_name": "Cereals Development Programme - Paddy",
+            "component_name": "Demonstrations Paddy SRI",
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Assistant Agricultural officer at the Village Level",
+            "evidence": [
+              {
+                "chunk_id": "TN-0002",
+                "start_line": 28,
+                "end_line": 28
+              }
+            ]
+          },
+          {
+            "scheme_name": "Cereals Development Programme - Paddy",
+            "component_name": "Demonstrations Paddy SRI",
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Assistant seed officer /Deputy Agricultural Officer / Agricultural Officer at the Block Level",
+            "evidence": [
+              {
+                "chunk_id": "TN-0002",
+                "start_line": 29,
+                "end_line": 29
+              }
+            ]
+          },
+          {
+            "scheme_name": "Cereals Development Programme - Paddy",
+            "component_name": "Demonstrations Paddy SRI",
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "The Assistant Director of Agriculture at the Block Level",
+            "evidence": [
+              {
+                "chunk_id": "TN-0002",
+                "start_line": 30,
+                "end_line": 30
+              }
+            ]
+          },
+          {
+            "scheme_name": "Cereals Development Programme - Paddy",
+            "component_name": "Demonstrations Paddy SRI",
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "The Joint Director of Agriculture at the District Level",
+            "evidence": [
+              {
+                "chunk_id": "TN-0002",
+                "start_line": 31,
+                "end_line": 31
+              }
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "input_tokens": 2504,
+        "output_tokens": 1008
+      }
+    },
+    "TN-0003": {
+      "result": {
+        "facts": [
+          {
+            "scheme_name": "Seed Village Scheme",
+            "component_name": "Distribution of Foundation / Certified seeds of Paddy",
+            "relationship": "HAS_COMPONENT",
+            "object_name": "Foundation / Certified seeds of Paddy",
+            "evidence": [
+              {
+                "chunk_id": "TN-0003",
+                "start_line": 33,
+                "end_line": 33
+              }
+            ]
+          },
+          {
+            "scheme_name": "Seed Village Scheme",
+            "component_name": "Three Days Training on seed production technology",
+            "relationship": "HAS_COMPONENT",
+            "object_name": "Three Days Training on seed production technology",
+            "evidence": [
+              {
+                "chunk_id": "TN-0003",
+                "start_line": 34,
+                "end_line": 34
+              }
+            ]
+          },
+          {
+            "scheme_name": "Seed Village Scheme",
+            "component_name": "Supply of Storage Bin",
+            "relationship": "HAS_COMPONENT",
+            "object_name": "Supply of Storage Bin",
+            "evidence": [
+              {
+                "chunk_id": "TN-0003",
+                "start_line": 35,
+                "end_line": 35
+              }
+            ]
+          },
+          {
+            "scheme_name": "Seed Village Scheme",
+            "component_name": "Supply of Storage Bin",
+            "relationship": "HAS_COMPONENT",
+            "object_name": "Supply of Storage Bin",
+            "evidence": [
+              {
+                "chunk_id": "TN-0003",
+                "start_line": 36,
+                "end_line": 36
+              }
+            ]
+          },
+          {
+            "scheme_name": "National food security mission rice",
+            "component_name": null,
+            "relationship": "IMPLEMENTED_BY",
+            "object_name": "Assistant Agricultural officer at the Village Level",
+            "evidence": [
+              {
+                "chunk_id": "TN-0004",
+                "start_line": 38,
+                "end_line": 38
+              }
+            ]
+          },
+          {
+            "scheme_name": "National food security mission rice",
+            "component_name": null,
+            "relationship": "IMPLEMENTED_BY",
+            "object_name": "Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level",
+            "evidence": [
+              {
+                "chunk_id": "TN-0004",
+                "start_line": 38,
+                "end_line": 38
+              }
+            ]
+          },
+          {
+            "scheme_name": "National food security mission rice",
+            "component_name": null,
+            "relationship": "IMPLEMENTED_BY",
+            "object_name": "The Assistant Director of Agriculture at the Block Level",
+            "evidence": [
+              {
+                "chunk_id": "TN-0004",
+                "start_line": 38,
+                "end_line": 38
+              }
+            ]
+          },
+          {
+            "scheme_name": "National food security mission rice",
+            "component_name": null,
+            "relationship": "IMPLEMENTED_BY",
+            "object_name": "The Joint Director of Agriculture at the District Level",
+            "evidence": [
+              {
+                "chunk_id": "TN-0004",
+                "start_line": 38,
+                "end_line": 38
+              }
+            ]
+          },
+          {
+            "scheme_name": "Seed Village Scheme",
+            "component_name": null,
+            "relationship": "REQUIRES_ELIGIBILITY",
+            "object_name": "All the farmers in the State who are willing to produce quality seeds from their lands for their own use and for distribution to other farmers.",
+            "evidence": [
+              {
+                "chunk_id": "TN-0003",
+                "start_line": 33,
+                "end_line": 33
+              }
+            ]
+          },
+          {
+            "scheme_name": "Seed Village Scheme",
+            "component_name": null,
+            "relationship": "HAS_APPLICATION_PROCESS",
+            "object_name": "Farmers receive seeds from the department @ 50% cost for production of quality Seeds.",
+            "evidence": [
+              {
+                "chunk_id": "TN-0003",
+                "start_line": 34,
+                "end_line": 34
+              }
+            ]
+          },
+          {
+            "scheme_name": "Seed Village Scheme",
+            "component_name": null,
+            "relationship": "HAS_FUNDING",
+            "object_name": "50% cost for the production of quality seeds by farmers",
+            "evidence": [
+              {
+                "chunk_id": "TN-0003",
+                "start_line": 33,
+                "end_line": 33
+              }
+            ]
+          },
+          {
+            "scheme_name": "National food security mission rice",
+            "component_name": null,
+            "relationship": "REQUIRES_ELIGIBILITY",
+            "object_name": "All farmers in the National Food Security Mission Rice districts. 33% of the allocation to SF / MF / Women farmers. 16% of the total allocation to SC farmers and 8% to ST farmers. Assistance limited to five hectare per farmer.",
+            "evidence": [
+              {
+                "chunk_id": "TN-0004",
+                "start_line": 38,
+                "end_line": 38
+              }
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "input_tokens": 2453,
+        "output_tokens": 741
+      }
+    },
+    "TN-0004": {
+      "result": {
+        "facts": [
+          {
+            "scheme_name": "National food security mission rice",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Assistant Agricultural officer at the Village Level",
+            "evidence": [
+              {
+                "chunk_id": "TN-0004",
+                "start_line": 38,
+                "end_line": 38
+              }
+            ]
+          },
+          {
+            "scheme_name": "National food security mission rice",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level",
+            "evidence": [
+              {
+                "chunk_id": "TN-0004",
+                "start_line": 38,
+                "end_line": 38
+              }
+            ]
+          },
+          {
+            "scheme_name": "National food security mission rice",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "The Assistant Director of Agriculture at the Block Level",
+            "evidence": [
+              {
+                "chunk_id": "TN-0004",
+                "start_line": 38,
+                "end_line": 38
+              }
+            ]
+          },
+          {
+            "scheme_name": "National food security mission rice",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "The Joint Director of Agriculture at the District Level",
+            "evidence": [
+              {
+                "chunk_id": "TN-0004",
+                "start_line": 38,
+                "end_line": 38
+              }
+            ]
+          },
+          {
+            "scheme_name": "Agricultural Mechanisation Programme",
+            "component_name": null,
+            "relationship": "IMPLEMENTED_BY",
+            "object_name": "Agricultural Engineering Department",
+            "evidence": [
+              {
+                "chunk_id": "TN-0005",
+                "start_line": 41,
+                "end_line": 41
+              }
+            ]
+          },
+          {
+            "scheme_name": "Agricultural Mechanisation Programme",
+            "component_name": null,
+            "relationship": "HAS_APPLICATION_PROCESS",
+            "object_name": "Subsidy assistance is provided to farmers for procuring Agricultural Machinery and implements",
+            "evidence": [
+              {
+                "chunk_id": "TN-0005",
+                "start_line": 47,
+                "end_line": 47
+              }
+            ]
+          },
+          {
+            "scheme_name": "Agricultural Mechanisation Programme",
+            "component_name": null,
+            "relationship": "REQUIRES_ELIGIBILITY",
+            "object_name": "Farmers of all categories",
+            "evidence": [
+              {
+                "chunk_id": "TN-0005",
+                "start_line": 59,
+                "end_line": 59
+              }
+            ]
+          },
+          {
+            "scheme_name": "Agricultural Mechanisation Programme",
+            "component_name": null,
+            "relationship": "HAS_FUNDING",
+            "object_name": "25% of the cost of machinery / implements or the ceiling limit prescribed by Government of India for each machinery / implement, whichever is less",
+            "evidence": [
+              {
+                "chunk_id": "TN-0005",
+                "start_line": 48,
+                "end_line": 48
+              }
+            ]
+          },
+          {
+            "scheme_name": "Agricultural Mechanisation Programme",
+            "component_name": null,
+            "relationship": "AVAILABLE_IN",
+            "object_name": "All Districts (Except Chennai)",
+            "evidence": [
+              {
+                "chunk_id": "TN-0005",
+                "start_line": 46,
+                "end_line": 46
+              }
+            ]
+          },
+          {
+            "scheme_name": "Land Development Scheme Area of operation",
+            "component_name": null,
+            "relationship": "IMPLEMENTED_BY",
+            "object_name": "Agricultural Engineering Department",
+            "evidence": [
+              {
+                "chunk_id": "TN-0005",
+                "start_line": 51,
+                "end_line": 51
+              }
+            ]
+          },
+          {
+            "scheme_name": "Land Development Scheme Area of operation",
+            "component_name": null,
+            "relationship": "HAS_APPLICATION_PROCESS",
+            "object_name": "Land Shaping, Land Levelling, Land Reclamation, Ploughing, Puddling, Paddy Harvesting by Combine Harvester",
+            "evidence": [
+              {
+                "chunk_id": "TN-0005",
+                "start_line": 57,
+                "end_line": 57
+              }
+            ]
+          },
+          {
+            "scheme_name": "Land Development Scheme Area of operation",
+            "component_name": null,
+            "relationship": "REQUIRES_ELIGIBILITY",
+            "object_name": "Farmers of all categories",
+            "evidence": [
+              {
+                "chunk_id": "TN-0005",
+                "start_line": 59,
+                "end_line": 59
+              }
+            ]
+          },
+          {
+            "scheme_name": "Land Development Scheme Area of operation",
+            "component_name": null,
+            "relationship": "HAS_FUNDING",
+            "object_name": "Subsidy for hiring out machinery as per Government approved hire charges",
+            "evidence": [
+              {
+                "chunk_id": "TN-0005",
+                "start_line": 58,
+                "end_line": 58
+              }
+            ]
+          },
+          {
+            "scheme_name": "Land Development Scheme Area of operation",
+            "component_name": null,
+            "relationship": "AVAILABLE_IN",
+            "object_name": "All Districts",
+            "evidence": [
+              {
+                "chunk_id": "TN-0005",
+                "start_line": 56,
+                "end_line": 56
+              }
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "input_tokens": 2500,
+        "output_tokens": 823
+      }
+    },
+    "TN-0005": {
+      "result": {
+        "facts": [
+          {
+            "scheme_name": "Agricultural Mechanisation Programme",
+            "component_name": null,
+            "relationship": "IMPLEMENTED_BY",
+            "object_name": "Agricultural Engineering Department",
+            "evidence": [
+              {
+                "chunk_id": "TN-0005",
+                "start_line": 41,
+                "end_line": 41
+              }
+            ]
+          },
+          {
+            "scheme_name": "Agricultural Mechanisation Programme",
+            "component_name": null,
+            "relationship": "HAS_APPLICATION_PROCESS",
+            "object_name": "Subsidy assistance for procuring Agricultural Machinery and implements",
+            "evidence": [
+              {
+                "chunk_id": "TN-0005",
+                "start_line": 47,
+                "end_line": 47
+              }
+            ]
+          },
+          {
+            "scheme_name": "Agricultural Mechanisation Programme",
+            "component_name": null,
+            "relationship": "REQUIRES_ELIGIBILITY",
+            "object_name": "Farmers of all categories",
+            "evidence": [
+              {
+                "chunk_id": "TN-0005",
+                "start_line": 46,
+                "end_line": 46
+              }
+            ]
+          },
+          {
+            "scheme_name": "Agricultural Mechanisation Programme",
+            "component_name": null,
+            "relationship": "HAS_FUNDING",
+            "object_name": "25% of the cost of machinery / implements or the ceiling limit prescribed by Government of India",
+            "evidence": [
+              {
+                "chunk_id": "TN-0005",
+                "start_line": 48,
+                "end_line": 48
+              }
+            ]
+          },
+          {
+            "scheme_name": "Agricultural Mechanisation Programme",
+            "component_name": null,
+            "relationship": "AVAILABLE_IN",
+            "object_name": "All Districts (Except Chennai)",
+            "evidence": [
+              {
+                "chunk_id": "TN-0005",
+                "start_line": 46,
+                "end_line": 46
+              }
+            ]
+          },
+          {
+            "scheme_name": "Agricultural Mechanisation Programme",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Assistant Executive Engineer, AED in the Revenue Division",
+            "evidence": [
+              {
+                "chunk_id": "TN-0005",
+                "start_line": 49,
+                "end_line": 49
+              }
+            ]
+          },
+          {
+            "scheme_name": "Agricultural Mechanisation Programme",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Executive Engineer, AED in the District",
+            "evidence": [
+              {
+                "chunk_id": "TN-0005",
+                "start_line": 49,
+                "end_line": 49
+              }
+            ]
+          },
+          {
+            "scheme_name": "Agricultural Mechanisation Programme",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Superintending Engineer, AED in the Region",
+            "evidence": [
+              {
+                "chunk_id": "TN-0005",
+                "start_line": 49,
+                "end_line": 49
+              }
+            ]
+          },
+          {
+            "scheme_name": "Agricultural Mechanisation Programme",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35",
+            "evidence": [
+              {
+                "chunk_id": "TN-0005",
+                "start_line": 49,
+                "end_line": 49
+              }
+            ]
+          },
+          {
+            "scheme_name": "Land Development Scheme Area of operation",
+            "component_name": null,
+            "relationship": "IMPLEMENTED_BY",
+            "object_name": "Agricultural Engineering Department",
+            "evidence": [
+              {
+                "chunk_id": "TN-0006",
+                "start_line": 58,
+                "end_line": 58
+              }
+            ]
+          },
+          {
+            "scheme_name": "Land Development Scheme Area of operation",
+            "component_name": null,
+            "relationship": "HAS_APPLICATION_PROCESS",
+            "object_name": "Hires out machinery to farmers as per Government approved hire charges",
+            "evidence": [
+              {
+                "chunk_id": "TN-0006",
+                "start_line": 58,
+                "end_line": 58
+              }
+            ]
+          },
+          {
+            "scheme_name": "Land Development Scheme Area of operation",
+            "component_name": null,
+            "relationship": "REQUIRES_ELIGIBILITY",
+            "object_name": "Farmers of all categories",
+            "evidence": [
+              {
+                "chunk_id": "TN-0006",
+                "start_line": 59,
+                "end_line": 59
+              }
+            ]
+          },
+          {
+            "scheme_name": "Land Development Scheme Area of operation",
+            "component_name": null,
+            "relationship": "AVAILABLE_IN",
+            "object_name": "All Districts",
+            "evidence": [
+              {
+                "chunk_id": "TN-0006",
+                "start_line": 56,
+                "end_line": 56
+              }
+            ]
+          },
+          {
+            "scheme_name": "Land Development Scheme Area of operation",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Assistant Executive Engineer, AED in the Revenue Division",
+            "evidence": [
+              {
+                "chunk_id": "TN-0006",
+                "start_line": 61,
+                "end_line": 61
+              }
+            ]
+          },
+          {
+            "scheme_name": "Land Development Scheme Area of operation",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Executive Engineer, AED in District",
+            "evidence": [
+              {
+                "chunk_id": "TN-0006",
+                "start_line": 61,
+                "end_line": 61
+              }
+            ]
+          },
+          {
+            "scheme_name": "Land Development Scheme Area of operation",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Superintending Engineer, AED in the Region",
+            "evidence": [
+              {
+                "chunk_id": "TN-0006",
+                "start_line": 61,
+                "end_line": 61
+              }
+            ]
+          },
+          {
+            "scheme_name": "Land Development Scheme Area of operation",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35",
+            "evidence": [
+              {
+                "chunk_id": "TN-0006",
+                "start_line": 61,
+                "end_line": 61
+              }
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "input_tokens": 2836,
+        "output_tokens": 963
+      }
+    },
+    "TN-0006": {
+      "result": {
+        "facts": [
+          {
+            "scheme_name": "Agricultural Mechanisation Programme",
+            "component_name": null,
+            "relationship": "IMPLEMENTED_BY",
+            "object_name": "Agricultural Engineering Department",
+            "evidence": [
+              {
+                "chunk_id": "TN-0005",
+                "start_line": 41,
+                "end_line": 41
+              }
+            ]
+          },
+          {
+            "scheme_name": "Agricultural Mechanisation Programme",
+            "component_name": null,
+            "relationship": "HAS_APPLICATION_PROCESS",
+            "object_name": "Subsidy assistance for procuring Agricultural Machinery and implements",
+            "evidence": [
+              {
+                "chunk_id": "TN-0005",
+                "start_line": 47,
+                "end_line": 47
+              }
+            ]
+          },
+          {
+            "scheme_name": "Agricultural Mechanisation Programme",
+            "component_name": null,
+            "relationship": "REQUIRES_ELIGIBILITY",
+            "object_name": "Farmers of all categories",
+            "evidence": [
+              {
+                "chunk_id": "TN-0006",
+                "start_line": 59,
+                "end_line": 59
+              }
+            ]
+          },
+          {
+            "scheme_name": "Agricultural Mechanisation Programme",
+            "component_name": null,
+            "relationship": "HAS_FUNDING",
+            "object_name": "25% of the cost of machinery / implements or the ceiling limit prescribed by Government of India",
+            "evidence": [
+              {
+                "chunk_id": "TN-0005",
+                "start_line": 48,
+                "end_line": 48
+              }
+            ]
+          },
+          {
+            "scheme_name": "Agricultural Mechanisation Programme",
+            "component_name": null,
+            "relationship": "AVAILABLE_IN",
+            "object_name": "All Districts (Except Chennai)",
+            "evidence": [
+              {
+                "chunk_id": "TN-0005",
+                "start_line": 46,
+                "end_line": 46
+              }
+            ]
+          },
+          {
+            "scheme_name": "Agricultural Mechanisation Programme",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Assistant Executive Engineer, AED in the Revenue Division",
+            "evidence": [
+              {
+                "chunk_id": "TN-0005",
+                "start_line": 49,
+                "end_line": 49
+              }
+            ]
+          },
+          {
+            "scheme_name": "Agricultural Mechanisation Programme",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Executive Engineer, AED in the District",
+            "evidence": [
+              {
+                "chunk_id": "TN-0005",
+                "start_line": 49,
+                "end_line": 49
+              }
+            ]
+          },
+          {
+            "scheme_name": "Agricultural Mechanisation Programme",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Superintending Engineer, AED in the Region",
+            "evidence": [
+              {
+                "chunk_id": "TN-0005",
+                "start_line": 49,
+                "end_line": 49
+              }
+            ]
+          },
+          {
+            "scheme_name": "Agricultural Mechanisation Programme",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35",
+            "evidence": [
+              {
+                "chunk_id": "TN-0005",
+                "start_line": 49,
+                "end_line": 49
+              }
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "input_tokens": 2863,
+        "output_tokens": 515
+      }
+    },
+    "TN-0007": {
+      "result": {
+        "facts": [
+          {
+            "scheme_name": "National Agriculture Development Programme (NADP)",
+            "component_name": "Agricultural Mechanisation",
+            "relationship": "HAS_COMPONENT",
+            "object_name": "Introduction of newly developed agricultural machinery / implements",
+            "evidence": [
+              {
+                "chunk_id": "TN-0007",
+                "start_line": 84,
+                "end_line": 84
+              }
+            ]
+          },
+          {
+            "scheme_name": "National Agriculture Development Programme (NADP)",
+            "component_name": "Agricultural Mechanisation",
+            "relationship": "HAS_COMPONENT",
+            "object_name": "Popularising conventional machinery / implements",
+            "evidence": [
+              {
+                "chunk_id": "TN-0007",
+                "start_line": 84,
+                "end_line": 84
+              }
+            ]
+          },
+          {
+            "scheme_name": "National Agriculture Development Programme (NADP)",
+            "component_name": "Dry Land Development",
+            "relationship": "HAS_COMPONENT",
+            "object_name": "Plastic lined farm pond with portable sprinkler unit",
+            "evidence": [
+              {
+                "chunk_id": "TN-0007",
+                "start_line": 85,
+                "end_line": 85
+              }
+            ]
+          },
+          {
+            "scheme_name": "National Agriculture Development Programme (NADP)",
+            "component_name": "Dry Land Development",
+            "relationship": "HAS_COMPONENT",
+            "object_name": "Unlined farm pond",
+            "evidence": [
+              {
+                "chunk_id": "TN-0007",
+                "start_line": 85,
+                "end_line": 85
+              }
+            ]
+          },
+          {
+            "scheme_name": "National Agriculture Development Programme (NADP)",
+            "component_name": "Dry Land Development",
+            "relationship": "HAS_COMPONENT",
+            "object_name": "Compartmental Bunding",
+            "evidence": [
+              {
+                "chunk_id": "TN-0007",
+                "start_line": 85,
+                "end_line": 85
+              }
+            ]
+          },
+          {
+            "scheme_name": "National Agriculture Development Programme (NADP)",
+            "component_name": "Establishment of land resources inventory and GIS data base",
+            "relationship": "HAS_COMPONENT",
+            "object_name": "Digitisation of cadastral maps of potential crop growing villages",
+            "evidence": [
+              {
+                "chunk_id": "TN-0007",
+                "start_line": 86,
+                "end_line": 86
+              }
+            ]
+          },
+          {
+            "scheme_name": "National Agriculture Development Programme (NADP)",
+            "component_name": null,
+            "relationship": "PROVIDES_BENEFIT",
+            "object_name": "50% subsidy assistance for purchasing newly developed agricultural implements; 25% subsidy for conventional machinery",
+            "evidence": [
+              {
+                "chunk_id": "TN-0007",
+                "start_line": 92,
+                "end_line": 92
+              }
+            ]
+          },
+          {
+            "scheme_name": "National Agriculture Development Programme (NADP)",
+            "component_name": null,
+            "relationship": "REQUIRES_ELIGIBILITY",
+            "object_name": "Farmers of all categories",
+            "evidence": [
+              {
+                "chunk_id": "TN-0006",
+                "start_line": 59,
+                "end_line": 59
+              }
+            ]
+          },
+          {
+            "scheme_name": "National Agriculture Development Programme (NADP)",
+            "component_name": null,
+            "relationship": "HAS_APPLICATION_PROCESS",
+            "object_name": "Machinery are allotted on priority basis",
+            "evidence": [
+              {
+                "chunk_id": "TN-0006",
+                "start_line": 60,
+                "end_line": 60
+              }
+            ]
+          },
+          {
+            "scheme_name": "National Agriculture Development Programme (NADP)",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Assistant Executive Engineer, AED in the Revenue Division",
+            "evidence": [
+              {
+                "chunk_id": "TN-0006",
+                "start_line": 61,
+                "end_line": 61
+              }
+            ]
+          },
+          {
+            "scheme_name": "National Agriculture Development Programme (NADP)",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Executive Engineer, AED in District",
+            "evidence": [
+              {
+                "chunk_id": "TN-0006",
+                "start_line": 61,
+                "end_line": 61
+              }
+            ]
+          },
+          {
+            "scheme_name": "National Agriculture Development Programme (NADP)",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Superintending Engineer, AED in the Region",
+            "evidence": [
+              {
+                "chunk_id": "TN-0006",
+                "start_line": 61,
+                "end_line": 61
+              }
+            ]
+          },
+          {
+            "scheme_name": "National Agriculture Development Programme (NADP)",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35",
+            "evidence": [
+              {
+                "chunk_id": "TN-0006",
+                "start_line": 61,
+                "end_line": 61
+              }
+            ]
+          },
+          {
+            "scheme_name": "National Agriculture Development Programme (NADP)",
+            "component_name": null,
+            "relationship": "HAS_FUNDING",
+            "object_name": "Subsidy assistance",
+            "evidence": [
+              {
+                "chunk_id": "TN-0007",
+                "start_line": 92,
+                "end_line": 92
+              }
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "input_tokens": 2896,
+        "output_tokens": 856
+      }
+    },
+    "TN-0008": {
+      "result": {
+        "facts": [
+          {
+            "scheme_name": "Rain Water Harvesting and Runoff Management Programme",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Assistant Executive Engineer, AED in the Revenue Division",
+            "evidence": [
+              {
+                "chunk_id": "TN-0008",
+                "start_line": 104,
+                "end_line": 104
+              }
+            ]
+          },
+          {
+            "scheme_name": "Rain Water Harvesting and Runoff Management Programme",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Executive Engineer , AED in the District",
+            "evidence": [
+              {
+                "chunk_id": "TN-0008",
+                "start_line": 104,
+                "end_line": 104
+              }
+            ]
+          },
+          {
+            "scheme_name": "Rain Water Harvesting and Runoff Management Programme",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Superintending Engineer , AED in the Region",
+            "evidence": [
+              {
+                "chunk_id": "TN-0008",
+                "start_line": 104,
+                "end_line": 104
+              }
+            ]
+          },
+          {
+            "scheme_name": "Rain Water Harvesting and Runoff Management Programme",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35",
+            "evidence": [
+              {
+                "chunk_id": "TN-0008",
+                "start_line": 104,
+                "end_line": 104
+              }
+            ]
+          },
+          {
+            "scheme_name": "Replacement of old Pumpsets with new Pumpsets.",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Assistant Executive Engineer , AED in the Revenue Division",
+            "evidence": [
+              {
+                "chunk_id": "TN-0009",
+                "start_line": 129,
+                "end_line": 129
+              }
+            ]
+          },
+          {
+            "scheme_name": "Replacement of old Pumpsets with new Pumpsets.",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Executive Engineer, AED in the District",
+            "evidence": [
+              {
+                "chunk_id": "TN-0009",
+                "start_line": 129,
+                "end_line": 129
+              }
+            ]
+          },
+          {
+            "scheme_name": "Replacement of old Pumpsets with new Pumpsets.",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Superintending Engineer, AED in the Region",
+            "evidence": [
+              {
+                "chunk_id": "TN-0009",
+                "start_line": 129,
+                "end_line": 129
+              }
+            ]
+          },
+          {
+            "scheme_name": "Replacement of old Pumpsets with new Pumpsets.",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35",
+            "evidence": [
+              {
+                "chunk_id": "TN-0009",
+                "start_line": 129,
+                "end_line": 129
+              }
+            ]
+          },
+          {
+            "scheme_name": "Replacement of old Pumpsets with new Pumpsets.",
+            "component_name": null,
+            "relationship": "REQUIRES_ELIGIBILITY",
+            "object_name": "Farmers having agricultural wells with old, inefficient Electrical pump sets in all the districts of Tamil Nadu (except Chennai)",
+            "evidence": [
+              {
+                "chunk_id": "TN-0009",
+                "start_line": 128,
+                "end_line": 128
+              }
+            ]
+          },
+          {
+            "scheme_name": "Replacement of old Pumpsets with new Pumpsets.",
+            "component_name": null,
+            "relationship": "HAS_FUNDING",
+            "object_name": "Subsidy of Rs.3500 or 50% of the cost of the pump set Whichever is less for SC/ST Farmers; Subsidy of Rs.2500 or 25% of the cost of the pump set Whichever is less for Other Farmers",
+            "evidence": [
+              {
+                "chunk_id": "TN-0009",
+                "start_line": 120,
+                "end_line": 122
+              }
+            ]
+          },
+          {
+            "scheme_name": "Replacement of old Pumpsets with new Pumpsets.",
+            "component_name": null,
+            "relationship": "AVAILABLE_IN",
+            "object_name": "All Districts (except Chennai)",
+            "evidence": [
+              {
+                "chunk_id": "TN-0009",
+                "start_line": 111,
+                "end_line": 111
+              }
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "input_tokens": 2875,
+        "output_tokens": 730
+      }
+    },
+    "TN-0009": {
+      "result": {
+        "facts": [
+          {
+            "scheme_name": "Replacement of old Pumpsets with new Pumpsets.",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Assistant Executive Engineer, AED in the Revenue Division",
+            "evidence": [
+              {
+                "chunk_id": "TN-0009",
+                "start_line": 129,
+                "end_line": 129
+              }
+            ]
+          },
+          {
+            "scheme_name": "Replacement of old Pumpsets with new Pumpsets.",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Executive Engineer, AED in the District",
+            "evidence": [
+              {
+                "chunk_id": "TN-0009",
+                "start_line": 129,
+                "end_line": 129
+              }
+            ]
+          },
+          {
+            "scheme_name": "Replacement of old Pumpsets with new Pumpsets.",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Superintending Engineer, AED in the Region",
+            "evidence": [
+              {
+                "chunk_id": "TN-0009",
+                "start_line": 129,
+                "end_line": 129
+              }
+            ]
+          },
+          {
+            "scheme_name": "Replacement of old Pumpsets with new Pumpsets.",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35",
+            "evidence": [
+              {
+                "chunk_id": "TN-0009",
+                "start_line": 129,
+                "end_line": 129
+              }
+            ]
+          },
+          {
+            "scheme_name": "Replacement of old Pumpsets with new Pumpsets.",
+            "component_name": null,
+            "relationship": "REQUIRES_ELIGIBILITY",
+            "object_name": "The farmers having agricultural wells with old, inefficient Electrical pump sets in all the districts of Tamil Nadu (except Chennai)",
+            "evidence": [
+              {
+                "chunk_id": "TN-0009",
+                "start_line": 128,
+                "end_line": 128
+              }
+            ]
+          },
+          {
+            "scheme_name": "Replacement of old Pumpsets with new Pumpsets.",
+            "component_name": null,
+            "relationship": "HAS_FUNDING",
+            "object_name": "Subsidy of Rs.3500 or 50% of the cost of the pump set Whichever is less for SC/ST Farmers; Subsidy of Rs.2500 or 25% of the cost of the pump set Whichever is less for Other Farmers",
+            "evidence": [
+              {
+                "chunk_id": "TN-0009",
+                "start_line": 120,
+                "end_line": 121
+              }
+            ]
+          },
+          {
+            "scheme_name": "Replacement of old Pumpsets with new Pumpsets.",
+            "component_name": null,
+            "relationship": "HAS_FUNDING",
+            "object_name": "Subsidy of Rs.6000 or 50% of the cost of the pump set Whichever is less for Pump sets of 5 HP & above; Subsidy of Rs.5000 or 25% of the cost of the pump set Whichever is less for Other Farmers",
+            "evidence": [
+              {
+                "chunk_id": "TN-0009",
+                "start_line": 121,
+                "end_line": 121
+              }
+            ]
+          },
+          {
+            "scheme_name": "Replacement of old Pumpsets with new Pumpsets.",
+            "component_name": null,
+            "relationship": "HAS_FUNDING",
+            "object_name": "Subsidy of Rs.1500 or 50% of the cost of panel Whichever is less for Cost of renewal of panel and other electrical accessories",
+            "evidence": [
+              {
+                "chunk_id": "TN-0009",
+                "start_line": 122,
+                "end_line": 122
+              }
+            ]
+          },
+          {
+            "scheme_name": "Replacement of old Pumpsets with new Pumpsets.",
+            "component_name": null,
+            "relationship": "AVAILABLE_IN",
+            "object_name": "All Districts (except Chennai)",
+            "evidence": [
+              {
+                "chunk_id": "TN-0009",
+                "start_line": 111,
+                "end_line": 111
+              }
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "input_tokens": 2524,
+        "output_tokens": 680
+      }
+    },
+    "TN-0010": {
+      "result": {
+        "facts": [
+          {
+            "scheme_name": "Distribution of Conoweeder and Marker to 3000 Women Self Help Groups",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Assistant Executive Engineer , AED in the Revenue Division",
+            "evidence": [
+              {
+                "chunk_id": "TN-0009",
+                "start_line": 129,
+                "end_line": 129
+              }
+            ]
+          },
+          {
+            "scheme_name": "Distribution of Conoweeder and Marker to 3000 Women Self Help Groups",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Executive Engineer, AED in the District",
+            "evidence": [
+              {
+                "chunk_id": "TN-0009",
+                "start_line": 129,
+                "end_line": 129
+              }
+            ]
+          },
+          {
+            "scheme_name": "Distribution of Conoweeder and Marker to 3000 Women Self Help Groups",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Superintending Engineer, AED in the Region",
+            "evidence": [
+              {
+                "chunk_id": "TN-0009",
+                "start_line": 129,
+                "end_line": 129
+              }
+            ]
+          },
+          {
+            "scheme_name": "Distribution of Conoweeder and Marker to 3000 Women Self Help Groups",
+            "component_name": null,
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35",
+            "evidence": [
+              {
+                "chunk_id": "TN-0009",
+                "start_line": 129,
+                "end_line": 129
+              }
+            ]
+          },
+          {
+            "scheme_name": "Distribution of Conoweeder and Marker to 3000 Women Self Help Groups",
+            "component_name": null,
+            "relationship": "REQUIRES_ELIGIBILITY",
+            "object_name": "Farmers having agricultural wells with old, inefficient Electrical pump sets",
+            "evidence": [
+              {
+                "chunk_id": "TN-0009",
+                "start_line": 128,
+                "end_line": 128
+              }
+            ]
+          },
+          {
+            "scheme_name": "Distribution of Conoweeder and Marker to 3000 Women Self Help Groups",
+            "component_name": null,
+            "relationship": "HAS_FUNDING",
+            "object_name": "Rs.7400/- per women group at free of cost",
+            "evidence": [
+              {
+                "chunk_id": "TN-0010",
+                "start_line": 142,
+                "end_line": 142
+              }
+            ]
+          },
+          {
+            "scheme_name": "Distribution of Conoweeder and Marker to 3000 Women Self Help Groups",
+            "component_name": null,
+            "relationship": "AVAILABLE_IN",
+            "object_name": "All districts except Chennai and The Nilgiris",
+            "evidence": [
+              {
+                "chunk_id": "TN-0010",
+                "start_line": 146,
+                "end_line": 147
+              }
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "input_tokens": 1871,
+        "output_tokens": 479
+      }
+    },
+    "CS-0001": {
+      "result": {
+        "facts": [
+          {
+            "scheme_name": "Institutional Credit Facilities",
+            "component_name": "CropLoan",
+            "relationship": "HAS_COMPONENT",
+            "object_name": "CropLoan",
+            "evidence": [
+              {
+                "chunk_id": "CS-0001",
+                "start_line": 287,
+                "end_line": 287
+              }
+            ]
+          },
+          {
+            "scheme_name": "Institutional Credit Facilities",
+            "component_name": "Produce Marketing Loan",
+            "relationship": "HAS_COMPONENT",
+            "object_name": "Produce Marketing Loan",
+            "evidence": [
+              {
+                "chunk_id": "CS-0001",
+                "start_line": 288,
+                "end_line": 288
+              }
+            ]
+          },
+          {
+            "scheme_name": "Institutional Credit Facilities",
+            "component_name": "Kisan Credit Card Scheme (KCCS)",
+            "relationship": "HAS_COMPONENT",
+            "object_name": "Kisan Credit Card Scheme (KCCS)",
+            "evidence": [
+              {
+                "chunk_id": "CS-0001",
+                "start_line": 289,
+                "end_line": 289
+              }
+            ]
+          },
+          {
+            "scheme_name": "Institutional Credit Facilities",
+            "component_name": "Agricultural Term Loan",
+            "relationship": "HAS_COMPONENT",
+            "object_name": "Agricultural Term Loan",
+            "evidence": [
+              {
+                "chunk_id": "CS-0002",
+                "start_line": 296,
+                "end_line": 296
+              }
+            ]
+          },
+          {
+            "scheme_name": "Integrated Cereal Development Programme (ICDP)-Rice",
+            "component_name": null,
+            "relationship": "IMPLEMENTED_BY",
+            "object_name": "Central Government",
+            "evidence": [
+              {
+                "chunk_id": "CS-0002",
+                "start_line": 299,
+                "end_line": 299
+              }
+            ]
+          },
+          {
+            "scheme_name": "Integrated Cereal Development Programme (ICDP)-Rice",
+            "component_name": null,
+            "relationship": "HAS_FUNDING",
+            "object_name": "100 % central sponsored",
+            "evidence": [
+              {
+                "chunk_id": "CS-0002",
+                "start_line": 300,
+                "end_line": 300
+              }
+            ]
+          },
+          {
+            "scheme_name": "Integrated Cereal Development Programme (ICDP)-Rice",
+            "component_name": null,
+            "relationship": "REQUIRES_ELIGIBILITY",
+            "object_name": "All Categories of Farmers",
+            "evidence": [
+              {
+                "chunk_id": "CS-0002",
+                "start_line": 303,
+                "end_line": 303
+              }
+            ]
+          },
+          {
+            "scheme_name": "Integrated Cereal Development Programme (ICDP)-Rice",
+            "component_name": null,
+            "relationship": "HAS_APPLICATION_PROCESS",
+            "object_name": "Selection of beneficiaries to be done through recommendation of District Agriculture Officer",
+            "evidence": [
+              {
+                "chunk_id": "CS-0002",
+                "start_line": 306,
+                "end_line": 306
+              }
+            ]
+          },
+          {
+            "scheme_name": "Integrated Cereal Development Programme (ICDP)-Rice",
+            "component_name": null,
+            "relationship": "HAS_RESTRICTION",
+            "object_name": "Subsidy per farmer or per activity should not exceed 25% of the cost or the present subsidy level approved under the schemes, whichever is lower",
+            "evidence": [
+              {
+                "chunk_id": "CS-0002",
+                "start_line": 305,
+                "end_line": 305
+              }
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "input_tokens": 2169,
+        "output_tokens": 537
+      }
+    },
+    "CS-0002": {
+      "result": {
+        "facts": [
+          {
+            "scheme_name": "Integrated Cereal Development Programme (ICDP)-Rice",
+            "component_name": "null",
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "District Agriculture Officer",
+            "evidence": [
+              {
+                "chunk_id": "CS-0002",
+                "start_line": 306,
+                "end_line": 306
+              }
+            ]
+          },
+          {
+            "scheme_name": "Integrated Cereal Development Programme (ICDP)-Rice",
+            "component_name": "null",
+            "relationship": "IMPLEMENTED_BY",
+            "object_name": "Central Government",
+            "evidence": [
+              {
+                "chunk_id": "CS-0002",
+                "start_line": 298,
+                "end_line": 299
+              }
+            ]
+          },
+          {
+            "scheme_name": "Integrated Cereal Development Programme (ICDP)-Rice",
+            "component_name": "null",
+            "relationship": "HAS_APPLICATION_PROCESS",
+            "object_name": "Selection of beneficiaries to be done through recommendation of District Agriculture Officer",
+            "evidence": [
+              {
+                "chunk_id": "CS-0002",
+                "start_line": 306,
+                "end_line": 306
+              }
+            ]
+          },
+          {
+            "scheme_name": "Integrated Cereal Development Programme (ICDP)-Rice",
+            "component_name": "null",
+            "relationship": "REQUIRES_ELIGIBILITY",
+            "object_name": "All Categories of Farmers",
+            "evidence": [
+              {
+                "chunk_id": "CS-0002",
+                "start_line": 303,
+                "end_line": 303
+              }
+            ]
+          },
+          {
+            "scheme_name": "Integrated Cereal Development Programme (ICDP)-Rice",
+            "component_name": "null",
+            "relationship": "HAS_FUNDING",
+            "object_name": "100 % central sponsored",
+            "evidence": [
+              {
+                "chunk_id": "CS-0002",
+                "start_line": 300,
+                "end_line": 300
+              }
+            ]
+          },
+          {
+            "scheme_name": "Minikit Programme for Rice",
+            "component_name": "null",
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "State Departments of Agriculture",
+            "evidence": [
+              {
+                "chunk_id": "CS-0003",
+                "start_line": 316,
+                "end_line": 316
+              }
+            ]
+          },
+          {
+            "scheme_name": "Minikit Programme for Rice",
+            "component_name": "null",
+            "relationship": "IMPLEMENTED_BY",
+            "object_name": "Central Government",
+            "evidence": [
+              {
+                "chunk_id": "CS-0003",
+                "start_line": 311,
+                "end_line": 311
+              }
+            ]
+          },
+          {
+            "scheme_name": "Minikit Programme for Rice",
+            "component_name": "null",
+            "relationship": "HAS_APPLICATION_PROCESS",
+            "object_name": "The benefits of the scheme reach the farmers through State Departments of Agriculture",
+            "evidence": [
+              {
+                "chunk_id": "CS-0003",
+                "start_line": 316,
+                "end_line": 316
+              }
+            ]
+          },
+          {
+            "scheme_name": "Minikit Programme for Rice",
+            "component_name": "null",
+            "relationship": "REQUIRES_ELIGIBILITY",
+            "object_name": "All states are eligible to avail this scheme",
+            "evidence": [
+              {
+                "chunk_id": "CS-0003",
+                "start_line": 315,
+                "end_line": 315
+              }
+            ]
+          },
+          {
+            "scheme_name": "Minikit Programme for Rice",
+            "component_name": "null",
+            "relationship": "HAS_FUNDING",
+            "object_name": "100% funded by the Government of India",
+            "evidence": [
+              {
+                "chunk_id": "CS-0003",
+                "start_line": 312,
+                "end_line": 312
+              }
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "input_tokens": 2942,
+        "output_tokens": 568
+      }
+    },
+    "CS-0003": {
+      "result": {
+        "facts": [
+          {
+            "scheme_name": "Integrated Cereal Development Programme (ICDP)-Rice",
+            "component_name": "null",
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "District Agriculture Officer",
+            "evidence": [
+              {
+                "chunk_id": "CS-0003",
+                "start_line": 306,
+                "end_line": 306
+              }
+            ]
+          },
+          {
+            "scheme_name": "Minikit Programme for Rice",
+            "component_name": "null",
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "State Departments of Agriculture",
+            "evidence": [
+              {
+                "chunk_id": "CS-0003",
+                "start_line": 316,
+                "end_line": 316
+              }
+            ]
+          },
+          {
+            "scheme_name": "Minimum support price scheme",
+            "component_name": "null",
+            "relationship": "IMPLEMENTED_BY",
+            "object_name": "National Agricultural Co-operative Marketing Federation - NAFED",
+            "evidence": [
+              {
+                "chunk_id": "CS-0003",
+                "start_line": 325,
+                "end_line": 325
+              }
+            ]
+          },
+          {
+            "scheme_name": "National Agricultural Insurance Scheme (NAIS)",
+            "component_name": "null",
+            "relationship": "CONTACT_OFFICIAL",
+            "object_name": "General Insurance Corporation of India (GIC)",
+            "evidence": [
+              {
+                "chunk_id": "CS-0004",
+                "start_line": 342,
+                "end_line": 342
+              }
+            ]
+          },
+          {
+            "scheme_name": "National Agricultural Insurance Scheme (NAIS)",
+            "component_name": "null",
+            "relationship": "REQUIRES_ELIGIBILITY",
+            "object_name": "All farmers loanee and non-loanee both irrespective of the size of their holding",
+            "evidence": [
+              {
+                "chunk_id": "CS-0004",
+                "start_line": 336,
+                "end_line": 336
+              }
+            ]
+          },
+          {
+            "scheme_name": "National Agricultural Insurance Scheme (NAIS)",
+            "component_name": "null",
+            "relationship": "HAS_FUNDING",
+            "object_name": "Provides subsidy of 50 percent in premium of small and marginal farmers",
+            "evidence": [
+              {
+                "chunk_id": "CS-0004",
+                "start_line": 344,
+                "end_line": 344
+              }
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "input_tokens": 2710,
+        "output_tokens": 359
+      }
+    },
+    "CS-0004": {
+      "result": {
+        "facts": [
+          {
+            "scheme_name": "Minikit Programme for Rice",
+            "component_name": null,
+            "relationship": "HAS_APPLICATION_PROCESS",
+            "object_name": "Selection of beneficiaries to be done through recommendation of District Agriculture Officer.",
+            "evidence": [
+              {
+                "chunk_id": "CS-0003",
+                "start_line": 306,
+                "end_line": 306
+              }
+            ]
+          },
+          {
+            "scheme_name": "Minikit Programme for Rice",
+            "component_name": null,
+            "relationship": "IMPLEMENTED_BY",
+            "object_name": "Department of Agriculture & Cooperation",
+            "evidence": [
+              {
+                "chunk_id": "CS-0003",
+                "start_line": 313,
+                "end_line": 313
+              }
+            ]
+          },
+          {
+            "scheme_name": "Minikit Programme for Rice",
+            "component_name": null,
+            "relationship": "HAS_FUNDING",
+            "object_name": "The programme is 100% funded by the Government of India.",
+            "evidence": [
+              {
+                "chunk_id": "CS-0003",
+                "start_line": 312,
+                "end_line": 312
+              }
+            ]
+          },
+          {
+            "scheme_name": "Minikit Programme for Rice",
+            "component_name": null,
+            "relationship": "REQUIRES_ELIGIBILITY",
+            "object_name": "All states are eligible to avail this scheme.",
+            "evidence": [
+              {
+                "chunk_id": "CS-0003",
+                "start_line": 315,
+                "end_line": 315
+              }
+            ]
+          },
+          {
+            "scheme_name": "National Agricultural Insurance Scheme (NAIS)",
+            "component_name": null,
+            "relationship": "HAS_APPLICATION_PROCESS",
+            "object_name": "Scheme is available to all farmers loanee and non-loanee both irrespective of the size of their holding.",
+            "evidence": [
+              {
+                "chunk_id": "CS-0004",
+                "start_line": 336,
+                "end_line": 336
+              }
+            ]
+          },
+          {
+            "scheme_name": "National Agricultural Insurance Scheme (NAIS)",
+            "component_name": null,
+            "relationship": "IMPLEMENTED_BY",
+            "object_name": "General Insurance Corporation of India (GIC) is the Implementing Agency.",
+            "evidence": [
+              {
+                "chunk_id": "CS-0004",
+                "start_line": 342,
+                "end_line": 342
+              }
+            ]
+          },
+          {
+            "scheme_name": "National Agricultural Insurance Scheme (NAIS)",
+            "component_name": null,
+            "relationship": "HAS_FUNDING",
+            "object_name": "Provides subsidy of 50 percent in premium of small and marginal farmers. The subsidy will be phased out over a period of 5 years on sunset basis.",
+            "evidence": [
+              {
+                "chunk_id": "CS-0004",
+                "start_line": 344,
+                "end_line": 344
+              }
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "input_tokens": 2022,
+        "output_tokens": 449
+      }
+    }
+  }
+}

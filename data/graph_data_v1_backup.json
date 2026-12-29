@@ -1,0 +1,2987 @@
+{
+  "schema_version": 1,
+  "complete": true,
+  "created_utc": "2026-12-27T02:25:41.862195+00:00",
+  "extraction_model": "gpt-4o-mini",
+  "fingerprint": "ee0d1272e637f6fdd0241cbd5f46d31efe7572cc5b89a5211f0dec3413f814dc",
+  "chunks_sha256": "fb898eb91dd04bff5f8fbbf095be07dbccd8b51ba2c5dbedc8a05d30c8378556",
+  "source_sha256": "4da90b8fe56ca31ddb00b1dfd95c0e4cf8a707ed5e53923114d69a19dac8c29b",
+  "target_regions": [
+    "Central Schemes",
+    "Tamil Nadu"
+  ],
+  "stats": {
+    "target_chunks": 14,
+    "accepted_facts": 52,
+    "rejected_facts": 65,
+    "nodes": 84,
+    "relationships": 69,
+    "node_types": {
+      "Scheme": 15,
+      "Eligibility": 8,
+      "Component": 18,
+      "Benefit": 27,
+      "Beneficiary": 3,
+      "Restriction": 2,
+      "Official": 1,
+      "RepaymentTerm": 3,
+      "Cost": 1,
+      "ApplicationProcess": 1,
+      "Objective": 4,
+      "Department": 1
+    },
+    "relationship_types": {
+      "REQUIRES_ELIGIBILITY": 8,
+      "HAS_COMPONENT": 18,
+      "PROVIDES_BENEFIT": 27,
+      "TARGETS_BENEFICIARY": 3,
+      "HAS_RESTRICTION": 2,
+      "CONTACT_OFFICIAL": 1,
+      "HAS_REPAYMENT_TERM": 3,
+      "HAS_COST": 1,
+      "HAS_APPLICATION_PROCESS": 1,
+      "HAS_OBJECTIVE": 4,
+      "IMPLEMENTED_BY": 1
+    },
+    "usage": {
+      "input_tokens": 25587,
+      "output_tokens": 10784
+    }
+  },
+  "nodes": [
+    {
+      "id": "d6b63bccf3393b42ef100b0519a1f31904985ac22923e7316eb928d7c68147dc",
+      "label": "Scheme",
+      "name": "Seed Multiplication Scheme of Paddy",
+      "scope": "Tamil Nadu",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0001"
+      ]
+    },
+    {
+      "id": "4c8fceac16961272ac37ba4c1dca9d0f7959cc782b6b15a927f81fc8890d1fd3",
+      "label": "Eligibility",
+      "name": "All farmers who produce and supply the seeds to the Department of Agriculture on Contract basis are eligible to enroll and register their seed farms under this programme.",
+      "scope": "d6b63bccf3393b42ef100b0519a1f31904985ac22923e7316eb928d7c68147dc",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0001"
+      ]
+    },
+    {
+      "id": "836392b57ae96889583f43d3fd5a7e3f39ad2bf4e45bdfc4c536fea068c5241b",
+      "label": "Scheme",
+      "name": "Cereals Development Programme - Paddy",
+      "scope": "Tamil Nadu",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0002"
+      ]
+    },
+    {
+      "id": "4f7bdda2617e38a78750985ddbac5839adfb9734126ac681e7a74588c83cdaed",
+      "label": "Component",
+      "name": "Quality seed Distribution through seed village concept",
+      "scope": "836392b57ae96889583f43d3fd5a7e3f39ad2bf4e45bdfc4c536fea068c5241b",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0002"
+      ]
+    },
+    {
+      "id": "c283d47f351a8ce3f3634e23896522e5a38aa9d1d621c0baad2af5e98ed09128",
+      "label": "Benefit",
+      "name": "subsidy of Rs.5 per kg of paddy seeds will be allowed in the sale price at the time of purchase at the Agricultural Extension Centers or 50% cost whichever is less",
+      "scope": "4f7bdda2617e38a78750985ddbac5839adfb9734126ac681e7a74588c83cdaed",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0002"
+      ]
+    },
+    {
+      "id": "40bd66ac4f65097e29fc1ba4d57574d661660f608c1daa3d20888b5ec4da147d",
+      "label": "Eligibility",
+      "name": "All farmers are eligible to avail the subsidy under this scheme. Preference will be given to Small/Marginal women farmers and 30% flow will be assured to SC/ST",
+      "scope": "4f7bdda2617e38a78750985ddbac5839adfb9734126ac681e7a74588c83cdaed",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0002"
+      ]
+    },
+    {
+      "id": "9049ccdb5f727728fe1c9ec3335b2a362ec6fde6c986849267c685674b98d571",
+      "label": "Scheme",
+      "name": "Seed Village Scheme",
+      "scope": "Tamil Nadu",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0004"
+      ]
+    },
+    {
+      "id": "1debfc2a4c93f6944dca6d695db3b998b6a8fc17ce3490f737f7d68a1d9a7314",
+      "label": "Component",
+      "name": "Supply of Storage Bin",
+      "scope": "9049ccdb5f727728fe1c9ec3335b2a362ec6fde6c986849267c685674b98d571",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0004"
+      ]
+    },
+    {
+      "id": "58e7edc3a02054e2cf01426843556594c515c016ef963a3c98bf86eebe132ab5",
+      "label": "Benefit",
+      "name": "Rs.2000/- for 20 qtl bin and Rs.1000/- for 10 qtl. bin (or) 25% cost of bin",
+      "scope": "1debfc2a4c93f6944dca6d695db3b998b6a8fc17ce3490f737f7d68a1d9a7314",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0004"
+      ]
+    },
+    {
+      "id": "0a0ebc8271e4e5944c6bebb651ba2e1b25dc8463b31aceb97a0a78a4f12a49ed",
+      "label": "Scheme",
+      "name": "National food security mission rice",
+      "scope": "Tamil Nadu",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0004"
+      ]
+    },
+    {
+      "id": "1d299a64eec2f07e0a55dec16bc5d6226b9ab22fb32dacf7475abf57c5448e2f",
+      "label": "Component",
+      "name": "Inputs for the Demonstration on improved package of practice",
+      "scope": "0a0ebc8271e4e5944c6bebb651ba2e1b25dc8463b31aceb97a0a78a4f12a49ed",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0004"
+      ]
+    },
+    {
+      "id": "bfada07a2a5cb659f6ae553003be3616c0db130a8d5030e5ebdedda97b6c59d6",
+      "label": "Benefit",
+      "name": "@ Rs.2500/- Demo of 0.4 ha or 50% cost whichever is less",
+      "scope": "1d299a64eec2f07e0a55dec16bc5d6226b9ab22fb32dacf7475abf57c5448e2f",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0004"
+      ]
+    },
+    {
+      "id": "8446912abd00752132da25186a58c3d98b392b62ee3a0752c3f6b629d45b83d4",
+      "label": "Component",
+      "name": "Inputs for the Demonstration on SRI",
+      "scope": "0a0ebc8271e4e5944c6bebb651ba2e1b25dc8463b31aceb97a0a78a4f12a49ed",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0004"
+      ]
+    },
+    {
+      "id": "37101ffc6eeda4c869778bc825dcde4fb00b20c2d05f6a0b9b2eb1eeba8f20cc",
+      "label": "Benefit",
+      "name": "@ Rs.3000/- Demo of 0.4 ha or 50% cost whichever is less",
+      "scope": "8446912abd00752132da25186a58c3d98b392b62ee3a0752c3f6b629d45b83d4",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0004"
+      ]
+    },
+    {
+      "id": "118d0ec882787dc65ebbe3e9a2fa874b94ec79c07c5db8a721b7054cbae6e89f",
+      "label": "Component",
+      "name": "Inputs for the Demonstration on Hybrid rice technology",
+      "scope": "0a0ebc8271e4e5944c6bebb651ba2e1b25dc8463b31aceb97a0a78a4f12a49ed",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0004"
+      ]
+    },
+    {
+      "id": "f1c00e38878ed7934f8a5feb1d674783e6ff6e54b0041832358222df6d87263c",
+      "label": "Benefit",
+      "name": "@ Rs.3000/- demo of 0.4 ha or 50% cost whichever is less",
+      "scope": "118d0ec882787dc65ebbe3e9a2fa874b94ec79c07c5db8a721b7054cbae6e89f",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0004"
+      ]
+    },
+    {
+      "id": "dbed03d339ea900c23f195f4fc7d45dbaf113efca5a8076f1a842713d5511a1a",
+      "label": "Component",
+      "name": "Production incentive Hybrid rice seeds",
+      "scope": "0a0ebc8271e4e5944c6bebb651ba2e1b25dc8463b31aceb97a0a78a4f12a49ed",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0004"
+      ]
+    },
+    {
+      "id": "27094fba9369c83ef334708f9ae89ae94f9d3779088da31e0a6757bb25b55fbc",
+      "label": "Benefit",
+      "name": "@ Rs.1000/-qtl",
+      "scope": "dbed03d339ea900c23f195f4fc7d45dbaf113efca5a8076f1a842713d5511a1a",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0004"
+      ]
+    },
+    {
+      "id": "f6ab381b21076d282794ab4da8c30ca377ef622cd809280d778c0239e0dcca7a",
+      "label": "Component",
+      "name": "Distribution subsidy of Hybrid rice seeds",
+      "scope": "0a0ebc8271e4e5944c6bebb651ba2e1b25dc8463b31aceb97a0a78a4f12a49ed",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0004"
+      ]
+    },
+    {
+      "id": "3c634d09ecca369f2a5272dba96b68e9484729df2de00ccc0e553377b8766b84",
+      "label": "Benefit",
+      "name": "@ Rs.2000/-qtl or 50% cost whichever is less",
+      "scope": "f6ab381b21076d282794ab4da8c30ca377ef622cd809280d778c0239e0dcca7a",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0004"
+      ]
+    },
+    {
+      "id": "f4aaed8b1879197ed21976724dabf5a2149c7e23c6b7e07c410bfe495ac94b2c",
+      "label": "Component",
+      "name": "Incentives for Micro Nutrients",
+      "scope": "0a0ebc8271e4e5944c6bebb651ba2e1b25dc8463b31aceb97a0a78a4f12a49ed",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0004"
+      ]
+    },
+    {
+      "id": "3feacbff9de2d75838898eeeb829dc90b519ab87d03f472cfe1aa0c5d416960f",
+      "label": "Benefit",
+      "name": "@ Rs.500/-ha or 50% cost whichever is less",
+      "scope": "f4aaed8b1879197ed21976724dabf5a2149c7e23c6b7e07c410bfe495ac94b2c",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0004"
+      ]
+    },
+    {
+      "id": "c4013ed43c7ace44e70e61d4ff7b5285411567e40b44620762bfe8ae8e49e84c",
+      "label": "Component",
+      "name": "Incentives for Conoweeder and otherFarm Implements",
+      "scope": "0a0ebc8271e4e5944c6bebb651ba2e1b25dc8463b31aceb97a0a78a4f12a49ed",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0004"
+      ]
+    },
+    {
+      "id": "219ce582dcd9b8f7d71ebdd53f85e80b42a390378e848a45d18071490ba22a5c",
+      "label": "Benefit",
+      "name": "@ Rs.3000/- implement per farmer or 50% cost whichever is less",
+      "scope": "c4013ed43c7ace44e70e61d4ff7b5285411567e40b44620762bfe8ae8e49e84c",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0004"
+      ]
+    },
+    {
+      "id": "fba73aaa573b319afdbc29e0aecbd610ceaa57cf446f55df6616b7594af50318",
+      "label": "Component",
+      "name": "Plant Protection Chemicals and Bio-Pesticides",
+      "scope": "0a0ebc8271e4e5944c6bebb651ba2e1b25dc8463b31aceb97a0a78a4f12a49ed",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0004"
+      ]
+    },
+    {
+      "id": "0058151efd366bc458465dd71d879a55b719f945448b9bfdc2695235a6803e5e",
+      "label": "Benefit",
+      "name": "@ of 50% subsidy or Rs.500/- ha whichever is less",
+      "scope": "fba73aaa573b319afdbc29e0aecbd610ceaa57cf446f55df6616b7594af50318",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0004"
+      ]
+    },
+    {
+      "id": "776c5b1571be209ca42cf52c342bcb181905d28689d5d480fb00ecd9b0742e34",
+      "label": "Component",
+      "name": "Distribution of Transplanter",
+      "scope": "0a0ebc8271e4e5944c6bebb651ba2e1b25dc8463b31aceb97a0a78a4f12a49ed",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0004"
+      ]
+    },
+    {
+      "id": "7c0eecf71530d6e425c3030266af67bfc52f46f2bc794262e0ff7f13ad3508bd",
+      "label": "Benefit",
+      "name": "at Rs.70,000/-(or) 50% cost whichever is less",
+      "scope": "776c5b1571be209ca42cf52c342bcb181905d28689d5d480fb00ecd9b0742e34",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0004"
+      ]
+    },
+    {
+      "id": "589189ecd33b50bf9142d15483d89792b92c0674262386165aa656f1df6c5033",
+      "label": "Beneficiary",
+      "name": "All farmers in the National Food Security Mission Rice districts. 33% of the allocation to SF / MF / Women farmers. 16% of the total allocation to SC farmers and 8% to ST farmers. Assistance limited to five hectare per farmer.",
+      "scope": "global",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0004"
+      ]
+    },
+    {
+      "id": "7d7bc81cdc2a6da2e9a5df61a436e2d0b4e90fd203b030bdd6fe859a477e822e",
+      "label": "Scheme",
+      "name": "Agricultural Mechanisation Programme",
+      "scope": "Tamil Nadu",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0005"
+      ]
+    },
+    {
+      "id": "5ad5949e707ec78b6deb012281bd0a69a18f333a3452b18d90d1acff81efbece",
+      "label": "Component",
+      "name": "Subsidy assistance for procuring Agricultural Machinery and implements such as Tractors, Power Tillers, Self propelled Paddy Transplanters, Self propelled paddy reapers, Rotavator, Cultivator, Disc Plough, Chisel Plough etc.",
+      "scope": "7d7bc81cdc2a6da2e9a5df61a436e2d0b4e90fd203b030bdd6fe859a477e822e",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0005"
+      ]
+    },
+    {
+      "id": "298c5b5b824b04cbee5208e04fea87247bf322b9c3c4282632e0b610f23b35f3",
+      "label": "Benefit",
+      "name": "25% of the cost of machinery / implements or the ceiling limit prescribed by Government of India for each machinery / implement, whichever is less.",
+      "scope": "7d7bc81cdc2a6da2e9a5df61a436e2d0b4e90fd203b030bdd6fe859a477e822e",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0005"
+      ]
+    },
+    {
+      "id": "27c80c86092fb6f1e8308ed00c1602f8cd41d56c50fc76511c72c69e8a476fd5",
+      "label": "Scheme",
+      "name": "Land Development Scheme Area of operation",
+      "scope": "Tamil Nadu",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0006"
+      ]
+    },
+    {
+      "id": "a6d5d6aa5002bfd212257c5dea29ac96be614501c2e9b700e86499b20daada99",
+      "label": "Benefit",
+      "name": "Agricultural Engineering Department hires out machinery to farmers as per Government approved hire charges",
+      "scope": "27c80c86092fb6f1e8308ed00c1602f8cd41d56c50fc76511c72c69e8a476fd5",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0006"
+      ]
+    },
+    {
+      "id": "d242f4f542847a02d74d2c186be89cfdf9a4d6287802fbb74dd658e414c36400",
+      "label": "Eligibility",
+      "name": "Farmers of all categories",
+      "scope": "27c80c86092fb6f1e8308ed00c1602f8cd41d56c50fc76511c72c69e8a476fd5",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0006"
+      ]
+    },
+    {
+      "id": "a9c94f8330235000fd65c2735c4a0adf8098d837d66e128220bcdbf594915dc7",
+      "label": "Scheme",
+      "name": "National Agriculture Development Programme (NADP)",
+      "scope": "Tamil Nadu",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0007"
+      ]
+    },
+    {
+      "id": "64abc2517797a6e458048fe1bfee7104b39b76ff3e5636eb59592f3fb038cc23",
+      "label": "Benefit",
+      "name": "50% subsidy assistance is provided to farmers for purchasing newly developed agricultural implements such as mini combine harvester, multi crop thrasher, paddy transplanter",
+      "scope": "a9c94f8330235000fd65c2735c4a0adf8098d837d66e128220bcdbf594915dc7",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0007"
+      ]
+    },
+    {
+      "id": "1d1721c5095f22eab3be0591350ceba8af9fb82d865e2428dda29888cdf6d4ac",
+      "label": "Benefit",
+      "name": "25% subsidy assistance is provided to farmers for purchasing conventional machinery / implements such as power tiller, rotavator, cultivator, offset disc harrow, disc plough etc.",
+      "scope": "a9c94f8330235000fd65c2735c4a0adf8098d837d66e128220bcdbf594915dc7",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0007"
+      ]
+    },
+    {
+      "id": "a2faa880a6863dc6268f790b7aa46bf87347943408707026b492357b4e5e0c93",
+      "label": "Scheme",
+      "name": "Rain Water Harvesting and Runoff Management Programme",
+      "scope": "Tamil Nadu",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0008"
+      ]
+    },
+    {
+      "id": "e0222d413da7098fc6960cf07eef886e3b69a5afa7ec4bf75033ea075aee713f",
+      "label": "Benefit",
+      "name": "100% grant is provided on cost of works taken up in community lands",
+      "scope": "a2faa880a6863dc6268f790b7aa46bf87347943408707026b492357b4e5e0c93",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0008"
+      ]
+    },
+    {
+      "id": "e2806009316cc5b33942325caf5030bd6f85e99ff885124c632d19cb55b8a770",
+      "label": "Restriction",
+      "name": "beneficiaries are required to contribute 10% of the cost of works",
+      "scope": "a2faa880a6863dc6268f790b7aa46bf87347943408707026b492357b4e5e0c93",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0008"
+      ]
+    },
+    {
+      "id": "fef71e1708e397ef9373624b1bebddd2d7ddf9616e4cd5c5a1c8eaba3d63b054",
+      "label": "Scheme",
+      "name": "Replacement of old Pumpsets with new Pumpsets.",
+      "scope": "Tamil Nadu",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0009"
+      ]
+    },
+    {
+      "id": "0660e210015a765de495d94af9dc320af3d6c42c87cc92bc6b9c2ad340f14d8d",
+      "label": "Component",
+      "name": "Pump sets below 5 HP",
+      "scope": "fef71e1708e397ef9373624b1bebddd2d7ddf9616e4cd5c5a1c8eaba3d63b054",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0009"
+      ]
+    },
+    {
+      "id": "6bff5c54029836ffbd0af26bcee237dc4ed51573fa98acfc3ccf097cf864bfbf",
+      "label": "Benefit",
+      "name": "Subsidy of Rs.3500 or 50% of the cost of the pump set Whichever is less",
+      "scope": "0660e210015a765de495d94af9dc320af3d6c42c87cc92bc6b9c2ad340f14d8d",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0009"
+      ]
+    },
+    {
+      "id": "befc7838eb1d91db95d677bed4b07826d9d7cbf14db31f94c9ee1667798f3960",
+      "label": "Benefit",
+      "name": "Subsidy of Rs.2500 or 25% of the cost of the pump set. Whichever is less.",
+      "scope": "0660e210015a765de495d94af9dc320af3d6c42c87cc92bc6b9c2ad340f14d8d",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0009"
+      ]
+    },
+    {
+      "id": "42d4397cf0ed9c7cdd983ee4acf1df8665ae3707be276656828c546200146200",
+      "label": "Component",
+      "name": "Pump sets of 5 HP &above",
+      "scope": "fef71e1708e397ef9373624b1bebddd2d7ddf9616e4cd5c5a1c8eaba3d63b054",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0009"
+      ]
+    },
+    {
+      "id": "658610e9cd3aebd5254ab1a210a8e6ba5ac7879b901b0f32c1e4f6503c7b6224",
+      "label": "Benefit",
+      "name": "Subsidy of Rs.6000 or 50% of the cost of the pump set Whichever is less",
+      "scope": "42d4397cf0ed9c7cdd983ee4acf1df8665ae3707be276656828c546200146200",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0009"
+      ]
+    },
+    {
+      "id": "d13819884ae4371f070761123a771d1964115f5ec8d2f69465deaf4aa44b4ae1",
+      "label": "Benefit",
+      "name": "Subsidy of Rs.5000 or 25% of the cost of the pump set. Whichever is less.",
+      "scope": "42d4397cf0ed9c7cdd983ee4acf1df8665ae3707be276656828c546200146200",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0009"
+      ]
+    },
+    {
+      "id": "6803ccabffbbfa9a3196472e90c73eef1cdf6dfdfb238f574fbe11a4f10d1c1e",
+      "label": "Component",
+      "name": "Cost of renewal of panel and other electrical accessories",
+      "scope": "fef71e1708e397ef9373624b1bebddd2d7ddf9616e4cd5c5a1c8eaba3d63b054",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0009"
+      ]
+    },
+    {
+      "id": "e714e02373aa1c387d417e0efb5ea313927a7d52166b3d32b5fc9629fed7075c",
+      "label": "Benefit",
+      "name": "Subsidy of Rs.1500 or 50% of the cost of panel Whichever is less.",
+      "scope": "6803ccabffbbfa9a3196472e90c73eef1cdf6dfdfb238f574fbe11a4f10d1c1e",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0009"
+      ]
+    },
+    {
+      "id": "a06d802dad6ca069a1d9beff9db4cbb60843805d0f8074269b68e52b585931b3",
+      "label": "Eligibility",
+      "name": "The farmers having agricultural wells with old, inefficient Electrical pump sets in all the districts of Tamil Nadu (except Chennai)",
+      "scope": "fef71e1708e397ef9373624b1bebddd2d7ddf9616e4cd5c5a1c8eaba3d63b054",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0009"
+      ]
+    },
+    {
+      "id": "26aea66778572de1170db654f10beb0781d4e62eb72b9ff344ffba5b6f2ac7a5",
+      "label": "Official",
+      "name": "Assistant Executive Engineer , AED in the Revenue Division. Executive Engineer, AED in the District. Superintending Engineer, AED in the Region. Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35. Phone 2435 2686 , 2435 2622",
+      "scope": "Tamil Nadu",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0009"
+      ]
+    },
+    {
+      "id": "8a0c4c1e51d42a1abac3304fae470ca9e85c837163641e6627b34e1ab4b11613",
+      "label": "Scheme",
+      "name": "Distribution of Conoweeder and Marker to 3000 Women Self Help Groups",
+      "scope": "Tamil Nadu",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0010"
+      ]
+    },
+    {
+      "id": "0bd9fbd7db21ff504eb8333811dc2888500f4989030e7815523c92c3938f125e",
+      "label": "Benefit",
+      "name": "Supply of 5 Conoweeders and one Marker @ Rs.7400/- per women group at free of cost for custom hiring to ensure easy accessibility of implements",
+      "scope": "8a0c4c1e51d42a1abac3304fae470ca9e85c837163641e6627b34e1ab4b11613",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0010"
+      ]
+    },
+    {
+      "id": "e5b75ca770859a62ba7bab414986b6d3e94e4eb6dc988b1cf4297f3598106ccf",
+      "label": "Beneficiary",
+      "name": "3000 TANWABE / SHG Women Groups of all districts except Chennai and The Nilgiris",
+      "scope": "global",
+      "aliases": [],
+      "regions": [
+        "Tamil Nadu"
+      ],
+      "chunk_ids": [
+        "TN-0010"
+      ]
+    },
+    {
+      "id": "948d129a98216456d2acb7f64bc2c8914b84b24cd444885daa52829434dd20a1",
+      "label": "Scheme",
+      "name": "Institutional Credit Facilities",
+      "scope": "Central Schemes",
+      "aliases": [],
+      "regions": [
+        "Central Schemes"
+      ],
+      "chunk_ids": [
+        "CS-0001"
+      ]
+    },
+    {
+      "id": "459a23329b07059d0932214b660009148d06ffaa0dadbd0cadaf9e8f9fd52cd1",
+      "label": "Component",
+      "name": "CropLoan",
+      "scope": "948d129a98216456d2acb7f64bc2c8914b84b24cd444885daa52829434dd20a1",
+      "aliases": [],
+      "regions": [
+        "Central Schemes"
+      ],
+      "chunk_ids": [
+        "CS-0001"
+      ]
+    },
+    {
+      "id": "13d9f1aee569919af0555a960d05c3d453d2d6cab03bbb8f478edda056bf7686",
+      "label": "Benefit",
+      "name": "To meet cultivation expenses for various crops as short-term loan.",
+      "scope": "459a23329b07059d0932214b660009148d06ffaa0dadbd0cadaf9e8f9fd52cd1",
+      "aliases": [],
+      "regions": [
+        "Central Schemes"
+      ],
+      "chunk_ids": [
+        "CS-0001"
+      ]
+    },
+    {
+      "id": "8d9c45d21471e07cf43822f1002a1c30a47e7b3c78fd9a806e069688200fd9cf",
+      "label": "Eligibility",
+      "name": "All categories of farmers.",
+      "scope": "459a23329b07059d0932214b660009148d06ffaa0dadbd0cadaf9e8f9fd52cd1",
+      "aliases": [],
+      "regions": [
+        "Central Schemes"
+      ],
+      "chunk_ids": [
+        "CS-0001"
+      ]
+    },
+    {
+      "id": "2e04e74342d9c32b9062dbd89e2873975b50f1d03e13041dcf0b48975e896327",
+      "label": "RepaymentTerm",
+      "name": "not exceeding 18 months",
+      "scope": "459a23329b07059d0932214b660009148d06ffaa0dadbd0cadaf9e8f9fd52cd1",
+      "aliases": [],
+      "regions": [
+        "Central Schemes"
+      ],
+      "chunk_ids": [
+        "CS-0001"
+      ]
+    },
+    {
+      "id": "c4d394bf6100fc8aeb7e20b3a2e1d55691c0f51fd796ab58bdbb2bfdcc5db3e2",
+      "label": "Component",
+      "name": "Produce Marketing Loan",
+      "scope": "948d129a98216456d2acb7f64bc2c8914b84b24cd444885daa52829434dd20a1",
+      "aliases": [],
+      "regions": [
+        "Central Schemes"
+      ],
+      "chunk_ids": [
+        "CS-0001"
+      ]
+    },
+    {
+      "id": "aa85fb960432168e007c4fedbef2a95a2f1d24e9504b0ab3135ef40729817a23",
+      "label": "Benefit",
+      "name": "This loan is given to help farmers to store produce on their own to avoid distress sale.",
+      "scope": "c4d394bf6100fc8aeb7e20b3a2e1d55691c0f51fd796ab58bdbb2bfdcc5db3e2",
+      "aliases": [],
+      "regions": [
+        "Central Schemes"
+      ],
+      "chunk_ids": [
+        "CS-0001"
+      ]
+    },
+    {
+      "id": "e50c717c23aff5854a2d5e1463c6024d355d0c84877ea39418151c34e6a6a347",
+      "label": "Eligibility",
+      "name": "All categories of farmers.",
+      "scope": "c4d394bf6100fc8aeb7e20b3a2e1d55691c0f51fd796ab58bdbb2bfdcc5db3e2",
+      "aliases": [],
+      "regions": [
+        "Central Schemes"
+      ],
+      "chunk_ids": [
+        "CS-0001"
+      ]
+    },
+    {
+      "id": "e93a7dbaf98210b1aa966fd9e4bf0d6123eb5ab07a8ce867f24a3087ca989b95",
+      "label": "RepaymentTerm",
+      "name": "does not exceed 6 months",
+      "scope": "c4d394bf6100fc8aeb7e20b3a2e1d55691c0f51fd796ab58bdbb2bfdcc5db3e2",
+      "aliases": [],
+      "regions": [
+        "Central Schemes"
+      ],
+      "chunk_ids": [
+        "CS-0001"
+      ]
+    },
+    {
+      "id": "3715b7fb416031dc4d9fa12d27068baeabfaa2370ec06c80bca1cda0551b616e",
+      "label": "Component",
+      "name": "Kisan Credit Card Scheme (KCCS)",
+      "scope": "948d129a98216456d2acb7f64bc2c8914b84b24cd444885daa52829434dd20a1",
+      "aliases": [],
+      "regions": [
+        "Central Schemes"
+      ],
+      "chunk_ids": [
+        "CS-0001"
+      ]
+    },
+    {
+      "id": "77f86ace21bcb17815d2c33f5e36e99d0c8d33eebc89ea69ea2cd71eaf963d84",
+      "label": "Benefit",
+      "name": "This card provides running account facilities to farmers to meet their production credit and contingency needs.",
+      "scope": "3715b7fb416031dc4d9fa12d27068baeabfaa2370ec06c80bca1cda0551b616e",
+      "aliases": [],
+      "regions": [
+        "Central Schemes"
+      ],
+      "chunk_ids": [
+        "CS-0001"
+      ]
+    },
+    {
+      "id": "11d15ca40a9e5881b5707c0a8bf63351d949566376195f6d0e00adc4f929ad33",
+      "label": "Eligibility",
+      "name": "All agriculture clients having good track record for the last two years.",
+      "scope": "3715b7fb416031dc4d9fa12d27068baeabfaa2370ec06c80bca1cda0551b616e",
+      "aliases": [],
+      "regions": [
+        "Central Schemes"
+      ],
+      "chunk_ids": [
+        "CS-0001"
+      ]
+    },
+    {
+      "id": "fdff8389dd4d91396f7ef845ce86039e606d5e722bbffb4aa81e8c412803a181",
+      "label": "RepaymentTerm",
+      "name": "valid for 3 years subject to annual review",
+      "scope": "3715b7fb416031dc4d9fa12d27068baeabfaa2370ec06c80bca1cda0551b616e",
+      "aliases": [],
+      "regions": [
+        "Central Schemes"
+      ],
+      "chunk_ids": [
+        "CS-0001"
+      ]
+    },
+    {
+      "id": "06edb7ff1873af08c71afc8ec12ff42d4c320ad5c794bf2a3e226c00e951c532",
+      "label": "Cost",
+      "name": "Minimum credit limit is Rs. 3000/-",
+      "scope": "3715b7fb416031dc4d9fa12d27068baeabfaa2370ec06c80bca1cda0551b616e",
+      "aliases": [],
+      "regions": [
+        "Central Schemes"
+      ],
+      "chunk_ids": [
+        "CS-0001"
+      ]
+    },
+    {
+      "id": "49fdfb3ccea91eb7e7ac1e8b35c132b422954e6130c3c48e07bf41462405c6fd",
+      "label": "Scheme",
+      "name": "Agricultural Term Loan",
+      "scope": "Central Schemes",
+      "aliases": [],
+      "regions": [
+        "Central Schemes"
+      ],
+      "chunk_ids": [
+        "CS-0002"
+      ]
+    },
+    {
+      "id": "900e2482725b66339cce6d8b667daf42e7897eb07388fc0d82628a81054153c6",
+      "label": "Benefit",
+      "name": "Loan to create assets facilitating crop production/income generation",
+      "scope": "49fdfb3ccea91eb7e7ac1e8b35c132b422954e6130c3c48e07bf41462405c6fd",
+      "aliases": [],
+      "regions": [
+        "Central Schemes"
+      ],
+      "chunk_ids": [
+        "CS-0002"
+      ]
+    },
+    {
+      "id": "b6e60f4e8ccf5e4ba5a342bcabbdc7c44a6153d7004de6f07196eb599b25662a",
+      "label": "Eligibility",
+      "name": "All categories of farmers (small/medium and agricultural labourers) are eligible, provided they have necessary experience in the activity and required area",
+      "scope": "49fdfb3ccea91eb7e7ac1e8b35c132b422954e6130c3c48e07bf41462405c6fd",
+      "aliases": [],
+      "regions": [
+        "Central Schemes"
+      ],
+      "chunk_ids": [
+        "CS-0002"
+      ]
+    },
+    {
+      "id": "938d837833f6f797e62b15f5e5ad13e226e63dbf4545cf25b72382d4e62d6f1f",
+      "label": "Scheme",
+      "name": "Integrated Cereal Development Programme (ICDP)-Rice",
+      "scope": "Central Schemes",
+      "aliases": [],
+      "regions": [
+        "Central Schemes"
+      ],
+      "chunk_ids": [
+        "CS-0002"
+      ]
+    },
+    {
+      "id": "25da3c82eb68e3bf2ff611c828e6f4aed4f2d55141901035c4628b6e596137b3",
+      "label": "Benefit",
+      "name": "Subsidy on various components including agriculture implements such as Plant Protection Equipments",
+      "scope": "938d837833f6f797e62b15f5e5ad13e226e63dbf4545cf25b72382d4e62d6f1f",
+      "aliases": [],
+      "regions": [
+        "Central Schemes"
+      ],
+      "chunk_ids": [
+        "CS-0002"
+      ]
+    },
+    {
+      "id": "ba9d52b46f760c05fe04fca0cf9e4106ef43dede623baf8388c2b978ed04641c",
+      "label": "ApplicationProcess",
+      "name": "Selection of beneficiaries to be done through recommendation of District Agriculture Officer",
+      "scope": "938d837833f6f797e62b15f5e5ad13e226e63dbf4545cf25b72382d4e62d6f1f",
+      "aliases": [],
+      "regions": [
+        "Central Schemes"
+      ],
+      "chunk_ids": [
+        "CS-0002"
+      ]
+    },
+    {
+      "id": "e53e97169e6597780475cfe143414cbe0ee5c2b7db7028ba5b82fa924a395d15",
+      "label": "Scheme",
+      "name": "Minikit Programme for Rice",
+      "scope": "Central Schemes",
+      "aliases": [],
+      "regions": [
+        "Central Schemes"
+      ],
+      "chunk_ids": [
+        "CS-0003"
+      ]
+    },
+    {
+      "id": "c4d08d91e4daa7e0b70fc39b1b71ee31c3d7faaeaf2310f0c8b575e74b3286b0",
+      "label": "Objective",
+      "name": "Increase productivity by popularising the use of newly released hybrid/high yielding varieties",
+      "scope": "e53e97169e6597780475cfe143414cbe0ee5c2b7db7028ba5b82fa924a395d15",
+      "aliases": [],
+      "regions": [
+        "Central Schemes"
+      ],
+      "chunk_ids": [
+        "CS-0003"
+      ]
+    },
+    {
+      "id": "465d9c0d93529fd740142fb328e8143ba257f62f0a7a61be23c3cb61bb412dfd",
+      "label": "Scheme",
+      "name": "National Agricultural Insurance Scheme (NAIS)",
+      "scope": "Central Schemes",
+      "aliases": [],
+      "regions": [
+        "Central Schemes"
+      ],
+      "chunk_ids": [
+        "CS-0004"
+      ]
+    },
+    {
+      "id": "47aade21ed97655efcf79253e7c6732411da83ab3f66ac8d5055fe0e4225f82a",
+      "label": "Beneficiary",
+      "name": "Scheme is available to all farmers loanee and non-loanee both irrespective of the size of their holding.",
+      "scope": "global",
+      "aliases": [],
+      "regions": [
+        "Central Schemes"
+      ],
+      "chunk_ids": [
+        "CS-0004"
+      ]
+    },
+    {
+      "id": "e03ae4af24221b76fd2d92959d36a1b35d971b6605c7c38765c956e8dcdd9a0c",
+      "label": "Objective",
+      "name": "To provide insurance coverage and financial support to the farmers in the event of failure of any of the notified crop as a result of natural calamities, pests and diseases attack.",
+      "scope": "465d9c0d93529fd740142fb328e8143ba257f62f0a7a61be23c3cb61bb412dfd",
+      "aliases": [],
+      "regions": [
+        "Central Schemes"
+      ],
+      "chunk_ids": [
+        "CS-0004"
+      ]
+    },
+    {
+      "id": "35c57061f16aab015688be006ac0c24df3cb666960a36ba99f1c20e48396ba97",
+      "label": "Objective",
+      "name": "To encourage the farmers to adopt progressive farming practices, high value in-puts and high technology in agriculture.",
+      "scope": "465d9c0d93529fd740142fb328e8143ba257f62f0a7a61be23c3cb61bb412dfd",
+      "aliases": [],
+      "regions": [
+        "Central Schemes"
+      ],
+      "chunk_ids": [
+        "CS-0004"
+      ]
+    },
+    {
+      "id": "e10111ca854dbfd593283984d62b54a1c5f890d50907424a5bc77b460aade161",
+      "label": "Objective",
+      "name": "To help to stabilize farm incomes, particularly in disaster years.",
+      "scope": "465d9c0d93529fd740142fb328e8143ba257f62f0a7a61be23c3cb61bb412dfd",
+      "aliases": [],
+      "regions": [
+        "Central Schemes"
+      ],
+      "chunk_ids": [
+        "CS-0004"
+      ]
+    },
+    {
+      "id": "cbfb568d0f74ff678221e5a83fa594b673dc0b29bd64b13f6901b34e3a3efba7",
+      "label": "Department",
+      "name": "General Insurance Corporation of India (GIC) is the Implementing Agency.",
+      "scope": "Central Schemes",
+      "aliases": [],
+      "regions": [
+        "Central Schemes"
+      ],
+      "chunk_ids": [
+        "CS-0004"
+      ]
+    },
+    {
+      "id": "3053a76fd9628d14b6c0a848c62e38937c8799a9e48f3559ae0c06f56b27ec0d",
+      "label": "Restriction",
+      "name": "Provides subsidy of 50 percent in premium of small and marginal farmers. The subsidy will be phased out over a period of 5 years on sunset basis.",
+      "scope": "465d9c0d93529fd740142fb328e8143ba257f62f0a7a61be23c3cb61bb412dfd",
+      "aliases": [],
+      "regions": [
+        "Central Schemes"
+      ],
+      "chunk_ids": [
+        "CS-0004"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "1cffecaa6dfd8d81e2eb0be99fd1a4d5c893d076f65b2fb6f3ee54a8e300b4d9",
+      "source_id": "d6b63bccf3393b42ef100b0519a1f31904985ac22923e7316eb928d7c68147dc",
+      "target_id": "4c8fceac16961272ac37ba4c1dca9d0f7959cc782b6b15a927f81fc8890d1fd3",
+      "type": "REQUIRES_ELIGIBILITY",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0001"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0001",
+          "quote": "All farmers who produce and supply the seeds to the Department of Agriculture on Contract basis are eligible to enroll and register their seed farms under this programme.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 18,
+          "source_line_end": 18
+        }
+      ]
+    },
+    {
+      "id": "7ca292bf87e9fccc8d595910f49a5faf89cce289fb680254418b47f58cf695fe",
+      "source_id": "836392b57ae96889583f43d3fd5a7e3f39ad2bf4e45bdfc4c536fea068c5241b",
+      "target_id": "4f7bdda2617e38a78750985ddbac5839adfb9734126ac681e7a74588c83cdaed",
+      "type": "HAS_COMPONENT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0002"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0002",
+          "quote": "A subsidy of Rs.5 per kg of paddy seeds will be allowed in the sale price at the time of purchase at the Agricultural Extension Centers or 50% cost whichever is less",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 24,
+          "source_line_end": 24
+        },
+        {
+          "chunk_id": "TN-0002",
+          "quote": "All farmers are eligible to avail the subsidy under this scheme. Preference will be given to Small/Marginal women farmers and 30% flow will be assured to SC/ST",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 24,
+          "source_line_end": 24
+        }
+      ]
+    },
+    {
+      "id": "07dcdad92b2e2f8a3f61cc535dfb26951560bd65a5815489abb688ce43987439",
+      "source_id": "4f7bdda2617e38a78750985ddbac5839adfb9734126ac681e7a74588c83cdaed",
+      "target_id": "c283d47f351a8ce3f3634e23896522e5a38aa9d1d621c0baad2af5e98ed09128",
+      "type": "PROVIDES_BENEFIT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0002"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0002",
+          "quote": "A subsidy of Rs.5 per kg of paddy seeds will be allowed in the sale price at the time of purchase at the Agricultural Extension Centers or 50% cost whichever is less",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 24,
+          "source_line_end": 24
+        }
+      ]
+    },
+    {
+      "id": "09921e4ae825f77c75bea286b3ca27e0e30c163687e6f5b27dbd84abb344297f",
+      "source_id": "4f7bdda2617e38a78750985ddbac5839adfb9734126ac681e7a74588c83cdaed",
+      "target_id": "40bd66ac4f65097e29fc1ba4d57574d661660f608c1daa3d20888b5ec4da147d",
+      "type": "REQUIRES_ELIGIBILITY",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0002"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0002",
+          "quote": "All farmers are eligible to avail the subsidy under this scheme. Preference will be given to Small/Marginal women farmers and 30% flow will be assured to SC/ST",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 24,
+          "source_line_end": 24
+        }
+      ]
+    },
+    {
+      "id": "9a0bbc6e603fd8c60d7d5e5ea198f1e30206a88a22b2fd319444788c84403711",
+      "source_id": "9049ccdb5f727728fe1c9ec3335b2a362ec6fde6c986849267c685674b98d571",
+      "target_id": "1debfc2a4c93f6944dca6d695db3b998b6a8fc17ce3490f737f7d68a1d9a7314",
+      "type": "HAS_COMPONENT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0004"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0004",
+          "quote": "Rs.2000/- for 20 qtl bin and Rs.1000/- for 10 qtl. bin (or) 25% cost of bin",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 36,
+          "source_line_end": 36
+        }
+      ]
+    },
+    {
+      "id": "154bad67d9172a227bb64d12c9b74584c06d5f0fdb97675749b9caa0cfa5e735",
+      "source_id": "1debfc2a4c93f6944dca6d695db3b998b6a8fc17ce3490f737f7d68a1d9a7314",
+      "target_id": "58e7edc3a02054e2cf01426843556594c515c016ef963a3c98bf86eebe132ab5",
+      "type": "PROVIDES_BENEFIT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0004"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0004",
+          "quote": "Rs.2000/- for 20 qtl bin and Rs.1000/- for 10 qtl. bin (or) 25% cost of bin",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 36,
+          "source_line_end": 36
+        }
+      ]
+    },
+    {
+      "id": "89333c7df2e5838d917b160f2dba0a8e08a7d445c15170d8c4781bce59450688",
+      "source_id": "0a0ebc8271e4e5944c6bebb651ba2e1b25dc8463b31aceb97a0a78a4f12a49ed",
+      "target_id": "1d299a64eec2f07e0a55dec16bc5d6226b9ab22fb32dacf7475abf57c5448e2f",
+      "type": "HAS_COMPONENT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0004"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0004",
+          "quote": "- Inputs for the Demonstration on improved package of practice @ Rs.2500/- Demo of 0.4 ha or 50% cost whichever is less",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 38,
+          "source_line_end": 38
+        }
+      ]
+    },
+    {
+      "id": "3c4de5ecb854fd661aaf091104ac946c86bffd56a0a166659cadfb5fb70237b5",
+      "source_id": "1d299a64eec2f07e0a55dec16bc5d6226b9ab22fb32dacf7475abf57c5448e2f",
+      "target_id": "bfada07a2a5cb659f6ae553003be3616c0db130a8d5030e5ebdedda97b6c59d6",
+      "type": "PROVIDES_BENEFIT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0004"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0004",
+          "quote": "- Inputs for the Demonstration on improved package of practice @ Rs.2500/- Demo of 0.4 ha or 50% cost whichever is less",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 38,
+          "source_line_end": 38
+        }
+      ]
+    },
+    {
+      "id": "52de7695c2b9feb94054056c6515a918473b529b5ef4b7cc9372cef1a8e146e1",
+      "source_id": "0a0ebc8271e4e5944c6bebb651ba2e1b25dc8463b31aceb97a0a78a4f12a49ed",
+      "target_id": "8446912abd00752132da25186a58c3d98b392b62ee3a0752c3f6b629d45b83d4",
+      "type": "HAS_COMPONENT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0004"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0004",
+          "quote": "- Inputs for the Demonstration on SRI @ Rs.3000/- Demo of 0.4 ha or 50% cost whichever is less",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 38,
+          "source_line_end": 38
+        }
+      ]
+    },
+    {
+      "id": "4a47483506e924356f42cf83cbd7e07ab90b75c69ff88ee0259f5147ee4afbbc",
+      "source_id": "8446912abd00752132da25186a58c3d98b392b62ee3a0752c3f6b629d45b83d4",
+      "target_id": "37101ffc6eeda4c869778bc825dcde4fb00b20c2d05f6a0b9b2eb1eeba8f20cc",
+      "type": "PROVIDES_BENEFIT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0004"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0004",
+          "quote": "- Inputs for the Demonstration on SRI @ Rs.3000/- Demo of 0.4 ha or 50% cost whichever is less",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 38,
+          "source_line_end": 38
+        }
+      ]
+    },
+    {
+      "id": "17228ca39afc1cfa9dfbca01ee7da42050bc2107322ce3fdd6195a95bf16ff1e",
+      "source_id": "0a0ebc8271e4e5944c6bebb651ba2e1b25dc8463b31aceb97a0a78a4f12a49ed",
+      "target_id": "118d0ec882787dc65ebbe3e9a2fa874b94ec79c07c5db8a721b7054cbae6e89f",
+      "type": "HAS_COMPONENT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0004"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0004",
+          "quote": "- Inputs for the Demonstration on Hybrid rice technology @ Rs.3000/- demo of 0.4 ha or 50% cost whichever is less",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 38,
+          "source_line_end": 38
+        }
+      ]
+    },
+    {
+      "id": "45d1b0a0e9b355127d4012c054de7f8869406c88ca5e3c3e555316d51586e1a5",
+      "source_id": "118d0ec882787dc65ebbe3e9a2fa874b94ec79c07c5db8a721b7054cbae6e89f",
+      "target_id": "f1c00e38878ed7934f8a5feb1d674783e6ff6e54b0041832358222df6d87263c",
+      "type": "PROVIDES_BENEFIT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0004"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0004",
+          "quote": "- Inputs for the Demonstration on Hybrid rice technology @ Rs.3000/- demo of 0.4 ha or 50% cost whichever is less",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 38,
+          "source_line_end": 38
+        }
+      ]
+    },
+    {
+      "id": "a455a8bbc8f7cfff3da7548d25399db46781796b18f2250d85476f8794371906",
+      "source_id": "0a0ebc8271e4e5944c6bebb651ba2e1b25dc8463b31aceb97a0a78a4f12a49ed",
+      "target_id": "dbed03d339ea900c23f195f4fc7d45dbaf113efca5a8076f1a842713d5511a1a",
+      "type": "HAS_COMPONENT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0004"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0004",
+          "quote": "- Production incentive Hybrid rice seeds @ Rs.1000/-qtl",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 38,
+          "source_line_end": 38
+        }
+      ]
+    },
+    {
+      "id": "91d95550ca3882720d522fe2c6b3a1e6d328113184f28b19301a8d0b4524d5e6",
+      "source_id": "dbed03d339ea900c23f195f4fc7d45dbaf113efca5a8076f1a842713d5511a1a",
+      "target_id": "27094fba9369c83ef334708f9ae89ae94f9d3779088da31e0a6757bb25b55fbc",
+      "type": "PROVIDES_BENEFIT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0004"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0004",
+          "quote": "- Production incentive Hybrid rice seeds @ Rs.1000/-qtl",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 38,
+          "source_line_end": 38
+        }
+      ]
+    },
+    {
+      "id": "7dc15fb6c078f0ba86f440e0ea282ec1580ea8754edb0222c835f2438ac39aae",
+      "source_id": "0a0ebc8271e4e5944c6bebb651ba2e1b25dc8463b31aceb97a0a78a4f12a49ed",
+      "target_id": "f6ab381b21076d282794ab4da8c30ca377ef622cd809280d778c0239e0dcca7a",
+      "type": "HAS_COMPONENT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0004"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0004",
+          "quote": "- Distribution subsidy of Hybrid rice seeds @ Rs.2000/-qtl or 50% cost whichever is less",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 38,
+          "source_line_end": 38
+        }
+      ]
+    },
+    {
+      "id": "307b0a080f7b9f363c5f967b482568e4525da5d84d896cb8dd4a8476e0f5f31f",
+      "source_id": "f6ab381b21076d282794ab4da8c30ca377ef622cd809280d778c0239e0dcca7a",
+      "target_id": "3c634d09ecca369f2a5272dba96b68e9484729df2de00ccc0e553377b8766b84",
+      "type": "PROVIDES_BENEFIT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0004"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0004",
+          "quote": "- Distribution subsidy of Hybrid rice seeds @ Rs.2000/-qtl or 50% cost whichever is less",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 38,
+          "source_line_end": 38
+        }
+      ]
+    },
+    {
+      "id": "ece078776431820f49e891977944b883d512673189aa1563caf11eb35905233e",
+      "source_id": "0a0ebc8271e4e5944c6bebb651ba2e1b25dc8463b31aceb97a0a78a4f12a49ed",
+      "target_id": "f4aaed8b1879197ed21976724dabf5a2149c7e23c6b7e07c410bfe495ac94b2c",
+      "type": "HAS_COMPONENT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0004"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0004",
+          "quote": "- Incentives for Micro Nutrients @ Rs.500/-ha or 50% cost whichever is less",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 38,
+          "source_line_end": 38
+        }
+      ]
+    },
+    {
+      "id": "1e8dd7652f13a8ae33e74313f6baf7b4d0abd1bea6204aff49b24951e3122fa4",
+      "source_id": "f4aaed8b1879197ed21976724dabf5a2149c7e23c6b7e07c410bfe495ac94b2c",
+      "target_id": "3feacbff9de2d75838898eeeb829dc90b519ab87d03f472cfe1aa0c5d416960f",
+      "type": "PROVIDES_BENEFIT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0004"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0004",
+          "quote": "- Incentives for Micro Nutrients @ Rs.500/-ha or 50% cost whichever is less",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 38,
+          "source_line_end": 38
+        }
+      ]
+    },
+    {
+      "id": "69c267a47d3d7c714b2bae6fc0caa83ecad4c27a689c1d5c61697d195ffefb47",
+      "source_id": "0a0ebc8271e4e5944c6bebb651ba2e1b25dc8463b31aceb97a0a78a4f12a49ed",
+      "target_id": "c4013ed43c7ace44e70e61d4ff7b5285411567e40b44620762bfe8ae8e49e84c",
+      "type": "HAS_COMPONENT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0004"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0004",
+          "quote": "- Incentives for Conoweeder and otherFarm Implements @ Rs.3000/- implement per farmer or 50% cost whichever is less",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 38,
+          "source_line_end": 38
+        }
+      ]
+    },
+    {
+      "id": "3f4c31d2c35b6607810498bccdbb269e3b79ed45de033dfe989cbca2e6c69403",
+      "source_id": "c4013ed43c7ace44e70e61d4ff7b5285411567e40b44620762bfe8ae8e49e84c",
+      "target_id": "219ce582dcd9b8f7d71ebdd53f85e80b42a390378e848a45d18071490ba22a5c",
+      "type": "PROVIDES_BENEFIT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0004"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0004",
+          "quote": "- Incentives for Conoweeder and otherFarm Implements @ Rs.3000/- implement per farmer or 50% cost whichever is less",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 38,
+          "source_line_end": 38
+        }
+      ]
+    },
+    {
+      "id": "6e547c63dada52a42a9e5f58b104600d200da1df1c84f1ff8c4adfc6447ce5e9",
+      "source_id": "0a0ebc8271e4e5944c6bebb651ba2e1b25dc8463b31aceb97a0a78a4f12a49ed",
+      "target_id": "fba73aaa573b319afdbc29e0aecbd610ceaa57cf446f55df6616b7594af50318",
+      "type": "HAS_COMPONENT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0004"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0004",
+          "quote": "- Plant Protection Chemicals and Bio-Pesticides @ of 50% subsidy or Rs.500/- ha whichever is less",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 38,
+          "source_line_end": 38
+        }
+      ]
+    },
+    {
+      "id": "7036296819164f10274743eba728c5c9cf1e5bab8564686e4e524314d1b67e3e",
+      "source_id": "fba73aaa573b319afdbc29e0aecbd610ceaa57cf446f55df6616b7594af50318",
+      "target_id": "0058151efd366bc458465dd71d879a55b719f945448b9bfdc2695235a6803e5e",
+      "type": "PROVIDES_BENEFIT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0004"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0004",
+          "quote": "- Plant Protection Chemicals and Bio-Pesticides @ of 50% subsidy or Rs.500/- ha whichever is less",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 38,
+          "source_line_end": 38
+        }
+      ]
+    },
+    {
+      "id": "db80551cadd1ee26f5a5bcb63e7776029e3a6c30ef4b2da9a46394fc360b7071",
+      "source_id": "0a0ebc8271e4e5944c6bebb651ba2e1b25dc8463b31aceb97a0a78a4f12a49ed",
+      "target_id": "776c5b1571be209ca42cf52c342bcb181905d28689d5d480fb00ecd9b0742e34",
+      "type": "HAS_COMPONENT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0004"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0004",
+          "quote": "- Distribution of Transplanter at Rs.70,000/-(or) 50% cost whichever is less",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 38,
+          "source_line_end": 38
+        }
+      ]
+    },
+    {
+      "id": "312cdfda894eb063a3ef1746b3965bbf7a1976f2903c90ebc1c44b928ad3fe66",
+      "source_id": "776c5b1571be209ca42cf52c342bcb181905d28689d5d480fb00ecd9b0742e34",
+      "target_id": "7c0eecf71530d6e425c3030266af67bfc52f46f2bc794262e0ff7f13ad3508bd",
+      "type": "PROVIDES_BENEFIT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0004"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0004",
+          "quote": "- Distribution of Transplanter at Rs.70,000/-(or) 50% cost whichever is less",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 38,
+          "source_line_end": 38
+        }
+      ]
+    },
+    {
+      "id": "d365b2878b03ff0d9bbfdb5f848a313cc1635db148248bba2470bd325ea43ba6",
+      "source_id": "0a0ebc8271e4e5944c6bebb651ba2e1b25dc8463b31aceb97a0a78a4f12a49ed",
+      "target_id": "589189ecd33b50bf9142d15483d89792b92c0674262386165aa656f1df6c5033",
+      "type": "TARGETS_BENEFICIARY",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0004"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0004",
+          "quote": "- All farmers in the National Food Security Mission Rice districts. 33% of the allocation to SF / MF / Women farmers. 16% of the total allocation to SC farmers and 8% to ST farmers. Assistance limited to five hectare per farmer.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 38,
+          "source_line_end": 38
+        }
+      ]
+    },
+    {
+      "id": "9c23c1d748571b8fd19f849d33ab58d15e46db4918720fa9b894260af329cfd6",
+      "source_id": "7d7bc81cdc2a6da2e9a5df61a436e2d0b4e90fd203b030bdd6fe859a477e822e",
+      "target_id": "5ad5949e707ec78b6deb012281bd0a69a18f333a3452b18d90d1acff81efbece",
+      "type": "HAS_COMPONENT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0005"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0005",
+          "quote": "Subsidy assistance is provided to farmers for procuring Agricultural Machinery and implements such as Tractors, Power Tillers, Self propelled Paddy Transplanters, Self propelled paddy reapers, Rotavator, Cultivator, Disc Plough, Chisel Plough etc.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 47,
+          "source_line_end": 47
+        }
+      ]
+    },
+    {
+      "id": "4c0276e49cdeb52c164ad4d9d2e0042b8327859d33393b18bb31843ea7648144",
+      "source_id": "7d7bc81cdc2a6da2e9a5df61a436e2d0b4e90fd203b030bdd6fe859a477e822e",
+      "target_id": "298c5b5b824b04cbee5208e04fea87247bf322b9c3c4282632e0b610f23b35f3",
+      "type": "PROVIDES_BENEFIT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0005"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0005",
+          "quote": "25% of the cost of machinery / implements or the ceiling limit prescribed by Government of India for each machinery / implement, whichever is less.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 48,
+          "source_line_end": 48
+        }
+      ]
+    },
+    {
+      "id": "3ccd15ddd1bd4a38b65acbfa12290af65b9451230a9d37c50fe83289cfd992a7",
+      "source_id": "27c80c86092fb6f1e8308ed00c1602f8cd41d56c50fc76511c72c69e8a476fd5",
+      "target_id": "a6d5d6aa5002bfd212257c5dea29ac96be614501c2e9b700e86499b20daada99",
+      "type": "PROVIDES_BENEFIT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0006"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0006",
+          "quote": "Agricultural Engineering Department hires out machinery to (Subsidy) farmers as per Government approved hire charges and execute the above works.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 58,
+          "source_line_end": 58
+        }
+      ]
+    },
+    {
+      "id": "eedf6aec42657c276f88df600da0fbbf4eeddb427b8225653b2bf80388f96cb8",
+      "source_id": "27c80c86092fb6f1e8308ed00c1602f8cd41d56c50fc76511c72c69e8a476fd5",
+      "target_id": "d242f4f542847a02d74d2c186be89cfdf9a4d6287802fbb74dd658e414c36400",
+      "type": "REQUIRES_ELIGIBILITY",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0006"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0006",
+          "quote": "Eligibility | : | Farmers of all categories",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 59,
+          "source_line_end": 59
+        }
+      ]
+    },
+    {
+      "id": "d4897491cb9973f89f8c096906250d03bb77c47a459721102cdff4022acc2c35",
+      "source_id": "a9c94f8330235000fd65c2735c4a0adf8098d837d66e128220bcdbf594915dc7",
+      "target_id": "64abc2517797a6e458048fe1bfee7104b39b76ff3e5636eb59592f3fb038cc23",
+      "type": "PROVIDES_BENEFIT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0007"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0007",
+          "quote": "50% subsidy assistance is provided to farmers for purchasing newly developed agricultural implements such as mini combine harvester, multi crop thrasher, paddy transplanter",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 92,
+          "source_line_end": 92
+        }
+      ]
+    },
+    {
+      "id": "9c9017c37ab7c04fa37d89fb231d8cbf79eefaad033d03c4b60e587c7c44acf3",
+      "source_id": "a9c94f8330235000fd65c2735c4a0adf8098d837d66e128220bcdbf594915dc7",
+      "target_id": "1d1721c5095f22eab3be0591350ceba8af9fb82d865e2428dda29888cdf6d4ac",
+      "type": "PROVIDES_BENEFIT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0007"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0007",
+          "quote": "25% subsidy assistance is provided to farmers for purchasing conventional machinery / implements such as power tiller, rotavator, cultivator, offset disc harrow, disc plough etc.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 92,
+          "source_line_end": 92
+        }
+      ]
+    },
+    {
+      "id": "beffb73b80949ef9b5e807183f4659c30078d511342cbe8bc5c58dda54e54814",
+      "source_id": "a2faa880a6863dc6268f790b7aa46bf87347943408707026b492357b4e5e0c93",
+      "target_id": "e0222d413da7098fc6960cf07eef886e3b69a5afa7ec4bf75033ea075aee713f",
+      "type": "PROVIDES_BENEFIT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0008"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0008",
+          "quote": "100% grant is provided on cost of works taken up in community lands.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 103,
+          "source_line_end": 103
+        }
+      ]
+    },
+    {
+      "id": "5d9f2689d86b986c81a1a1a58e0e9d71065e6ab2b4d6e58598b3dd0d1f967c90",
+      "source_id": "a2faa880a6863dc6268f790b7aa46bf87347943408707026b492357b4e5e0c93",
+      "target_id": "e2806009316cc5b33942325caf5030bd6f85e99ff885124c632d19cb55b8a770",
+      "type": "HAS_RESTRICTION",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0008"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0008",
+          "quote": "However, the beneficiaries are required to contribute 10% of the cost of works (it is 5% in case of SC/ST) in cash which will be deposited in the name of the Village Development Association / Watershed Association for future maintenance of the assets created.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 103,
+          "source_line_end": 103
+        }
+      ]
+    },
+    {
+      "id": "c9d6d8940dcc5033a31e04e9633b5fb0aff6115c838f108c772bbbf639f5fb0b",
+      "source_id": "fef71e1708e397ef9373624b1bebddd2d7ddf9616e4cd5c5a1c8eaba3d63b054",
+      "target_id": "0660e210015a765de495d94af9dc320af3d6c42c87cc92bc6b9c2ad340f14d8d",
+      "type": "HAS_COMPONENT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0009"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0009",
+          "quote": "Subsidy of Rs.3500 or50% of the cost of the pump set Whichever is less",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 120,
+          "source_line_end": 120
+        },
+        {
+          "chunk_id": "TN-0009",
+          "quote": "Subsidy of Rs.2500 or 25% of the cost of the pump set. Whichever is less.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 120,
+          "source_line_end": 120
+        }
+      ]
+    },
+    {
+      "id": "69717e85ea4ff3bda299cdbf9a6bdccf5638a3356054434f6b5a80d343a88e76",
+      "source_id": "0660e210015a765de495d94af9dc320af3d6c42c87cc92bc6b9c2ad340f14d8d",
+      "target_id": "6bff5c54029836ffbd0af26bcee237dc4ed51573fa98acfc3ccf097cf864bfbf",
+      "type": "PROVIDES_BENEFIT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0009"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0009",
+          "quote": "Subsidy of Rs.3500 or50% of the cost of the pump set Whichever is less",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 120,
+          "source_line_end": 120
+        }
+      ]
+    },
+    {
+      "id": "a389935ad622218391777ee1f3d7763cb1d37baa353f5f2268b4689907a2fc9b",
+      "source_id": "0660e210015a765de495d94af9dc320af3d6c42c87cc92bc6b9c2ad340f14d8d",
+      "target_id": "befc7838eb1d91db95d677bed4b07826d9d7cbf14db31f94c9ee1667798f3960",
+      "type": "PROVIDES_BENEFIT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0009"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0009",
+          "quote": "Subsidy of Rs.2500 or 25% of the cost of the pump set. Whichever is less.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 120,
+          "source_line_end": 120
+        }
+      ]
+    },
+    {
+      "id": "21a206696db6cf0c3ec67f6a2974bf53e5074a234d75afb30ea7d8ed9f972609",
+      "source_id": "fef71e1708e397ef9373624b1bebddd2d7ddf9616e4cd5c5a1c8eaba3d63b054",
+      "target_id": "42d4397cf0ed9c7cdd983ee4acf1df8665ae3707be276656828c546200146200",
+      "type": "HAS_COMPONENT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0009"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0009",
+          "quote": "Subsidy of Rs.6000 or 50% of the cost of the pump set Whichever is less",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 121,
+          "source_line_end": 121
+        },
+        {
+          "chunk_id": "TN-0009",
+          "quote": "Subsidy of Rs.5000 or 25% of the cost of the pump set. Whichever is less.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 121,
+          "source_line_end": 121
+        }
+      ]
+    },
+    {
+      "id": "44812ac1993f7b3c2a36e0435f624e5b73d494fc28034273cacec38128e5e5ee",
+      "source_id": "42d4397cf0ed9c7cdd983ee4acf1df8665ae3707be276656828c546200146200",
+      "target_id": "658610e9cd3aebd5254ab1a210a8e6ba5ac7879b901b0f32c1e4f6503c7b6224",
+      "type": "PROVIDES_BENEFIT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0009"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0009",
+          "quote": "Subsidy of Rs.6000 or 50% of the cost of the pump set Whichever is less",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 121,
+          "source_line_end": 121
+        }
+      ]
+    },
+    {
+      "id": "8cb676550035c648947e91e1301f6952c990dcc4fda7e35383714e6a97e24473",
+      "source_id": "42d4397cf0ed9c7cdd983ee4acf1df8665ae3707be276656828c546200146200",
+      "target_id": "d13819884ae4371f070761123a771d1964115f5ec8d2f69465deaf4aa44b4ae1",
+      "type": "PROVIDES_BENEFIT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0009"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0009",
+          "quote": "Subsidy of Rs.5000 or 25% of the cost of the pump set. Whichever is less.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 121,
+          "source_line_end": 121
+        }
+      ]
+    },
+    {
+      "id": "fa70cf3b80e9d345d40e72d2001bf7f24c330e5434e5e7b77328cb88df45d4b4",
+      "source_id": "fef71e1708e397ef9373624b1bebddd2d7ddf9616e4cd5c5a1c8eaba3d63b054",
+      "target_id": "6803ccabffbbfa9a3196472e90c73eef1cdf6dfdfb238f574fbe11a4f10d1c1e",
+      "type": "HAS_COMPONENT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0009"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0009",
+          "quote": "Subsidy of Rs.1500 or 50% of the cost of panel Whichever is less.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 122,
+          "source_line_end": 122
+        }
+      ]
+    },
+    {
+      "id": "3210e33bfc6798755a25a547025aa776ec40749a975918115a9ab6110e072116",
+      "source_id": "6803ccabffbbfa9a3196472e90c73eef1cdf6dfdfb238f574fbe11a4f10d1c1e",
+      "target_id": "e714e02373aa1c387d417e0efb5ea313927a7d52166b3d32b5fc9629fed7075c",
+      "type": "PROVIDES_BENEFIT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0009"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0009",
+          "quote": "Subsidy of Rs.1500 or 50% of the cost of panel Whichever is less.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 122,
+          "source_line_end": 122
+        }
+      ]
+    },
+    {
+      "id": "4fdd9feda6d0b0eb09490e7029af8f5ae94b2f88fba21cf3252f1440f6a282e1",
+      "source_id": "fef71e1708e397ef9373624b1bebddd2d7ddf9616e4cd5c5a1c8eaba3d63b054",
+      "target_id": "a06d802dad6ca069a1d9beff9db4cbb60843805d0f8074269b68e52b585931b3",
+      "type": "REQUIRES_ELIGIBILITY",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0009"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0009",
+          "quote": "The farmers having agricultural wells with old, inefficient Electrical pump sets in all the districts of Tamil Nadu (except Chennai)",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 128,
+          "source_line_end": 128
+        }
+      ]
+    },
+    {
+      "id": "04b25e76b8c26d38edbd8420ca7b306dfb48d9644094be430bf3d22c939823e0",
+      "source_id": "fef71e1708e397ef9373624b1bebddd2d7ddf9616e4cd5c5a1c8eaba3d63b054",
+      "target_id": "26aea66778572de1170db654f10beb0781d4e62eb72b9ff344ffba5b6f2ac7a5",
+      "type": "CONTACT_OFFICIAL",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0009"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0009",
+          "quote": "Assistant Executive Engineer , AED in the Revenue Division.  Executive Engineer, AED in the District.   Superintending Engineer, AED in the Region.   Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35. Phone 2435 2686 , 2435 2622",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 129,
+          "source_line_end": 129
+        }
+      ]
+    },
+    {
+      "id": "b6cb80206b8585d35cccd2eea14c4eac306286c5b445c2e7b288f64799b91524",
+      "source_id": "8a0c4c1e51d42a1abac3304fae470ca9e85c837163641e6627b34e1ab4b11613",
+      "target_id": "0bd9fbd7db21ff504eb8333811dc2888500f4989030e7815523c92c3938f125e",
+      "type": "PROVIDES_BENEFIT",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0010"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0010",
+          "quote": "Supply of 5 Conoweeders and one Marker @\nRs.7400/- per women group at free of cost\nfor custom hiring to ensure easy accessibility\nof implements",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 141,
+          "source_line_end": 144
+        }
+      ]
+    },
+    {
+      "id": "4aa9918008c0b3f1c8855ed5a48ebfb4177c1858d9b022bd433d5f6e454872cc",
+      "source_id": "8a0c4c1e51d42a1abac3304fae470ca9e85c837163641e6627b34e1ab4b11613",
+      "target_id": "e5b75ca770859a62ba7bab414986b6d3e94e4eb6dc988b1cf4297f3598106ccf",
+      "type": "TARGETS_BENEFICIARY",
+      "region": "Tamil Nadu",
+      "chunk_ids": [
+        "TN-0010"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "TN-0010",
+          "quote": "3000 TANWABE / SHG\nWomen Groups of all\ndistricts except Chennai\nand The Nilgiris",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 145,
+          "source_line_end": 148
+        }
+      ]
+    },
+    {
+      "id": "1c7e88049a22004723f8de679eb64e5c843d9bfef7f0304305f638fc3ce663c5",
+      "source_id": "948d129a98216456d2acb7f64bc2c8914b84b24cd444885daa52829434dd20a1",
+      "target_id": "459a23329b07059d0932214b660009148d06ffaa0dadbd0cadaf9e8f9fd52cd1",
+      "type": "HAS_COMPONENT",
+      "region": "Central Schemes",
+      "chunk_ids": [
+        "CS-0001"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "CS-0001",
+          "quote": "To meet cultivation expenses for various crops as short-term loan.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 287,
+          "source_line_end": 287
+        },
+        {
+          "chunk_id": "CS-0001",
+          "quote": "All categories of farmers.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 287,
+          "source_line_end": 287
+        },
+        {
+          "chunk_id": "CS-0001",
+          "quote": "This loan is extended in the form of direct finance to farmers with a    repayment period not exceeding 18 months.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 287,
+          "source_line_end": 287
+        }
+      ]
+    },
+    {
+      "id": "67b91d97763e6510d27a0caac989102a27f5bdad484e57c4519e2c6761020d2c",
+      "source_id": "459a23329b07059d0932214b660009148d06ffaa0dadbd0cadaf9e8f9fd52cd1",
+      "target_id": "13d9f1aee569919af0555a960d05c3d453d2d6cab03bbb8f478edda056bf7686",
+      "type": "PROVIDES_BENEFIT",
+      "region": "Central Schemes",
+      "chunk_ids": [
+        "CS-0001"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "CS-0001",
+          "quote": "To meet cultivation expenses for various crops as short-term loan.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 287,
+          "source_line_end": 287
+        }
+      ]
+    },
+    {
+      "id": "78143ed7480737c251b9de5e9649f40c679432692ca0b10a03e401dd06be0837",
+      "source_id": "459a23329b07059d0932214b660009148d06ffaa0dadbd0cadaf9e8f9fd52cd1",
+      "target_id": "8d9c45d21471e07cf43822f1002a1c30a47e7b3c78fd9a806e069688200fd9cf",
+      "type": "REQUIRES_ELIGIBILITY",
+      "region": "Central Schemes",
+      "chunk_ids": [
+        "CS-0001"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "CS-0001",
+          "quote": "All categories of farmers.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 287,
+          "source_line_end": 287
+        }
+      ]
+    },
+    {
+      "id": "0f83ce600c2812296d6189f7284544929bb04f07e4efe8886da551ac2dac7b5d",
+      "source_id": "459a23329b07059d0932214b660009148d06ffaa0dadbd0cadaf9e8f9fd52cd1",
+      "target_id": "2e04e74342d9c32b9062dbd89e2873975b50f1d03e13041dcf0b48975e896327",
+      "type": "HAS_REPAYMENT_TERM",
+      "region": "Central Schemes",
+      "chunk_ids": [
+        "CS-0001"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "CS-0001",
+          "quote": "This loan is extended in the form of direct finance to farmers with a    repayment period not exceeding 18 months.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 287,
+          "source_line_end": 287
+        }
+      ]
+    },
+    {
+      "id": "c6d4d4d4ef325d2b3b2fdd7a956b415aea83039afe8544305d90277c19e7ad03",
+      "source_id": "948d129a98216456d2acb7f64bc2c8914b84b24cd444885daa52829434dd20a1",
+      "target_id": "c4d394bf6100fc8aeb7e20b3a2e1d55691c0f51fd796ab58bdbb2bfdcc5db3e2",
+      "type": "HAS_COMPONENT",
+      "region": "Central Schemes",
+      "chunk_ids": [
+        "CS-0001"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "CS-0001",
+          "quote": "This loan is given to help farmers to store produce on their own to avoid distress sale.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 288,
+          "source_line_end": 288
+        },
+        {
+          "chunk_id": "CS-0001",
+          "quote": "All categories of farmers.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 287,
+          "source_line_end": 287
+        },
+        {
+          "chunk_id": "CS-0001",
+          "quote": "The repayment period of the loan does not exceed 6 months.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 288,
+          "source_line_end": 288
+        }
+      ]
+    },
+    {
+      "id": "5b9cd027f9319b5f074fc8ad1b134deb034e164b272d7ddd32568d76ee77a99f",
+      "source_id": "c4d394bf6100fc8aeb7e20b3a2e1d55691c0f51fd796ab58bdbb2bfdcc5db3e2",
+      "target_id": "aa85fb960432168e007c4fedbef2a95a2f1d24e9504b0ab3135ef40729817a23",
+      "type": "PROVIDES_BENEFIT",
+      "region": "Central Schemes",
+      "chunk_ids": [
+        "CS-0001"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "CS-0001",
+          "quote": "This loan is given to help farmers to store produce on their own to avoid distress sale.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 288,
+          "source_line_end": 288
+        }
+      ]
+    },
+    {
+      "id": "bcc18664e6b83f8becd24d6c06f30086b6c9f0e0a6416448ef497ba93a4d088f",
+      "source_id": "c4d394bf6100fc8aeb7e20b3a2e1d55691c0f51fd796ab58bdbb2bfdcc5db3e2",
+      "target_id": "e50c717c23aff5854a2d5e1463c6024d355d0c84877ea39418151c34e6a6a347",
+      "type": "REQUIRES_ELIGIBILITY",
+      "region": "Central Schemes",
+      "chunk_ids": [
+        "CS-0001"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "CS-0001",
+          "quote": "All categories of farmers.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 287,
+          "source_line_end": 287
+        }
+      ]
+    },
+    {
+      "id": "a128bc33849f5a7dd8f914cf54955afd500e42d547b8cbfb3d6af0a983fe0862",
+      "source_id": "c4d394bf6100fc8aeb7e20b3a2e1d55691c0f51fd796ab58bdbb2bfdcc5db3e2",
+      "target_id": "e93a7dbaf98210b1aa966fd9e4bf0d6123eb5ab07a8ce867f24a3087ca989b95",
+      "type": "HAS_REPAYMENT_TERM",
+      "region": "Central Schemes",
+      "chunk_ids": [
+        "CS-0001"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "CS-0001",
+          "quote": "The repayment period of the loan does not exceed 6 months.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 288,
+          "source_line_end": 288
+        }
+      ]
+    },
+    {
+      "id": "11170fdd9e99406f112696c2d0074e00eb539cad17b0ce360a04d3f57dac778b",
+      "source_id": "948d129a98216456d2acb7f64bc2c8914b84b24cd444885daa52829434dd20a1",
+      "target_id": "3715b7fb416031dc4d9fa12d27068baeabfaa2370ec06c80bca1cda0551b616e",
+      "type": "HAS_COMPONENT",
+      "region": "Central Schemes",
+      "chunk_ids": [
+        "CS-0001"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "CS-0001",
+          "quote": "This card provides running account facilities to farmers to meet their production credit and contingency needs.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 289,
+          "source_line_end": 289
+        },
+        {
+          "chunk_id": "CS-0001",
+          "quote": "All agriculture clients having good track record for the last two years.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 289,
+          "source_line_end": 289
+        },
+        {
+          "chunk_id": "CS-0001",
+          "quote": "The Kisan Credit Card is valid for 3 years subject to annual review.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 289,
+          "source_line_end": 289
+        },
+        {
+          "chunk_id": "CS-0001",
+          "quote": "Minimum credit limit is Rs. 3000/-.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 289,
+          "source_line_end": 289
+        }
+      ]
+    },
+    {
+      "id": "fbf89e910e755e76cb770306902349c4c5bd19e9a0d38dc27dadcaeb814eabd8",
+      "source_id": "3715b7fb416031dc4d9fa12d27068baeabfaa2370ec06c80bca1cda0551b616e",
+      "target_id": "77f86ace21bcb17815d2c33f5e36e99d0c8d33eebc89ea69ea2cd71eaf963d84",
+      "type": "PROVIDES_BENEFIT",
+      "region": "Central Schemes",
+      "chunk_ids": [
+        "CS-0001"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "CS-0001",
+          "quote": "This card provides running account facilities to farmers to meet their production credit and contingency needs.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 289,
+          "source_line_end": 289
+        }
+      ]
+    },
+    {
+      "id": "7f2179005f011bd1151cec4f104e6bf1ec8df11671724aec97e18de39d1f47ce",
+      "source_id": "3715b7fb416031dc4d9fa12d27068baeabfaa2370ec06c80bca1cda0551b616e",
+      "target_id": "11d15ca40a9e5881b5707c0a8bf63351d949566376195f6d0e00adc4f929ad33",
+      "type": "REQUIRES_ELIGIBILITY",
+      "region": "Central Schemes",
+      "chunk_ids": [
+        "CS-0001"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "CS-0001",
+          "quote": "All agriculture clients having good track record for the last two years.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 289,
+          "source_line_end": 289
+        }
+      ]
+    },
+    {
+      "id": "d7b478d37f24704bd6c4bdef1d285687782cfe78be2674109ff90e57e3ca87df",
+      "source_id": "3715b7fb416031dc4d9fa12d27068baeabfaa2370ec06c80bca1cda0551b616e",
+      "target_id": "fdff8389dd4d91396f7ef845ce86039e606d5e722bbffb4aa81e8c412803a181",
+      "type": "HAS_REPAYMENT_TERM",
+      "region": "Central Schemes",
+      "chunk_ids": [
+        "CS-0001"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "CS-0001",
+          "quote": "The Kisan Credit Card is valid for 3 years subject to annual review.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 289,
+          "source_line_end": 289
+        }
+      ]
+    },
+    {
+      "id": "f5b646f8e8a7036fc17a6b109b4e7f929421446bebce590591da697bcd9c7f2b",
+      "source_id": "3715b7fb416031dc4d9fa12d27068baeabfaa2370ec06c80bca1cda0551b616e",
+      "target_id": "06edb7ff1873af08c71afc8ec12ff42d4c320ad5c794bf2a3e226c00e951c532",
+      "type": "HAS_COST",
+      "region": "Central Schemes",
+      "chunk_ids": [
+        "CS-0001"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "CS-0001",
+          "quote": "Minimum credit limit is Rs. 3000/-.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 289,
+          "source_line_end": 289
+        }
+      ]
+    },
+    {
+      "id": "6d8b75394d9bb333942eac90f6c7baeb469e563a7a3ed354a0e206aa0a2c94b6",
+      "source_id": "49fdfb3ccea91eb7e7ac1e8b35c132b422954e6130c3c48e07bf41462405c6fd",
+      "target_id": "900e2482725b66339cce6d8b667daf42e7897eb07388fc0d82628a81054153c6",
+      "type": "PROVIDES_BENEFIT",
+      "region": "Central Schemes",
+      "chunk_ids": [
+        "CS-0002"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "CS-0002",
+          "quote": "The banks extend this loan to farmers to create assets facilitating crop production/income generation.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 296,
+          "source_line_end": 296
+        }
+      ]
+    },
+    {
+      "id": "d61480f7e266d0e6837c8a714ada1c82d82cfd6d1fb4b12d3440e5b24fdba0a6",
+      "source_id": "49fdfb3ccea91eb7e7ac1e8b35c132b422954e6130c3c48e07bf41462405c6fd",
+      "target_id": "b6e60f4e8ccf5e4ba5a342bcabbdc7c44a6153d7004de6f07196eb599b25662a",
+      "type": "REQUIRES_ELIGIBILITY",
+      "region": "Central Schemes",
+      "chunk_ids": [
+        "CS-0002"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "CS-0002",
+          "quote": "All categories of farmers (small/medium and agricultural labourers) are eligible, provided they have necessary experience in the activity and required area.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 296,
+          "source_line_end": 296
+        }
+      ]
+    },
+    {
+      "id": "d42e709f34944e99beac21178bb8bb8cd5e4db0294b9d0bb938a7dc086553d86",
+      "source_id": "938d837833f6f797e62b15f5e5ad13e226e63dbf4545cf25b72382d4e62d6f1f",
+      "target_id": "25da3c82eb68e3bf2ff611c828e6f4aed4f2d55141901035c4628b6e596137b3",
+      "type": "PROVIDES_BENEFIT",
+      "region": "Central Schemes",
+      "chunk_ids": [
+        "CS-0002"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "CS-0002",
+          "quote": "Subsidy is available under the Scheme on various components including agriculture implements such as Plant Protection Equipments.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 305,
+          "source_line_end": 305
+        }
+      ]
+    },
+    {
+      "id": "863715680098d0fcda0d15f7330cfcb28b52ccb75415532a03ed46a85570c7f8",
+      "source_id": "938d837833f6f797e62b15f5e5ad13e226e63dbf4545cf25b72382d4e62d6f1f",
+      "target_id": "ba9d52b46f760c05fe04fca0cf9e4106ef43dede623baf8388c2b978ed04641c",
+      "type": "HAS_APPLICATION_PROCESS",
+      "region": "Central Schemes",
+      "chunk_ids": [
+        "CS-0002"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "CS-0002",
+          "quote": "Selection of beneficiaries to be done through recommendation of District Agriculture Officer.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 306,
+          "source_line_end": 306
+        }
+      ]
+    },
+    {
+      "id": "a8025096359c6dd755cb69e3b821f700081d865b3a1c02a937384b8aa806ebd9",
+      "source_id": "e53e97169e6597780475cfe143414cbe0ee5c2b7db7028ba5b82fa924a395d15",
+      "target_id": "c4d08d91e4daa7e0b70fc39b1b71ee31c3d7faaeaf2310f0c8b575e74b3286b0",
+      "type": "HAS_OBJECTIVE",
+      "region": "Central Schemes",
+      "chunk_ids": [
+        "CS-0003"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "CS-0003",
+          "quote": "The objective of the scheme is to increase the productivity by popularising the use of newly released hybrid/high yielding varieties and spread the area coverage under location specific high yielding varieties/hybrids.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 314,
+          "source_line_end": 314
+        }
+      ]
+    },
+    {
+      "id": "c5a7b1cb81d93bc1ea33468dfada992e17310e6b63dd4d06b3e4f26bcb8ae4a4",
+      "source_id": "465d9c0d93529fd740142fb328e8143ba257f62f0a7a61be23c3cb61bb412dfd",
+      "target_id": "47aade21ed97655efcf79253e7c6732411da83ab3f66ac8d5055fe0e4225f82a",
+      "type": "TARGETS_BENEFICIARY",
+      "region": "Central Schemes",
+      "chunk_ids": [
+        "CS-0004"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "CS-0004",
+          "quote": "Scheme is available to all farmers loanee and non-loanee both irrespective of the size of their holding.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 336,
+          "source_line_end": 336
+        }
+      ]
+    },
+    {
+      "id": "d0f3fb9c8fe997a9ccd0162aff7cb1ffed5e445493804e9f5ffb629f3541912c",
+      "source_id": "465d9c0d93529fd740142fb328e8143ba257f62f0a7a61be23c3cb61bb412dfd",
+      "target_id": "e03ae4af24221b76fd2d92959d36a1b35d971b6605c7c38765c956e8dcdd9a0c",
+      "type": "HAS_OBJECTIVE",
+      "region": "Central Schemes",
+      "chunk_ids": [
+        "CS-0004"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "CS-0004",
+          "quote": "To provide insurance coverage and financial support to the farmers in the event of failure of any of the notified crop as a result of natural calamities, pests and diseases attack.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 339,
+          "source_line_end": 339
+        }
+      ]
+    },
+    {
+      "id": "2e63cfb51c28bd5a9fd40c0931d4e4d1f10fcd2846a700181b702866f8b2b011",
+      "source_id": "465d9c0d93529fd740142fb328e8143ba257f62f0a7a61be23c3cb61bb412dfd",
+      "target_id": "35c57061f16aab015688be006ac0c24df3cb666960a36ba99f1c20e48396ba97",
+      "type": "HAS_OBJECTIVE",
+      "region": "Central Schemes",
+      "chunk_ids": [
+        "CS-0004"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "CS-0004",
+          "quote": "To encourage the farmers to adopt progressive farming practices, high value in-puts and high technology in agriculture.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 340,
+          "source_line_end": 340
+        }
+      ]
+    },
+    {
+      "id": "36be87981f1de44550d0da8587f97f414a849250677c3eddbb7ce175f747c07a",
+      "source_id": "465d9c0d93529fd740142fb328e8143ba257f62f0a7a61be23c3cb61bb412dfd",
+      "target_id": "e10111ca854dbfd593283984d62b54a1c5f890d50907424a5bc77b460aade161",
+      "type": "HAS_OBJECTIVE",
+      "region": "Central Schemes",
+      "chunk_ids": [
+        "CS-0004"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "CS-0004",
+          "quote": "To help to stabilize farm incomes, particularly in disaster years.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 341,
+          "source_line_end": 341
+        }
+      ]
+    },
+    {
+      "id": "4fe192c0d53ce9138fb537fc57175d86500fdc17806b571a0e82c440f2522b1c",
+      "source_id": "465d9c0d93529fd740142fb328e8143ba257f62f0a7a61be23c3cb61bb412dfd",
+      "target_id": "cbfb568d0f74ff678221e5a83fa594b673dc0b29bd64b13f6901b34e3a3efba7",
+      "type": "IMPLEMENTED_BY",
+      "region": "Central Schemes",
+      "chunk_ids": [
+        "CS-0004"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "CS-0004",
+          "quote": "General Insurance Corporation of India (GIC) is the Implementing Agency.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 342,
+          "source_line_end": 342
+        }
+      ]
+    },
+    {
+      "id": "449ca11f5960c3b7350eafd1c36fd1fe8b2ab20fcd08abc167c95606a5601643",
+      "source_id": "465d9c0d93529fd740142fb328e8143ba257f62f0a7a61be23c3cb61bb412dfd",
+      "target_id": "3053a76fd9628d14b6c0a848c62e38937c8799a9e48f3559ae0c06f56b27ec0d",
+      "type": "HAS_RESTRICTION",
+      "region": "Central Schemes",
+      "chunk_ids": [
+        "CS-0004"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "CS-0004",
+          "quote": "Provides subsidy of 50 percent in premium of small and marginal farmers.  The subsidy will be phased out over a period of 5 years on sunset basis.",
+          "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+          "source_file": "tnau_schemes.md",
+          "source_line_start": 344,
+          "source_line_end": 344
+        }
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "TN-0001",
+      "text": "## Tamil Nadu\n\n**I. Agriculture Schemes**\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| **1.****Assistance to the farmers for quality seed production** | | | |\n| **A.****Seed Multiplication Scheme of Paddy** | | | |\n| **Welfare Scheme** **Components  and its****benefits** | **Eligibility and conditions for**  **availing the benefits** | **Officer to be**  **Contacted** | |\n| In order to encourage the farmers and to offset the special efforts taken bythem incentive is provided for all the seeds produced by the farmers. | All farmers who produce and supply the seeds to the Department of Agriculture on Contract basis are eligible to enroll and register their seed farms under this programme. | Assistant Agricultural  officer at the Village  Level | |\n| **Paddy**  Premium for the production of Certified class seeds Rs.2/- per Kg of seed | Preference will be given to farm women groups, Farmers Interest Groups. | Assistant Seed Officer /  Deputy Agricultural  Officer / Agricultural  Officer at the Block Level | |\n|  | The required source seed will be supplied by the Department of Agriculture through the Agricultural Extension Centres on payment. | The Assistant Director of Agriculture at the Block Level | |\n|  | The farmers should follow the guidelines given by the field level functionaries / Seed Certification officers to maintain the Quality. | The Joint Director of  Agriculture at the District Level | |\n| **2. Assistance to farmers for increasing the crop productivity**   **Macro Management Mode Schemes** | | | |\n| **Cereals Development Programme - Paddy** | | | |\n| **a.Quality seed Distribution through seed village concept:**    A subsidy of Rs.5 per kg of paddy seeds will be allowed in the sale price at the time of purchase at the Agricultural Extension Centers or 50% cost whichever is less | All farmers are eligible to avail the subsidy under this scheme. Preference will be given to Small/Marginal women farmers and 30% flow will be assured to SC/ST | Assistant Agricultural  officer at the Village  Level | |",
+      "character_count": 2038,
+      "token_count": 448,
+      "metadata": {
+        "region": "Tamil Nadu",
+        "scheme_level": "state",
+        "in_default_scope": true,
+        "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+        "source_file": "tnau_schemes.md",
+        "retrieved_utc": "2026-12-26T16:18:47.755789+00:00",
+        "source_sha256": "4da90b8fe56ca31ddb00b1dfd95c0e4cf8a707ed5e53923114d69a19dac8c29b",
+        "source_line_start": 11,
+        "document_id": "TNAU-TN",
+        "source_line_end": 24,
+        "start_index_in_document": 0,
+        "end_index_in_document": 2023,
+        "splitter": "recursive_token",
+        "token_encoding": "cl100k_base",
+        "chunk_size_tokens": 500,
+        "chunk_overlap_tokens": 100,
+        "actual_overlap_tokens": 0,
+        "previous_chunk_id": null,
+        "next_chunk_id": "TN-0002"
+      }
+    },
+    {
+      "chunk_id": "TN-0002",
+      "text": "## Tamil Nadu\n\n| **a.Quality seed Distribution through seed village concept:**    A subsidy of Rs.5 per kg of paddy seeds will be allowed in the sale price at the time of purchase at the Agricultural Extension Centers or 50% cost whichever is less | All farmers are eligible to avail the subsidy under this scheme. Preference will be given to Small/Marginal women farmers and 30% flow will be assured to SC/ST | Assistant Agricultural  officer at the Village  Level | |\n| **b. Demonstrations on System of Rice Intensification:**    Assistance for improved seed, Conoweeder, Marker, Bio fertilizers and Micro Nutrient Mixture - Subsidy of Rs 3000 per demonstration of 0.4 Ha each. | This Scheme is in operation in all the districts of the state except Chennai, The Nilgiris and NFSM rice implementing districts of Nagapattinam, Tiruvarur, Sivagangai, Ramanathapuram and Pudukkottai. | Assistant Seed Officer /  Deputy Agricultural  Officer / Agricultural  Officer at the Block Level | |\n| **c. Integrated Pest Management Demonstration cum Training @30 farmers per training**    (Farmers Field School) **-** A lumpsum provision ofRs.17,000 includesHonororium, Trainingmaterial and conduct offield days |  | The Assistant Director of Agriculture at the Block Level.    The Joint Director of  Agriculture at the District Level | |\n| **3. Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM )** | | | |\n| a.Demonstrations  Paddy SRI (1 ha ) 100% subsidy (or) Rs.6,000/- | All farmers through Water Users’ Association in the respective phase I (2007-08), Phase II (2008-09), Phase III (2009-10) are benefited under this scheme. | | Assistant Agricultural  officer at the Village Level |\n|  |  | | Assistant seed officer  /Deputy Agricultural  Officer / Agricultural  Officer at the Block  Level |\n|  |  | | The Assistant Director  of Agriculture at the  Block Level |\n|  |  | | The Joint Director of  Agriculture at the District Level |\n| **4. Seed Village Scheme** | | | |",
+      "character_count": 2002,
+      "token_count": 486,
+      "metadata": {
+        "region": "Tamil Nadu",
+        "scheme_level": "state",
+        "in_default_scope": true,
+        "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+        "source_file": "tnau_schemes.md",
+        "retrieved_utc": "2026-12-26T16:18:47.755789+00:00",
+        "source_sha256": "4da90b8fe56ca31ddb00b1dfd95c0e4cf8a707ed5e53923114d69a19dac8c29b",
+        "source_line_start": 24,
+        "document_id": "TNAU-TN",
+        "source_line_end": 32,
+        "start_index_in_document": 1569,
+        "end_index_in_document": 3556,
+        "splitter": "recursive_token",
+        "token_encoding": "cl100k_base",
+        "chunk_size_tokens": 500,
+        "chunk_overlap_tokens": 100,
+        "actual_overlap_tokens": 98,
+        "previous_chunk_id": "TN-0001",
+        "next_chunk_id": "TN-0003"
+      }
+    },
+    {
+      "chunk_id": "TN-0003",
+      "text": "## Tamil Nadu\n\n|  |  | | Assistant seed officer  /Deputy Agricultural  Officer / Agricultural  Officer at the Block  Level |\n|  |  | | The Assistant Director  of Agriculture at the  Block Level |\n|  |  | | The Joint Director of  Agriculture at the District Level |\n| **4. Seed Village Scheme** | | | |\n| **a.Distribution of Foundation / Certifiedseeds of Paddy** at 50% cost for the production of quality seeds by farmers | All the farmers in the State who are willing to produce quality seeds from their lands for their own use and for distribution to other farmers. | | Assistant Agricultural  officer at the Village Level |\n| **b.Three Days Training on seed production technology** in threeimportant phases of thecrops to farmers whoreceive seeds from the department @ 50% cost for production of quality Seeds. 50 farmers per training totally 8000 training per year. |  | | Assistant seed officer  /Deputy Agricultural  Officer / Agricultural  Officer at the Block  Level |\n| **c. Supply of Storage Bin**  **to the farmers.**  Rs.3000/- for 20 qtl bin and Rs.1500/- for 10 qtl. bin (or) 33% cost of bin |  | | The Assistant Director  of Agriculture at the  Block Level |\n| Rs.2000/- for 20 qtl bin and Rs.1000/- for 10 qtl. bin (or) 25% cost of bin |  | | The Joint Director of  Agriculture at the District Level |\n| **5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and     Tiruvarur districts:** | | | |",
+      "character_count": 1455,
+      "token_count": 378,
+      "metadata": {
+        "region": "Tamil Nadu",
+        "scheme_level": "state",
+        "in_default_scope": true,
+        "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+        "source_file": "tnau_schemes.md",
+        "retrieved_utc": "2026-12-26T16:18:47.755789+00:00",
+        "source_sha256": "4da90b8fe56ca31ddb00b1dfd95c0e4cf8a707ed5e53923114d69a19dac8c29b",
+        "source_line_start": 29,
+        "document_id": "TNAU-TN",
+        "source_line_end": 37,
+        "start_index_in_document": 3270,
+        "end_index_in_document": 4710,
+        "splitter": "recursive_token",
+        "token_encoding": "cl100k_base",
+        "chunk_size_tokens": 500,
+        "chunk_overlap_tokens": 100,
+        "actual_overlap_tokens": 73,
+        "previous_chunk_id": "TN-0002",
+        "next_chunk_id": "TN-0004"
+      }
+    },
+    {
+      "chunk_id": "TN-0004",
+      "text": "## Tamil Nadu\n\n| Rs.2000/- for 20 qtl bin and Rs.1000/- for 10 qtl. bin (or) 25% cost of bin |  | | The Joint Director of  Agriculture at the District Level |\n| **5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and     Tiruvarur districts:** | | | |\n| - Inputs for the Demonstration on improved package of practice @ Rs.2500/- Demo of 0.4 ha or 50% cost whichever is less - Inputs for the Demonstration on SRI @ Rs.3000/- Demo of 0.4 ha or 50% cost whichever is less - Inputs for the Demonstration on Hybrid rice technology @ Rs.3000/- demo of 0.4 ha or 50% cost whichever is less - Production incentive Hybrid rice seeds @ Rs.1000/-qtl - Distribution subsidy of Hybrid rice seeds @ Rs.2000/-qtl or 50% cost whichever is less - Incentives for Micro Nutrients @ Rs.500/-ha or 50% cost whichever is less - Incentives for Conoweeder and otherFarm Implements @ Rs.3000/- implement per farmer or 50% cost whichever is less - Plant Protection Chemicals and Bio-Pesticides @ of 50% subsidy or Rs.500/- ha whichever is less. - Distribution of Transplanter at Rs.70,000/-(or) 50% cost whichever is less | - All farmers in the National Food Security Mission Rice districts. 33% of the allocation to SF / MF / Women farmers. 16% of the total allocation to SC farmers and 8% to ST farmers. Assistance limited to five hectare per farmer. - All farmers in the National Food Security Mission Rice districts. 33% of the allocation to SF / MF / Women farmers. 16% of the total allocation to SC farmers and 8% to ST farmers. Assistance limited to five hectare per farmer. | | - Assistant Agricultural officer at the Village Level - Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level - The Assistant Director of Agriculture at the Block Level - The Joint Director of Agriculture at the District Level |\n\n**II. Farm mechanization schemes**",
+      "character_count": 1910,
+      "token_count": 488,
+      "metadata": {
+        "region": "Tamil Nadu",
+        "scheme_level": "state",
+        "in_default_scope": true,
+        "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+        "source_file": "tnau_schemes.md",
+        "retrieved_utc": "2026-12-26T16:18:47.755789+00:00",
+        "source_sha256": "4da90b8fe56ca31ddb00b1dfd95c0e4cf8a707ed5e53923114d69a19dac8c29b",
+        "source_line_start": 36,
+        "document_id": "TNAU-TN",
+        "source_line_end": 40,
+        "start_index_in_document": 4429,
+        "end_index_in_document": 6324,
+        "splitter": "recursive_token",
+        "token_encoding": "cl100k_base",
+        "chunk_size_tokens": 500,
+        "chunk_overlap_tokens": 100,
+        "actual_overlap_tokens": 92,
+        "previous_chunk_id": "TN-0003",
+        "next_chunk_id": "TN-0005"
+      }
+    },
+    {
+      "chunk_id": "TN-0005",
+      "text": "## Tamil Nadu\n\n**II. Farm mechanization schemes**   \n**1. Agricultural Mechanisation Programme**\n\n|  |  |  |\n| --- | --- | --- |\n| Name of Scheme | : | **Agricultural Mechanisation Programme** |\n| Project Area | : | All Districts (Except Chennai) |\n| Details of Works | : | Subsidy assistance is provided to farmers for procuring Agricultural Machinery and implements such as Tractors, Power Tillers, Self propelled Paddy Transplanters, Self propelled paddy reapers, Rotavator, Cultivator, Disc Plough, Chisel Plough etc., |\n| Benefits offered (Subsidy) | : | 25% of the cost of machinery / implements or the ceiling limit prescribed by Government of India for each machinery / implement, whichever is less. |\n| Officer to be approached | : | Assistant Executive Engineer, AED in the Revenue Division.  Executive Engineer, AED in the District.   Superintending Engineer, AED in the Region.  Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35. Phone 2435 2686 , 2435 2622 |\n\n**2. Land Development Scheme Area of operation**\n\n|  |  |  |\n| --- | --- | --- |\n| Name of Scheme | : | **Land Development Scheme Area of operation** |\n| Area of operation | : | All Districts |\n| Details of Works | : | Land Shaping   Land Levelling  Land Reclamation  Ploughing, Puddling   Paddy Harvesting by Combine Harvester. |\n| Benefits offered (Subsidy) | : | Agricultural Engineering Department hires out machinery to (Subsidy) farmers as per Government approved hire charges and execute the above works. (Hire charges of machinery are furnished below) |\n| Eligibility | : | Farmers of all categories |\n| Time-limit for Implementation | : | Machinery are allotted on priority basis. |",
+      "character_count": 1688,
+      "token_count": 405,
+      "metadata": {
+        "region": "Tamil Nadu",
+        "scheme_level": "state",
+        "in_default_scope": true,
+        "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+        "source_file": "tnau_schemes.md",
+        "retrieved_utc": "2026-12-26T16:18:47.755789+00:00",
+        "source_sha256": "4da90b8fe56ca31ddb00b1dfd95c0e4cf8a707ed5e53923114d69a19dac8c29b",
+        "source_line_start": 40,
+        "document_id": "TNAU-TN",
+        "source_line_end": 60,
+        "start_index_in_document": 6290,
+        "end_index_in_document": 7963,
+        "splitter": "recursive_token",
+        "token_encoding": "cl100k_base",
+        "chunk_size_tokens": 500,
+        "chunk_overlap_tokens": 100,
+        "actual_overlap_tokens": 8,
+        "previous_chunk_id": "TN-0004",
+        "next_chunk_id": "TN-0006"
+      }
+    },
+    {
+      "chunk_id": "TN-0006",
+      "text": "## Tamil Nadu\n\n| Benefits offered (Subsidy) | : | Agricultural Engineering Department hires out machinery to (Subsidy) farmers as per Government approved hire charges and execute the above works. (Hire charges of machinery are furnished below) |\n| Eligibility | : | Farmers of all categories |\n| Time-limit for Implementation | : | Machinery are allotted on priority basis. |\n| Officer to be approached | : | Assistant Executive Engineer , AED in the Revenue Division.   Executive Engineer , AED in District.   Superintending Engineer , AED in the Region.   Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35. Phone 2435 2686 , 2435 2622 |\n\n**Details of hire charges of Land Development Machinery**\n\n|  |  |  |\n| --- | --- | --- |\n| **Sl. No.** | **Name of Machinery** | **Hire Charges** **( Rs. per hour- With Diesel)** |\n| 1 | Tractor | 265 |\n| 2 | Bulldozer | 670 |\n| 3 | Tractor mounted Combine Harvester | 780 |\n| 4 | Class crop Tiger Combine Harvesters rubber track type | 1130 |\n\n**3. National Agriculture Development Programme (NADP)**\n\n|  |  |  |\n| --- | --- | --- |\n| Name of Scheme | : | National Agriculture Development Programme (NADP) |\n| Project Area | : | All Districts (except Chennai) |\n| Details of Works | : |  |\n\n|  |  |  |\n| --- | --- | --- |\n| **Sl.No** | **Component** | **Item of works** |\n| 1 | Agricultural Mechanisation | a) Introduction of newly developed agricultural1 machinery / implements   b) Popularising conventional   machinery / implements. |\n| 2 | Dry Land Development | 1. Plastic lined farm pond with portable sprinkler unit   b) Unlined farm pond   c) Compartmental Bunding |\n| 3 | Establishment of land resources inventory and GIS data base | Digitisation of cadastral maps of   potential crop growing villages |\n\n  \n\n|  |  |  |\n| --- | --- | --- |",
+      "character_count": 1814,
+      "token_count": 462,
+      "metadata": {
+        "region": "Tamil Nadu",
+        "scheme_level": "state",
+        "in_default_scope": true,
+        "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+        "source_file": "tnau_schemes.md",
+        "retrieved_utc": "2026-12-26T16:18:47.755789+00:00",
+        "source_sha256": "4da90b8fe56ca31ddb00b1dfd95c0e4cf8a707ed5e53923114d69a19dac8c29b",
+        "source_line_start": 58,
+        "document_id": "TNAU-TN",
+        "source_line_end": 91,
+        "start_index_in_document": 7603,
+        "end_index_in_document": 9402,
+        "splitter": "recursive_token",
+        "token_encoding": "cl100k_base",
+        "chunk_size_tokens": 500,
+        "chunk_overlap_tokens": 100,
+        "actual_overlap_tokens": 74,
+        "previous_chunk_id": "TN-0005",
+        "next_chunk_id": "TN-0007"
+      }
+    },
+    {
+      "chunk_id": "TN-0007",
+      "text": "## Tamil Nadu\n\n| 2 | Dry Land Development | 1. Plastic lined farm pond with portable sprinkler unit   b) Unlined farm pond   c) Compartmental Bunding |\n| 3 | Establishment of land resources inventory and GIS data base | Digitisation of cadastral maps of   potential crop growing villages |\n\n  \n\n|  |  |  |\n| --- | --- | --- |\n| Benefits offered (Subsidy) | : | 50% subsidy assistance is provided to farmers for purchasing newly developed agricultural implements such as mini combine harvester, multi crop thrasher, paddy transplanter , and 25% subsidy assistance is provided to farmers for purchasing conventional machinery / implements such as power tiller, rotavator, cultivator, offset disc harrow, disc plough etc., |\n\n**4.** **Rain Water Harvesting and Runoff Management Programme and NABARD assisted Rain Water    Harvesting Programme**  \n **Rain Water Harvesting and Runoff Management Programme**  \nProject Area : All Districts (Except Chennai and Nilgiris)  \n **NABARD assisted Rain Water Harvesting Programme**  \nProject Area: Kanchipuram, Thiruvallur, Villupuram, Cuddalore, Vellore, Salem, Erode, Namakkal, Trichy, Perambalur, Karur, Dindigul, Theni, Virudhunagar, Ramnad, Sivaganga, Thoothukudi, Coimbatore and Nilgiris.\n\n|  |  |  |\n| --- | --- | --- |\n| Details of Works | : | Percolation ponds  Major, medium and minor check dams  Farm Ponds  Rejuvenation of unused wells   Village tanks / Ooranies. |",
+      "character_count": 1415,
+      "token_count": 370,
+      "metadata": {
+        "region": "Tamil Nadu",
+        "scheme_level": "state",
+        "in_default_scope": true,
+        "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+        "source_file": "tnau_schemes.md",
+        "retrieved_utc": "2026-12-26T16:18:47.755789+00:00",
+        "source_sha256": "4da90b8fe56ca31ddb00b1dfd95c0e4cf8a707ed5e53923114d69a19dac8c29b",
+        "source_line_start": 85,
+        "document_id": "TNAU-TN",
+        "source_line_end": 102,
+        "start_index_in_document": 9092,
+        "end_index_in_document": 10492,
+        "splitter": "recursive_token",
+        "token_encoding": "cl100k_base",
+        "chunk_size_tokens": 500,
+        "chunk_overlap_tokens": 100,
+        "actual_overlap_tokens": 78,
+        "previous_chunk_id": "TN-0006",
+        "next_chunk_id": "TN-0008"
+      }
+    },
+    {
+      "chunk_id": "TN-0008",
+      "text": "## Tamil Nadu\n\n|  |  |  |\n| --- | --- | --- |\n| Details of Works | : | Percolation ponds  Major, medium and minor check dams  Farm Ponds  Rejuvenation of unused wells   Village tanks / Ooranies. |\n| Benefits offered (Subsidy) | : | 100% grant is provided on cost of works taken up in community lands. However, the beneficiaries are required to contribute 10% of the cost of works (it is 5% in case of SC/ST) in cash which will be deposited in the name of the Village Development Association / Watershed Association for future maintenance of the assets created. 90% subsidy is provided on cost of works in patta lands and the remaining 10% is collected as beneficiary share. |\n| Officer to be approached | : | Assistant Executive Engineer, AED in the Revenue Division. Executive Engineer , AED in the District.   Superintending Engineer , AED in the Region.   Chief Engineer, Agricultural Engineering Department,  Nandanam, Chennai-35.  Phone 2435 2686 , 2435 2622 |\n\n**5.** **Replacement of old Pumpsets with new Pumpsets.**\n\n|  |  |  |\n| --- | --- | --- |\n| Name of Scheme | : | **Replacement of old Pumpsets with new Pumpsets.** |\n| Project Area | : | All Districts (except Chennai.) |\n| Details of Works | : | Replacement of old, inefficient electrical pumpsets with new BIS pumpsets and Renewal of Electrical accessories. |\n| **Benefits offered(Subsidy)** |  |  |\n\n  \n\n|  |  |  |\n| --- | --- | --- |\n| **Description** | **For SC/ST Farmers** | **For Other Farmers** |\n| Pump sets below 5 HP | Subsidy of Rs.3500 or50% of the cost of the pump set Whichever is less | Subsidy of Rs.2500 or 25% of the cost of the pump set. Whichever is less. |",
+      "character_count": 1645,
+      "token_count": 436,
+      "metadata": {
+        "region": "Tamil Nadu",
+        "scheme_level": "state",
+        "in_default_scope": true,
+        "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+        "source_file": "tnau_schemes.md",
+        "retrieved_utc": "2026-12-26T16:18:47.755789+00:00",
+        "source_sha256": "4da90b8fe56ca31ddb00b1dfd95c0e4cf8a707ed5e53923114d69a19dac8c29b",
+        "source_line_start": 100,
+        "document_id": "TNAU-TN",
+        "source_line_end": 120,
+        "start_index_in_document": 10311,
+        "end_index_in_document": 11941,
+        "splitter": "recursive_token",
+        "token_encoding": "cl100k_base",
+        "chunk_size_tokens": 500,
+        "chunk_overlap_tokens": 100,
+        "actual_overlap_tokens": 53,
+        "previous_chunk_id": "TN-0007",
+        "next_chunk_id": "TN-0009"
+      }
+    },
+    {
+      "chunk_id": "TN-0009",
+      "text": "## Tamil Nadu\n\n|  |  |  |\n| --- | --- | --- |\n| **Description** | **For SC/ST Farmers** | **For Other Farmers** |\n| Pump sets below 5 HP | Subsidy of Rs.3500 or50% of the cost of the pump set Whichever is less | Subsidy of Rs.2500 or 25% of the cost of the pump set. Whichever is less. |\n| Pump sets of 5 HP &above | Subsidy of Rs.6000 or 50% of the cost of the pump set Whichever is less | Subsidy of Rs.5000 or 25% of the cost of the pump set. Whichever is less. |\n| Cost of renewal of panel and other electrical accessories | Subsidy of Rs.1500 or 50% of the cost of panel Whichever is less. | |\n\n  \n\n|  |  |  |\n| --- | --- | --- |\n| Eligibility | : | The farmers having agricultural wells with old, inefficient Electrical pump sets in all the districts of Tamil Nadu (except Chennai) |\n| Officer to be approached | : | Assistant Executive Engineer , AED in the Revenue Division.  Executive Engineer, AED in the District.   Superintending Engineer, AED in the Region.   Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35. Phone 2435 2686 , 2435 2622 |\n\n**Promoting SRI in 40000 Ha. through** **conduct of demonstrations**  \n**a.** Supply of seeds and other key inputs @\nRs.800/- per ha  \n**b.** Supply of Conoweeder and Marker @\nRs.2200/- per ha  \nFarmers of all districts\nadopting SRI except Chennai, The Nilgiris and\nKanyakumari.  \n  \n**Distribution of Conoweeder and** **Marker to 3000 Women Self Help Groups**  \nSupply of 5 Conoweeders and one Marker @\nRs.7400/- per women group at free of cost\nfor custom hiring to ensure easy accessibility\nof implements\n3000 TANWABE / SHG\nWomen Groups of all\ndistricts except Chennai",
+      "character_count": 1649,
+      "token_count": 468,
+      "metadata": {
+        "region": "Tamil Nadu",
+        "scheme_level": "state",
+        "in_default_scope": true,
+        "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+        "source_file": "tnau_schemes.md",
+        "retrieved_utc": "2026-12-26T16:18:47.755789+00:00",
+        "source_sha256": "4da90b8fe56ca31ddb00b1dfd95c0e4cf8a707ed5e53923114d69a19dac8c29b",
+        "source_line_start": 117,
+        "document_id": "TNAU-TN",
+        "source_line_end": 147,
+        "start_index_in_document": 11669,
+        "end_index_in_document": 13303,
+        "splitter": "recursive_token",
+        "token_encoding": "cl100k_base",
+        "chunk_size_tokens": 500,
+        "chunk_overlap_tokens": 100,
+        "actual_overlap_tokens": 90,
+        "previous_chunk_id": "TN-0008",
+        "next_chunk_id": "TN-0010"
+      }
+    },
+    {
+      "chunk_id": "TN-0010",
+      "text": "## Tamil Nadu\n\nKanyakumari.  \n  \n**Distribution of Conoweeder and** **Marker to 3000 Women Self Help Groups**  \nSupply of 5 Conoweeders and one Marker @\nRs.7400/- per women group at free of cost\nfor custom hiring to ensure easy accessibility\nof implements\n3000 TANWABE / SHG\nWomen Groups of all\ndistricts except Chennai\nand The Nilgiris",
+      "character_count": 336,
+      "token_count": 93,
+      "metadata": {
+        "region": "Tamil Nadu",
+        "scheme_level": "state",
+        "in_default_scope": true,
+        "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+        "source_file": "tnau_schemes.md",
+        "retrieved_utc": "2026-12-26T16:18:47.755789+00:00",
+        "source_sha256": "4da90b8fe56ca31ddb00b1dfd95c0e4cf8a707ed5e53923114d69a19dac8c29b",
+        "source_line_start": 138,
+        "document_id": "TNAU-TN",
+        "source_line_end": 148,
+        "start_index_in_document": 12999,
+        "end_index_in_document": 13320,
+        "splitter": "recursive_token",
+        "token_encoding": "cl100k_base",
+        "chunk_size_tokens": 500,
+        "chunk_overlap_tokens": 100,
+        "actual_overlap_tokens": 83,
+        "previous_chunk_id": "TN-0009",
+        "next_chunk_id": null
+      }
+    },
+    {
+      "chunk_id": "CS-0001",
+      "text": "## Central Schemes\n\n**1. Institutional Credit Facilities**\n\n- Institutional credit is the vital factor in agricultural development.\n- The National Agriculture Policy targeted annual growth rate of 4 percent over the 10th plan period.\n- The Task Force on Agricultural Credit has given the main emphasis on adequate and timely credit support to the farmers, particularly small and marginal farmers for adoption of modern technology and improved agricultural practices.\n- The institutional credit disbursed through co-operatives, Commercial Banks and Regional Rural Banks.\n- The institutional credit to Agriculture is offered in the form of short term, medium term and long term credit facilities:\n\n**Short term and medium term loans**\n\n|  |  |  |\n| --- | --- | --- |\n| **Name of Scheme** | **Eligibility** | **Objective/Facilities** |\n| **CropLoan** | All categories of farmers. | To meet cultivation expenses for various crops as short-term loan.    This loan is extended in the form of direct finance to farmers with a    repayment period not exceeding 18 months. |\n| **Produce Marketing Loan** | All categories of farmers. | This loan is given to help farmers to store produce on their own to avoid distress sale.   This loan also facilitates immediate renewal of crop loans for next crop.    The repayment period of the loan does not exceed 6 months. |\n| **Kisan Credit Card Scheme (KCCS)** | All agriculture clients having good track record for the last two years. | This card provides running account facilities to farmers to meet their production credit and contingency needs.   Minimum credit limit is Rs. 3000/-. Credit limit is based on operational land holding, cropping pattern and scale of finance.   The Kisan Credit Card is valid for 3 years subject to annual review.   It also covers personal insurance against death or permanent disability for maximum amount of Rs. 50,000 and Rs. 25,000 respectively. |\n\n**Long term loan**\n\n|  |  |  |\n| --- | --- | --- |\n| **Name of Scheme** | **Eligibility** | **Objective/Facilities** |",
+      "character_count": 2038,
+      "token_count": 435,
+      "metadata": {
+        "region": "Central Schemes",
+        "scheme_level": "central",
+        "in_default_scope": true,
+        "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+        "source_file": "tnau_schemes.md",
+        "retrieved_utc": "2026-12-26T16:18:47.755789+00:00",
+        "source_sha256": "4da90b8fe56ca31ddb00b1dfd95c0e4cf8a707ed5e53923114d69a19dac8c29b",
+        "source_line_start": 274,
+        "document_id": "TNAU-CS",
+        "source_line_end": 295,
+        "start_index_in_document": 0,
+        "end_index_in_document": 2018,
+        "splitter": "recursive_token",
+        "token_encoding": "cl100k_base",
+        "chunk_size_tokens": 500,
+        "chunk_overlap_tokens": 100,
+        "actual_overlap_tokens": 0,
+        "previous_chunk_id": null,
+        "next_chunk_id": "CS-0002"
+      }
+    },
+    {
+      "chunk_id": "CS-0002",
+      "text": "## Central Schemes\n\n**Long term loan**\n\n|  |  |  |\n| --- | --- | --- |\n| **Name of Scheme** | **Eligibility** | **Objective/Facilities** |\n| Agricultural    Term Loan | All categories of farmers (small/medium and agricultural labourers) are eligible, provided they have necessary experience in the activity and required area. | The banks extend this loan to farmers to create assets facilitating crop production/income generation.     Activities covered under this scheme are land development, minor irrigation, farm mechanization, plantation and horticulture, dairying, poultry, sericulture, dry land / waste land development schemes etc.     This loan is offered in the form of direct finance to farmers with a repayment span not lass than 3 years and not exceeding 15 years. |\n\n**2.Integrated Cereal Development Programme (ICDP)-Rice**  \n **Sponsored by** Central Government  \n**Funding Pattern -** 100 % central sponsored  \n**Description**  \nThe major programme components covered under the ICDP-Rice are as under : i) Field Demonstration ii) Farmers Field School iii) IPM Demonstration iv) Seed Distribution v) Farmers Training vi) Sprayer P.P. Equipment vii) Hand Tool viii) Farm Implements ix) Power Tiller  \n**Eligibility criteria** - All Categories of Farmers  \n**Beneficiaries** - Individual,Family,Community,Women,other  \n**Details -** Subsidy is available under the Scheme on various components including agriculture implements such as Plant Protection Equipments. Subsidy is also available on certified quality seeds and IPM demonstrations. Subsidy per farmer or per activity should not exceed 25% of the cost or the present subsidy level approved under the schemes, whichever is lower   \n**How to Avail** - Selection of beneficiaries to be done through recommendation of District Agriculture Officer.\n\n**3. Minikit Programme for Rice: Ministry of Agriculture**  \n  \n\n**Sponsored by** Central Government  \n**Funding Pattern** The programme is 100% funded by the Government of India.  \n**Ministry/Department** Department of Agriculture &amp; Cooperation",
+      "character_count": 2065,
+      "token_count": 447,
+      "metadata": {
+        "region": "Central Schemes",
+        "scheme_level": "central",
+        "in_default_scope": true,
+        "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+        "source_file": "tnau_schemes.md",
+        "retrieved_utc": "2026-12-26T16:18:47.755789+00:00",
+        "source_sha256": "4da90b8fe56ca31ddb00b1dfd95c0e4cf8a707ed5e53923114d69a19dac8c29b",
+        "source_line_start": 291,
+        "document_id": "TNAU-CS",
+        "source_line_end": 313,
+        "start_index_in_document": 1900,
+        "end_index_in_document": 3945,
+        "splitter": "recursive_token",
+        "token_encoding": "cl100k_base",
+        "chunk_size_tokens": 500,
+        "chunk_overlap_tokens": 100,
+        "actual_overlap_tokens": 39,
+        "previous_chunk_id": "CS-0001",
+        "next_chunk_id": "CS-0003"
+      }
+    },
+    {
+      "chunk_id": "CS-0003",
+      "text": "## Central Schemes\n\n**How to Avail** - Selection of beneficiaries to be done through recommendation of District Agriculture Officer.\n\n**3. Minikit Programme for Rice: Ministry of Agriculture**  \n  \n\n**Sponsored by** Central Government  \n**Funding Pattern** The programme is 100% funded by the Government of India.  \n**Ministry/Department** Department of Agriculture &amp; Cooperation  \n**Description** The objective of the scheme is to increase the productivity by popularising the use of newly released hybrid/high yielding varieties and spread the area coverage under location specific high yielding varieties/hybrids.  \n**Eligibility criteria** All states are eligible to avail this scheme.  \n**How to Avail** The benefits of the scheme reach the farmers through State Departments of Agriculture\n\n**4. Minimum support price scheme**\n\n- Minimum price for a product,established by a government and supported by payments to producers in the event that the market price falls below the specified minimum price.\n- A price support scheme can also be an agreement set in order by the government, where the government agrees to purchase the surplus of at a minimum price.\n- For example, if a price floor were set in place for paddy, the government would be forced to purchase the resulting surplus from the paddy farmers (thereby subsidizing the farmers) and store or otherwise dispose it.\n\n- The price support scheme is basically to ensure farmers a minimum support price which is worked out by the Commission for Agricultural Costs and Prices (CACP) set up by the Government of India.\n- In the procurement operation, National Agricultural Co-operative Marketing Federation -NAFED appoints state level agencies in consultation with the State Governments who in turn involve their co-operative marketing societies for the procurement at the field level.\n- This scheme safeguards the farmers' interest especially during periods of high production and crash in price.\n\n|  |  |  |\n| --- | --- | --- |\n| **Commodity** | **Variety** | **Minimum support price** (**2010-11)** |\n| Paddy | Common | 1000 |\n|  | Grade 'A' | 1030 |\n\n**5. National Agricult-ural Insurance Scheme (NAIS)**  \n**Beneficiaries:**",
+      "character_count": 2192,
+      "token_count": 454,
+      "metadata": {
+        "region": "Central Schemes",
+        "scheme_level": "central",
+        "in_default_scope": true,
+        "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+        "source_file": "tnau_schemes.md",
+        "retrieved_utc": "2026-12-26T16:18:47.755789+00:00",
+        "source_sha256": "4da90b8fe56ca31ddb00b1dfd95c0e4cf8a707ed5e53923114d69a19dac8c29b",
+        "source_line_start": 306,
+        "document_id": "TNAU-CS",
+        "source_line_end": 335,
+        "start_index_in_document": 3582,
+        "end_index_in_document": 5754,
+        "splitter": "recursive_token",
+        "token_encoding": "cl100k_base",
+        "chunk_size_tokens": 500,
+        "chunk_overlap_tokens": 100,
+        "actual_overlap_tokens": 75,
+        "previous_chunk_id": "CS-0002",
+        "next_chunk_id": "CS-0004"
+      }
+    },
+    {
+      "chunk_id": "CS-0004",
+      "text": "## Central Schemes\n\n|  |  |  |\n| --- | --- | --- |\n| **Commodity** | **Variety** | **Minimum support price** (**2010-11)** |\n| Paddy | Common | 1000 |\n|  | Grade 'A' | 1030 |\n\n**5. National Agricult-ural Insurance Scheme (NAIS)**  \n**Beneficiaries:**   \nScheme is available to all farmers loanee and non-loanee both irrespective of the size of their holding.  \n**Objectives/facilities:**\n\n- To provide insurance coverage and financial support to the farmers in the event of failure of any of the notified crop as a result of natural calamities, pests and diseases attack.\n- To encourage the farmers to adopt progressive farming practices, high value in-puts and high technology in agriculture.\n- To help to stabilize farm incomes, particularly in disaster years.\n- General Insurance Corporation of India (GIC) is the Implementing Agency.\n- Sum insured may extend to the value of threshold yield of the area insured.\n- Provides subsidy of 50 percent in premium of small and marginal farmers.  The subsidy will be phased out over a period of 5 years on sunset basis.",
+      "character_count": 1064,
+      "token_count": 250,
+      "metadata": {
+        "region": "Central Schemes",
+        "scheme_level": "central",
+        "in_default_scope": true,
+        "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+        "source_file": "tnau_schemes.md",
+        "retrieved_utc": "2026-12-26T16:18:47.755789+00:00",
+        "source_sha256": "4da90b8fe56ca31ddb00b1dfd95c0e4cf8a707ed5e53923114d69a19dac8c29b",
+        "source_line_start": 328,
+        "document_id": "TNAU-CS",
+        "source_line_end": 344,
+        "start_index_in_document": 5524,
+        "end_index_in_document": 6568,
+        "splitter": "recursive_token",
+        "token_encoding": "cl100k_base",
+        "chunk_size_tokens": 500,
+        "chunk_overlap_tokens": 100,
+        "actual_overlap_tokens": 78,
+        "previous_chunk_id": "CS-0003",
+        "next_chunk_id": null
+      }
+    }
+  ]
+}

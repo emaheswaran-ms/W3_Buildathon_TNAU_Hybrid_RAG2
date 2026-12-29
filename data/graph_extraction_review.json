@@ -1,0 +1,1048 @@
+{
+  "fingerprint": "ee0d1272e637f6fdd0241cbd5f46d31efe7572cc5b89a5211f0dec3413f814dc",
+  "processed_chunks": 14,
+  "total_chunks": 14,
+  "accepted_fact_count": 52,
+  "rejected_facts": [
+    {
+      "focus_chunk_id": "TN-0001",
+      "reason": "Evidence quote not found in original chunk.",
+      "fact": {
+        "scheme_name": "Seed Multiplication Scheme of Paddy",
+        "component_name": null,
+        "relationship": "PROVIDES_BENEFIT",
+        "object_name": "Premium for the production of Certified class seeds Rs.2/- per Kg of seed",
+        "evidence": [
+          {
+            "chunk_id": "TN-0001",
+            "quote": "Paddy Premium for the production of Certified class seeds Rs.2/- per Kg of seed"
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "TN-0002",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Seed Village Scheme",
+        "component_name": "Distribution of Foundation / Certified seeds of Paddy",
+        "relationship": "PROVIDES_BENEFIT",
+        "object_name": "at 50% cost for the production of quality seeds by farmers",
+        "evidence": [
+          {
+            "chunk_id": "TN-0003",
+            "quote": "Distribution of Foundation / Certified seeds of Paddy at 50% cost for the production of quality seeds by farmers"
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "TN-0002",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Seed Village Scheme",
+        "component_name": "Distribution of Foundation / Certified seeds of Paddy",
+        "relationship": "REQUIRES_ELIGIBILITY",
+        "object_name": "All the farmers in the State who are willing to produce quality seeds from their lands for their own use and for distribution to other farmers",
+        "evidence": [
+          {
+            "chunk_id": "TN-0003",
+            "quote": "All the farmers in the State who are willing to produce quality seeds from their lands for their own use and for distribution to other farmers"
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "TN-0003",
+      "reason": "Evidence quote not found in original chunk.",
+      "fact": {
+        "scheme_name": "Seed Village Scheme",
+        "component_name": "Distribution of Foundation / Certified seeds of Paddy",
+        "relationship": "PROVIDES_BENEFIT",
+        "object_name": "50% cost for the production of quality seeds by farmers",
+        "evidence": [
+          {
+            "chunk_id": "TN-0003",
+            "quote": "Distribution of Foundation / Certified seeds of Paddy at 50% cost for the production of quality seeds by farmers"
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "TN-0003",
+      "reason": "Evidence quote not found in original chunk.",
+      "fact": {
+        "scheme_name": "Seed Village Scheme",
+        "component_name": "Three Days Training on seed production technology",
+        "relationship": "PROVIDES_BENEFIT",
+        "object_name": "50 farmers per training totally 8000 training per year",
+        "evidence": [
+          {
+            "chunk_id": "TN-0003",
+            "quote": "Three Days Training on seed production technology in three important phases of the crops to farmers who receive seeds from the department @ 50% cost for production of quality Seeds. 50 farmers per training totally 8000 training per year."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "TN-0003",
+      "reason": "Evidence quote not found in original chunk.",
+      "fact": {
+        "scheme_name": "Seed Village Scheme",
+        "component_name": "Supply of Storage Bin",
+        "relationship": "PROVIDES_BENEFIT",
+        "object_name": "Rs.3000/- for 20 qtl bin and Rs.1500/- for 10 qtl. bin (or) 33% cost of bin",
+        "evidence": [
+          {
+            "chunk_id": "TN-0003",
+            "quote": "Supply of Storage Bin to the farmers. Rs.3000/- for 20 qtl bin and Rs.1500/- for 10 qtl. bin (or) 33% cost of bin"
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "TN-0003",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Seed Village Scheme",
+        "component_name": "Supply of Storage Bin",
+        "relationship": "PROVIDES_BENEFIT",
+        "object_name": "Rs.2000/- for 20 qtl bin and Rs.1000/- for 10 qtl. bin (or) 25% cost of bin",
+        "evidence": [
+          {
+            "chunk_id": "TN-0004",
+            "quote": "Rs.2000/- for 20 qtl bin and Rs.1000/- for 10 qtl. bin (or) 25% cost of bin"
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "TN-0004",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Seed Village Scheme",
+        "component_name": "Distribution of Foundation / Certifiedseeds of Paddy",
+        "relationship": "PROVIDES_BENEFIT",
+        "object_name": "50% cost for the production of quality seeds by farmers",
+        "evidence": [
+          {
+            "chunk_id": "TN-0003",
+            "quote": "**a.Distribution of Foundation / Certifiedseeds of Paddy** at 50% cost for the production of quality seeds by farmers"
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "TN-0004",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Seed Village Scheme",
+        "component_name": "Three Days Training on seed production technology",
+        "relationship": "PROVIDES_BENEFIT",
+        "object_name": "50 farmers per training totally 8000 training per year",
+        "evidence": [
+          {
+            "chunk_id": "TN-0003",
+            "quote": "**b.Three Days Training on seed production technology** in threeimportant phases of thecrops to farmers whoreceive seeds from the department @ 50% cost for production of quality Seeds. 50 farmers per training totally 8000 training per year."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "TN-0004",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Seed Village Scheme",
+        "component_name": "Supply of Storage Bin",
+        "relationship": "PROVIDES_BENEFIT",
+        "object_name": "Rs.3000/- for 20 qtl bin and Rs.1500/- for 10 qtl. bin (or) 33% cost of bin",
+        "evidence": [
+          {
+            "chunk_id": "TN-0003",
+            "quote": "**c. Supply of Storage Bin**  **to the farmers.**  Rs.3000/- for 20 qtl bin and Rs.1500/- for 10 qtl. bin (or) 33% cost of bin"
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "TN-0005",
+      "reason": "Evidence quote not found in original chunk.",
+      "fact": {
+        "scheme_name": "Land Development Scheme Area of operation",
+        "component_name": null,
+        "relationship": "HAS_COMPONENT",
+        "object_name": "Land Shaping, Land Levelling, Land Reclamation, Ploughing, Puddling, Paddy Harvesting by Combine Harvester.",
+        "evidence": [
+          {
+            "chunk_id": "TN-0005",
+            "quote": "Details of Works : Land Shaping Land Levelling Land Reclamation Ploughing, Puddling Paddy Harvesting by Combine Harvester."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "TN-0005",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Land Development Scheme Area of operation",
+        "component_name": null,
+        "relationship": "PROVIDES_BENEFIT",
+        "object_name": "Agricultural Engineering Department hires out machinery to farmers as per Government approved hire charges and execute the above works.",
+        "evidence": [
+          {
+            "chunk_id": "TN-0006",
+            "quote": "Agricultural Engineering Department hires out machinery to (Subsidy) farmers as per Government approved hire charges and execute the above works."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "TN-0005",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Land Development Scheme Area of operation",
+        "component_name": null,
+        "relationship": "REQUIRES_ELIGIBILITY",
+        "object_name": "Farmers of all categories",
+        "evidence": [
+          {
+            "chunk_id": "TN-0006",
+            "quote": "Eligibility : Farmers of all categories"
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "TN-0005",
+      "reason": "HAS_COMPONENT must have a null component_name.",
+      "fact": {
+        "scheme_name": "National Agriculture Development Programme (NADP)",
+        "component_name": "Agricultural Mechanisation",
+        "relationship": "HAS_COMPONENT",
+        "object_name": "Introduction of newly developed agricultural machinery / implements and Popularising conventional machinery / implements.",
+        "evidence": [
+          {
+            "chunk_id": "TN-0006",
+            "quote": "a) Introduction of newly developed agricultural machinery / implements b) Popularising conventional machinery / implements."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "TN-0006",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Agricultural Mechanisation Programme",
+        "component_name": null,
+        "relationship": "HAS_COMPONENT",
+        "object_name": "Subsidy assistance for procuring Agricultural Machinery and implements such as Tractors, Power Tillers, Self propelled Paddy Transplanters, Self propelled paddy reapers, Rotavator, Cultivator, Disc Plough, Chisel Plough",
+        "evidence": [
+          {
+            "chunk_id": "TN-0005",
+            "quote": "Subsidy assistance is provided to farmers for procuring Agricultural Machinery and implements such as Tractors, Power Tillers, Self propelled Paddy Transplanters, Self propelled paddy reapers, Rotavator, Cultivator, Disc Plough, Chisel Plough etc."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "TN-0006",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Agricultural Mechanisation Programme",
+        "component_name": null,
+        "relationship": "PROVIDES_BENEFIT",
+        "object_name": "25% of the cost of machinery / implements or the ceiling limit prescribed by Government of India for each machinery / implement, whichever is less",
+        "evidence": [
+          {
+            "chunk_id": "TN-0005",
+            "quote": "25% of the cost of machinery / implements or the ceiling limit prescribed by Government of India for each machinery / implement, whichever is less."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "TN-0006",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Land Development Scheme Area of operation",
+        "component_name": null,
+        "relationship": "HAS_COMPONENT",
+        "object_name": "Land Shaping, Land Levelling, Land Reclamation, Ploughing, Puddling, Paddy Harvesting by Combine Harvester",
+        "evidence": [
+          {
+            "chunk_id": "TN-0005",
+            "quote": "Land Shaping   Land Levelling  Land Reclamation  Ploughing, Puddling   Paddy Harvesting by Combine Harvester."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "TN-0006",
+      "reason": "HAS_COMPONENT must have a null component_name.",
+      "fact": {
+        "scheme_name": "National Agriculture Development Programme (NADP)",
+        "component_name": "Agricultural Mechanisation",
+        "relationship": "HAS_COMPONENT",
+        "object_name": "Introduction of newly developed agricultural machinery / implements, Popularising conventional machinery / implements",
+        "evidence": [
+          {
+            "chunk_id": "TN-0006",
+            "quote": "a) Introduction of newly developed agricultural1 machinery / implements   b) Popularising conventional   machinery / implements."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "TN-0006",
+      "reason": "HAS_COMPONENT must have a null component_name.",
+      "fact": {
+        "scheme_name": "National Agriculture Development Programme (NADP)",
+        "component_name": "Dry Land Development",
+        "relationship": "HAS_COMPONENT",
+        "object_name": "Plastic lined farm pond with portable sprinkler unit, Unlined farm pond, Compartmental Bunding",
+        "evidence": [
+          {
+            "chunk_id": "TN-0006",
+            "quote": "1. Plastic lined farm pond with portable sprinkler unit   b) Unlined farm pond   c) Compartmental Bunding."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "TN-0006",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "National Agriculture Development Programme (NADP)",
+        "component_name": null,
+        "relationship": "PROVIDES_BENEFIT",
+        "object_name": "50% subsidy assistance for purchasing newly developed agricultural implements such as mini combine harvester, multi crop thrasher, paddy transplanter, and 25% subsidy assistance for purchasing conventional machinery / implements such as power tiller, rotavator, cultivator, offset disc harrow, disc plough",
+        "evidence": [
+          {
+            "chunk_id": "TN-0007",
+            "quote": "50% subsidy assistance is provided to farmers for purchasing newly developed agricultural implements such as mini combine harvester, multi crop thrasher, paddy transplanter , and 25% subsidy assistance is provided to farmers for purchasing conventional machinery / implements such as power tiller, rotavator, cultivator, offset disc harrow, disc plough etc."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "TN-0007",
+      "reason": "HAS_COMPONENT must have a null component_name.",
+      "fact": {
+        "scheme_name": "National Agriculture Development Programme (NADP)",
+        "component_name": "Agricultural Mechanisation",
+        "relationship": "HAS_COMPONENT",
+        "object_name": "Introduction of newly developed agricultural machinery / implements",
+        "evidence": [
+          {
+            "chunk_id": "TN-0006",
+            "quote": "a) Introduction of newly developed agricultural1 machinery / implements"
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "TN-0007",
+      "reason": "HAS_COMPONENT must have a null component_name.",
+      "fact": {
+        "scheme_name": "National Agriculture Development Programme (NADP)",
+        "component_name": "Agricultural Mechanisation",
+        "relationship": "HAS_COMPONENT",
+        "object_name": "Popularising conventional machinery / implements",
+        "evidence": [
+          {
+            "chunk_id": "TN-0006",
+            "quote": "b) Popularising conventional machinery / implements."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "TN-0007",
+      "reason": "HAS_COMPONENT must have a null component_name.",
+      "fact": {
+        "scheme_name": "National Agriculture Development Programme (NADP)",
+        "component_name": "Dry Land Development",
+        "relationship": "HAS_COMPONENT",
+        "object_name": "Plastic lined farm pond with portable sprinkler unit",
+        "evidence": [
+          {
+            "chunk_id": "TN-0007",
+            "quote": "1. Plastic lined farm pond with portable sprinkler unit"
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "TN-0007",
+      "reason": "HAS_COMPONENT must have a null component_name.",
+      "fact": {
+        "scheme_name": "National Agriculture Development Programme (NADP)",
+        "component_name": "Dry Land Development",
+        "relationship": "HAS_COMPONENT",
+        "object_name": "Unlined farm pond",
+        "evidence": [
+          {
+            "chunk_id": "TN-0007",
+            "quote": "b) Unlined farm pond"
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "TN-0007",
+      "reason": "HAS_COMPONENT must have a null component_name.",
+      "fact": {
+        "scheme_name": "National Agriculture Development Programme (NADP)",
+        "component_name": "Dry Land Development",
+        "relationship": "HAS_COMPONENT",
+        "object_name": "Compartmental Bunding",
+        "evidence": [
+          {
+            "chunk_id": "TN-0007",
+            "quote": "c) Compartmental Bunding"
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "TN-0007",
+      "reason": "HAS_COMPONENT must have a null component_name.",
+      "fact": {
+        "scheme_name": "National Agriculture Development Programme (NADP)",
+        "component_name": "Establishment of land resources inventory and GIS data base",
+        "relationship": "HAS_COMPONENT",
+        "object_name": "Digitisation of cadastral maps of potential crop growing villages",
+        "evidence": [
+          {
+            "chunk_id": "TN-0007",
+            "quote": "Digitisation of cadastral maps of potential crop growing villages"
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "TN-0008",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Rain Water Harvesting and Runoff Management Programme",
+        "component_name": null,
+        "relationship": "HAS_COMPONENT",
+        "object_name": "NABARD assisted Rain Water Harvesting Programme",
+        "evidence": [
+          {
+            "chunk_id": "TN-0007",
+            "quote": "**NABARD assisted Rain Water Harvesting Programme**  \nProject Area: Kanchipuram, Thiruvallur, Villupuram, Cuddalore, Vellore, Salem, Erode, Namakkal, Trichy, Perambalur, Karur, Dindigul, Theni, Virudhunagar, Ramnad, Sivaganga, Thoothukudi, Coimbatore and Nilgiris."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "TN-0008",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Replacement of old Pumpsets with new Pumpsets.",
+        "component_name": null,
+        "relationship": "PROVIDES_BENEFIT",
+        "object_name": "Subsidy of Rs.3500 or 50% of the cost of the pump set Whichever is less for SC/ST Farmers",
+        "evidence": [
+          {
+            "chunk_id": "TN-0009",
+            "quote": "Subsidy of Rs.3500 or50% of the cost of the pump set Whichever is less for SC/ST Farmers"
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "TN-0008",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Replacement of old Pumpsets with new Pumpsets.",
+        "component_name": null,
+        "relationship": "PROVIDES_BENEFIT",
+        "object_name": "Subsidy of Rs.2500 or 25% of the cost of the pump set Whichever is less for Other Farmers",
+        "evidence": [
+          {
+            "chunk_id": "TN-0009",
+            "quote": "Subsidy of Rs.2500 or 25% of the cost of the pump set. Whichever is less for Other Farmers."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "TN-0008",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Replacement of old Pumpsets with new Pumpsets.",
+        "component_name": null,
+        "relationship": "REQUIRES_ELIGIBILITY",
+        "object_name": "farmers having agricultural wells with old, inefficient Electrical pump sets in all the districts of Tamil Nadu (except Chennai)",
+        "evidence": [
+          {
+            "chunk_id": "TN-0009",
+            "quote": "The farmers having agricultural wells with old, inefficient Electrical pump sets in all the districts of Tamil Nadu (except Chennai)"
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "TN-0008",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Replacement of old Pumpsets with new Pumpsets.",
+        "component_name": null,
+        "relationship": "CONTACT_OFFICIAL",
+        "object_name": "Assistant Executive Engineer, AED in the Revenue Division",
+        "evidence": [
+          {
+            "chunk_id": "TN-0009",
+            "quote": "Officer to be approached : Assistant Executive Engineer, AED in the Revenue Division."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0001",
+      "reason": "HAS_COMPONENT must have a null component_name.",
+      "fact": {
+        "scheme_name": "Institutional Credit Facilities",
+        "component_name": "Kisan Credit Card Scheme (KCCS)",
+        "relationship": "HAS_COMPONENT",
+        "object_name": "personal insurance against death or permanent disability for maximum amount of Rs. 50,000 and Rs. 25,000 respectively",
+        "evidence": [
+          {
+            "chunk_id": "CS-0001",
+            "quote": "It also covers personal insurance against death or permanent disability for maximum amount of Rs. 50,000 and Rs. 25,000 respectively."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0001",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Institutional Credit Facilities",
+        "component_name": "Agricultural Term Loan",
+        "relationship": "PROVIDES_BENEFIT",
+        "object_name": "The banks extend this loan to farmers to create assets facilitating crop production/income generation.",
+        "evidence": [
+          {
+            "chunk_id": "CS-0002",
+            "quote": "The banks extend this loan to farmers to create assets facilitating crop production/income generation."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0001",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Institutional Credit Facilities",
+        "component_name": "Agricultural Term Loan",
+        "relationship": "REQUIRES_ELIGIBILITY",
+        "object_name": "All categories of farmers (small/medium and agricultural labourers) are eligible, provided they have necessary experience in the activity and required area.",
+        "evidence": [
+          {
+            "chunk_id": "CS-0002",
+            "quote": "All categories of farmers (small/medium and agricultural labourers) are eligible, provided they have necessary experience in the activity and required area."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0001",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Integrated Cereal Development Programme (ICDP)-Rice",
+        "component_name": null,
+        "relationship": "HAS_FUNDING",
+        "object_name": "100 % central sponsored",
+        "evidence": [
+          {
+            "chunk_id": "CS-0002",
+            "quote": "Funding Pattern - 100 % central sponsored"
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0001",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Integrated Cereal Development Programme (ICDP)-Rice",
+        "component_name": null,
+        "relationship": "TARGETS_BENEFICIARY",
+        "object_name": "Individual, Family, Community, Women, other",
+        "evidence": [
+          {
+            "chunk_id": "CS-0002",
+            "quote": "Beneficiaries - Individual, Family, Community, Women, other"
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0001",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Integrated Cereal Development Programme (ICDP)-Rice",
+        "component_name": null,
+        "relationship": "HAS_RESTRICTION",
+        "object_name": "Subsidy per farmer or per activity should not exceed 25% of the cost or the present subsidy level approved under the schemes, whichever is lower",
+        "evidence": [
+          {
+            "chunk_id": "CS-0002",
+            "quote": "Subsidy per farmer or per activity should not exceed 25% of the cost or the present subsidy level approved under the schemes, whichever is lower"
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0001",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Integrated Cereal Development Programme (ICDP)-Rice",
+        "component_name": null,
+        "relationship": "CONTACT_OFFICIAL",
+        "object_name": "Selection of beneficiaries to be done through recommendation of District Agriculture Officer.",
+        "evidence": [
+          {
+            "chunk_id": "CS-0002",
+            "quote": "Selection of beneficiaries to be done through recommendation of District Agriculture Officer."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0001",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Minikit Programme for Rice",
+        "component_name": null,
+        "relationship": "HAS_FUNDING",
+        "object_name": "100% funded by the Government of India.",
+        "evidence": [
+          {
+            "chunk_id": "CS-0002",
+            "quote": "Funding Pattern The programme is 100% funded by the Government of India."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0002",
+      "reason": "Evidence quote not found in original chunk.",
+      "fact": {
+        "scheme_name": "Integrated Cereal Development Programme (ICDP)-Rice",
+        "component_name": null,
+        "relationship": "REQUIRES_ELIGIBILITY",
+        "object_name": "All Categories of Farmers",
+        "evidence": [
+          {
+            "chunk_id": "CS-0002",
+            "quote": "Eligibility criteria - All Categories of Farmers"
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0002",
+      "reason": "Evidence quote not found in original chunk.",
+      "fact": {
+        "scheme_name": "Integrated Cereal Development Programme (ICDP)-Rice",
+        "component_name": null,
+        "relationship": "TARGETS_BENEFICIARY",
+        "object_name": "Individual, Family, Community, Women, other",
+        "evidence": [
+          {
+            "chunk_id": "CS-0002",
+            "quote": "Beneficiaries - Individual, Family, Community, Women, other"
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0002",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Minikit Programme for Rice",
+        "component_name": null,
+        "relationship": "PROVIDES_BENEFIT",
+        "object_name": "Increase the productivity by popularising the use of newly released hybrid/high yielding varieties",
+        "evidence": [
+          {
+            "chunk_id": "CS-0003",
+            "quote": "The objective of the scheme is to increase the productivity by popularising the use of newly released hybrid/high yielding varieties."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0002",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Minikit Programme for Rice",
+        "component_name": null,
+        "relationship": "REQUIRES_ELIGIBILITY",
+        "object_name": "All states are eligible to avail this scheme",
+        "evidence": [
+          {
+            "chunk_id": "CS-0003",
+            "quote": "Eligibility criteria - All states are eligible to avail this scheme."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0002",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Minikit Programme for Rice",
+        "component_name": null,
+        "relationship": "HAS_APPLICATION_PROCESS",
+        "object_name": "Benefits of the scheme reach the farmers through State Departments of Agriculture",
+        "evidence": [
+          {
+            "chunk_id": "CS-0003",
+            "quote": "The benefits of the scheme reach the farmers through State Departments of Agriculture."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0002",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Minimum support price scheme",
+        "component_name": null,
+        "relationship": "PROVIDES_BENEFIT",
+        "object_name": "Minimum price for a product established by a government",
+        "evidence": [
+          {
+            "chunk_id": "CS-0003",
+            "quote": "Minimum price for a product, established by a government and supported by payments to producers in the event that the market price falls below the specified minimum price."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0002",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Minimum support price scheme",
+        "component_name": null,
+        "relationship": "HAS_OBJECTIVE",
+        "object_name": "Ensure farmers a minimum support price",
+        "evidence": [
+          {
+            "chunk_id": "CS-0003",
+            "quote": "The price support scheme is basically to ensure farmers a minimum support price which is worked out by the Commission for Agricultural Costs and Prices (CACP) set up by the Government of India."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0003",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Integrated Cereal Development Programme (ICDP)-Rice",
+        "component_name": null,
+        "relationship": "HAS_COMPONENT",
+        "object_name": "Field Demonstration",
+        "evidence": [
+          {
+            "chunk_id": "CS-0002",
+            "quote": "The major programme components covered under the ICDP-Rice are as under : i) Field Demonstration ii) Farmers Field School iii) IPM Demonstration iv) Seed Distribution v) Farmers Training vi) Sprayer P.P. Equipment vii) Hand Tool viii) Farm Implements ix) Power Tiller"
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0003",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Integrated Cereal Development Programme (ICDP)-Rice",
+        "component_name": null,
+        "relationship": "HAS_COMPONENT",
+        "object_name": "Farmers Field School",
+        "evidence": [
+          {
+            "chunk_id": "CS-0002",
+            "quote": "The major programme components covered under the ICDP-Rice are as under : i) Field Demonstration ii) Farmers Field School iii) IPM Demonstration iv) Seed Distribution v) Farmers Training vi) Sprayer P.P. Equipment vii) Hand Tool viii) Farm Implements ix) Power Tiller"
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0003",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Integrated Cereal Development Programme (ICDP)-Rice",
+        "component_name": null,
+        "relationship": "HAS_COMPONENT",
+        "object_name": "IPM Demonstration",
+        "evidence": [
+          {
+            "chunk_id": "CS-0002",
+            "quote": "The major programme components covered under the ICDP-Rice are as under : i) Field Demonstration ii) Farmers Field School iii) IPM Demonstration iv) Seed Distribution v) Farmers Training vi) Sprayer P.P. Equipment vii) Hand Tool viii) Farm Implements ix) Power Tiller"
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0003",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Integrated Cereal Development Programme (ICDP)-Rice",
+        "component_name": null,
+        "relationship": "HAS_COMPONENT",
+        "object_name": "Seed Distribution",
+        "evidence": [
+          {
+            "chunk_id": "CS-0002",
+            "quote": "The major programme components covered under the ICDP-Rice are as under : i) Field Demonstration ii) Farmers Field School iii) IPM Demonstration iv) Seed Distribution v) Farmers Training vi) Sprayer P.P. Equipment vii) Hand Tool viii) Farm Implements ix) Power Tiller"
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0003",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Integrated Cereal Development Programme (ICDP)-Rice",
+        "component_name": null,
+        "relationship": "HAS_COMPONENT",
+        "object_name": "Farmers Training",
+        "evidence": [
+          {
+            "chunk_id": "CS-0002",
+            "quote": "The major programme components covered under the ICDP-Rice are as under : i) Field Demonstration ii) Farmers Field School iii) IPM Demonstration iv) Seed Distribution v) Farmers Training vi) Sprayer P.P. Equipment vii) Hand Tool viii) Farm Implements ix) Power Tiller"
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0003",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Integrated Cereal Development Programme (ICDP)-Rice",
+        "component_name": null,
+        "relationship": "HAS_COMPONENT",
+        "object_name": "Sprayer P.P. Equipment",
+        "evidence": [
+          {
+            "chunk_id": "CS-0002",
+            "quote": "The major programme components covered under the ICDP-Rice are as under : i) Field Demonstration ii) Farmers Field School iii) IPM Demonstration iv) Seed Distribution v) Farmers Training vi) Sprayer P.P. Equipment vii) Hand Tool viii) Farm Implements ix) Power Tiller"
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0003",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Integrated Cereal Development Programme (ICDP)-Rice",
+        "component_name": null,
+        "relationship": "HAS_COMPONENT",
+        "object_name": "Hand Tool",
+        "evidence": [
+          {
+            "chunk_id": "CS-0002",
+            "quote": "The major programme components covered under the ICDP-Rice are as under : i) Field Demonstration ii) Farmers Field School iii) IPM Demonstration iv) Seed Distribution v) Farmers Training vi) Sprayer P.P. Equipment vii) Hand Tool viii) Farm Implements ix) Power Tiller"
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0003",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Integrated Cereal Development Programme (ICDP)-Rice",
+        "component_name": null,
+        "relationship": "HAS_COMPONENT",
+        "object_name": "Farm Implements",
+        "evidence": [
+          {
+            "chunk_id": "CS-0002",
+            "quote": "The major programme components covered under the ICDP-Rice are as under : i) Field Demonstration ii) Farmers Field School iii) IPM Demonstration iv) Seed Distribution v) Farmers Training vi) Sprayer P.P. Equipment vii) Hand Tool viii) Farm Implements ix) Power Tiller"
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0003",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Integrated Cereal Development Programme (ICDP)-Rice",
+        "component_name": null,
+        "relationship": "HAS_COMPONENT",
+        "object_name": "Power Tiller",
+        "evidence": [
+          {
+            "chunk_id": "CS-0002",
+            "quote": "The major programme components covered under the ICDP-Rice are as under : i) Field Demonstration ii) Farmers Field School iii) IPM Demonstration iv) Seed Distribution v) Farmers Training vi) Sprayer P.P. Equipment vii) Hand Tool viii) Farm Implements ix) Power Tiller"
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0003",
+      "reason": "Evidence quote not found in original chunk.",
+      "fact": {
+        "scheme_name": "Minikit Programme for Rice",
+        "component_name": null,
+        "relationship": "AVAILABLE_IN",
+        "object_name": "All states",
+        "evidence": [
+          {
+            "chunk_id": "CS-0003",
+            "quote": "Eligibility criteria - All states are eligible to avail this scheme."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0003",
+      "reason": "Evidence quote not found in original chunk.",
+      "fact": {
+        "scheme_name": "Minikit Programme for Rice",
+        "component_name": null,
+        "relationship": "HAS_APPLICATION_PROCESS",
+        "object_name": "Selection of beneficiaries through recommendation of State Departments of Agriculture",
+        "evidence": [
+          {
+            "chunk_id": "CS-0003",
+            "quote": "The benefits of the scheme reach the farmers through State Departments of Agriculture."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0004",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Minikit Programme for Rice",
+        "component_name": null,
+        "relationship": "HAS_RESTRICTION",
+        "object_name": "Selection of beneficiaries to be done through recommendation of District Agriculture Officer.",
+        "evidence": [
+          {
+            "chunk_id": "CS-0003",
+            "quote": "Selection of beneficiaries to be done through recommendation of District Agriculture Officer."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0004",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Minikit Programme for Rice",
+        "component_name": null,
+        "relationship": "HAS_FUNDING",
+        "object_name": "The programme is 100% funded by the Government of India.",
+        "evidence": [
+          {
+            "chunk_id": "CS-0003",
+            "quote": "The programme is 100% funded by the Government of India."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0004",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Minikit Programme for Rice",
+        "component_name": null,
+        "relationship": "HAS_OBJECTIVE",
+        "object_name": "The objective of the scheme is to increase the productivity by popularising the use of newly released hybrid/high yielding varieties and spread the area coverage under location specific high yielding varieties/hybrids.",
+        "evidence": [
+          {
+            "chunk_id": "CS-0003",
+            "quote": "The objective of the scheme is to increase the productivity by popularising the use of newly released hybrid/high yielding varieties and spread the area coverage under location specific high yielding varieties/hybrids."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0004",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Minikit Programme for Rice",
+        "component_name": null,
+        "relationship": "REQUIRES_ELIGIBILITY",
+        "object_name": "All states are eligible to avail this scheme.",
+        "evidence": [
+          {
+            "chunk_id": "CS-0003",
+            "quote": "All states are eligible to avail this scheme."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0004",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Minikit Programme for Rice",
+        "component_name": null,
+        "relationship": "AVAILABLE_IN",
+        "object_name": "The benefits of the scheme reach the farmers through State Departments of Agriculture.",
+        "evidence": [
+          {
+            "chunk_id": "CS-0003",
+            "quote": "The benefits of the scheme reach the farmers through State Departments of Agriculture."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0004",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Minimum support price scheme",
+        "component_name": null,
+        "relationship": "HAS_OBJECTIVE",
+        "object_name": "To ensure farmers a minimum support price which is worked out by the Commission for Agricultural Costs and Prices (CACP) set up by the Government of India.",
+        "evidence": [
+          {
+            "chunk_id": "CS-0003",
+            "quote": "The price support scheme is basically to ensure farmers a minimum support price which is worked out by the Commission for Agricultural Costs and Prices (CACP) set up by the Government of India."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0004",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Minimum support price scheme",
+        "component_name": null,
+        "relationship": "HAS_COMPONENT",
+        "object_name": "Minimum price for a product, established by a government and supported by payments to producers in the event that the market price falls below the specified minimum price.",
+        "evidence": [
+          {
+            "chunk_id": "CS-0003",
+            "quote": "Minimum price for a product, established by a government and supported by payments to producers in the event that the market price falls below the specified minimum price."
+          }
+        ]
+      }
+    },
+    {
+      "focus_chunk_id": "CS-0004",
+      "reason": "Missing focal-chunk evidence.",
+      "fact": {
+        "scheme_name": "Minimum support price scheme",
+        "component_name": null,
+        "relationship": "HAS_COMPONENT",
+        "object_name": "A price support scheme can also be an agreement set in order by the government, where the government agrees to purchase the surplus of at a minimum price.",
+        "evidence": [
+          {
+            "chunk_id": "CS-0003",
+            "quote": "A price support scheme can also be an agreement set in order by the government, where the government agrees to purchase the surplus of at a minimum price."
+          }
+        ]
+      }
+    }
+  ]
+}
